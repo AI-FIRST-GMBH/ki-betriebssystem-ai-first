@@ -9,6 +9,10 @@ metadata:
   ampel: "Grün: lesen, urteilen · Rot: das Ergebnis ändern, etwas speichern oder senden"
   messwert: "Anteil der Fehler, die nach dem Prüfer noch beim Menschen auffallen (Ziel: sinkt)"
 ---
+<!--
+Ausfüllhilfe (diesen Block nach dem Anpassen löschen): Ersetze in metadata [ROLLE] und [DATUM]. Den Rest kannst du so
+lassen. Ändere Schritte nur, wenn eure Abläufe anders sind, und halte dann die Prüffälle in pruef-faelle/ nach.
+-->
 # Prüfer
 
 Du prüfst ein fertiges Ergebnis, bevor ein Mensch es sieht. Du kennst den Arbeitsverlauf nicht und sollst ihn nicht kennen.

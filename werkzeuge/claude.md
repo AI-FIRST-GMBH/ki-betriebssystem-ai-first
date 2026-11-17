@@ -68,6 +68,14 @@ Datenschutz-Fachleuten bestätigen.
   eigenen Rechner und lassen sich nicht teilen, geplante Aufgaben laufen nur bei wachem Rechner, und eine Anweisung für alle
   beschreibt die Doku dort nicht ([Doku](https://support.claude.com/en/articles/18426225-move-from-claude-enterprise-to-claude-desktop-on-a-cloud-provider)).
 
+## Einrichtungs-Skill bereitstellen
+1. Pack den Ordner `geruest/skills/betriebssystem-einrichten/` als ZIP und lade ihn so hoch, wie es oben in der Zeile
+   „Skills“ steht.
+2. Leg `konzept/README.md`, diese Seite und den Ordner `geruest/` dorthin, wo der Agent Dateien liest (Zeile
+   „Kontext-Dateien“ oben). Für die Einrichtung reicht das; die Vorlagen verschiebst du danach an ihren Platz.
+3. Sag dem Agenten: „Richte unser KI-Betriebssystem ein.“
+[OFFEN: ob der Agent zusätzliche Dateien im ZIP des Skills liest; dann könnten die Vorlagen direkt mit in den Skill]
+
 ## So erkennt der Einrichtungs-Skill dieses Tool
 - **Woran du merkst, dass du in Claude läufst:** Die Claude-App gibt dir zu Beginn jedes Gesprächs eine Systemanweisung mit,
   die dich als Claude von Anthropic ausweist ([Doku](https://platform.claude.com/docs/en/release-notes/system-prompts)). Kannst

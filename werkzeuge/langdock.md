@@ -18,6 +18,11 @@ synchronisierte Ordner kommen nur einmal am Tag auf den neuen Stand.
 
 Die Namen von Knöpfen und Feldern stammen aus der englischen Doku. In der deutschen Oberfläche können sie anders heißen.
 
+**Empfehlung: ein geteilter Agent statt des normalen Chats.** Nur im Agenten wirken Ordner-Wissen, eine Anweisung mit
+bis zu 50.000 Zeichen und die Bestätigung je Aktion (Belege in der Tabelle). Die persönliche Anweisung wirkt dort nicht.
+Ersatz, bis es einen Ort dafür gibt: Jede Person hält ihre persönliche Anweisung als Datei bei sich und fügt die wichtigsten
+Punkte bei Bedarf am Anfang eines Chats ein. [OFFEN: Ort für persönliche Anweisungen in geteilten Agenten]
+
 ## Wo kommt was hin?
 | Was | Wohin in Langdock (Klickpfad) | Grenzen | Beleg |
 | --- | --- | --- | --- |
@@ -72,6 +77,14 @@ Datenschutz-Fachleuten bestätigen.
 - **Training:** Laut Anbieter werden Kundendaten nie zum Training von Modellen genutzt ([Anbieter](https://langdock.com/security)).
 - **Vertrag:** Der AVV ist Teil der Nutzungsbedingungen und gilt automatisch; Zertifikate und Unterlagen liegen im Trust Center
   ([Doku](https://docs.langdock.com/en/admin/compliance-and-governance/legal-compliance)).
+
+## Einrichtungs-Skill bereitstellen
+1. Pack den Ordner `geruest/skills/betriebssystem-einrichten/` als ZIP und lade ihn so hoch, wie es oben in der Zeile
+   „Skills“ steht.
+2. Leg `konzept/README.md`, diese Seite und den Ordner `geruest/` dorthin, wo der Agent Dateien liest (Zeile
+   „Kontext-Dateien“ oben). Für die Einrichtung reicht das; die Vorlagen verschiebst du danach an ihren Platz.
+3. Sag dem Agenten: „Richte unser KI-Betriebssystem ein.“
+[OFFEN: ob der Agent zusätzliche Dateien im ZIP des Skills liest; dann könnten die Vorlagen direkt mit in den Skill]
 
 ## So erkennt der Einrichtungs-Skill dieses Tool
 - **Woran du merkst, dass du in Langdock läufst:** Ein eindeutiges Merkmal, an dem das Modell selbst Langdock erkennt:

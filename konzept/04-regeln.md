@@ -10,7 +10,9 @@ Der Agent bereitet vor, der Mensch entscheidet und sendet.
 - 🟡 **Fragt er vorher:** bestehende Daten ändern, Termine anlegen.
 - 🔴 **Nie:** senden, veröffentlichen, löschen, bezahlen, Daten an Dritte geben.
 Im Zweifel 🟡. Die Farbe hängt an der Handlung, nicht am Skill. „Senden“ heißt jede Nachricht, „Veröffentlichen“ auch
-einen Status setzen oder einen Knopf drücken, der etwas auslöst. Fehlt eine Handlung, entscheiden drei Fragen:
+einen Status setzen oder einen Knopf drücken, der etwas auslöst. Die einzige benannte Ausnahme: Eine Automatisierung darf
+ihr Ergebnis und ihre Fragen als eigene App in einen festen internen Kanal melden, in dem nur die Entscheider sind, nach
+dem Freigabe-Katalog. Sie schreibt nie im Namen einer Person und nie an jemanden außerhalb der Firma. Fehlt eine Handlung, entscheiden drei Fragen:
 1. Sieht es jemand außerhalb der Firma, oder fließt Geld? → 🔴
 2. Ist es nicht vollständig umkehrbar, oder startet es etwas von selbst? → 🔴
 3. Ändert es etwas, das andere nutzen? → 🟡

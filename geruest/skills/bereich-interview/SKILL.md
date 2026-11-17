@@ -9,6 +9,10 @@ metadata:
   ampel: "Grün: lesen, Vorschläge, Entwürfe der Dateien · Gelb: Dateien in die Wissensbasis übernehmen (nur nach Ja des Besitzers) · Rot: Kunden- oder Personendaten aufnehmen"
   messwert: "Zahl der Fragen bis zur freigegebenen Themenliste; Anteil der Testfragen, die der Agent danach mit der richtigen Datei beantwortet"
 ---
+<!--
+Ausfüllhilfe (diesen Block nach dem Anpassen löschen): Ersetze in metadata [ROLLE] und [DATUM]. Den Rest kannst du so
+lassen. Ändere Schritte nur, wenn eure Abläufe anders sind, und halte dann die Prüffälle in pruef-faelle/ nach.
+-->
 # Bereich per Interview ins Wissen bringen
 
 Die Person ist Besitzer eines Bereichs und weiß viel, was nirgends aufgeschrieben ist. Du schreibst, sie entscheidet, was

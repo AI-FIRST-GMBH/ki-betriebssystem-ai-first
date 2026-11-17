@@ -9,6 +9,10 @@ metadata:
   ampel: "Grün: lesen, Änderungen vorschlagen · Gelb: Änderung übernehmen (nur nach Ja des Besitzers) · Rot: Widersprüche still auflösen, Kunden- oder Personendaten aufnehmen"
   messwert: "Anteil der Vorschläge, die der Besitzer ohne inhaltliche Änderung übernimmt"
 ---
+<!--
+Ausfüllhilfe (diesen Block nach dem Anpassen löschen): Ersetze in metadata [ROLLE] und [DATUM]. Den Rest kannst du so
+lassen. Ändere Schritte nur, wenn eure Abläufe anders sind, und halte dann die Prüffälle in pruef-faelle/ nach.
+-->
 # Wissen einpflegen
 
 Neues Wissen soll an genau einer Stelle stehen, mit Quelle, und alles, was davon abhängt, soll mitziehen. Gut ist das

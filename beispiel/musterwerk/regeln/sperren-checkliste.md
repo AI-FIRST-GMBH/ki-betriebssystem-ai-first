@@ -10,6 +10,7 @@ Gilt für: geteilter Agent und Automatisierungen
 | Kalender | löschen, auf Einladungen antworten | Termin anlegen, Termin ändern | lesen |
 | SharePoint | teilen, löschen, verschieben | keins | lesen; schreiben nur in „KI-Kontext“ für Besitzer |
 | Teams | senden, Dateien hochladen | keins | lesen im Kanal „Fürs Wiki“ |
+| Teams-App „Musterwerk-Meldungen“ (eigene App, kein Personenkonto) | alles außer posten im Kanal „Service-Entscheidungen“ | keins | posten nur in diesem Kanal, nach Freigabe-Katalog |
 | CRM | löschen, zusammenführen | bestehende Daten ändern | lesen, Notizen anlegen |
 | ERP | alles außer lesen | keins | lesen |
 Neues Werkzeug: aus, wenn es sendet, teilt, einlädt, veröffentlicht, löscht oder bezahlt. Im Zweifel aus und die IT fragen.

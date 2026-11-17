@@ -4,6 +4,7 @@
 | --- | --- |
 | Admin, Owner | die Person mit Verwaltungsrechten im KI-Tool; nur sie kann Einstellungen für alle ändern |
 | Agent | die KI, die mit dem Betriebssystem arbeitet und Aufgaben in mehreren Schritten selbst erledigt |
+| API | Schnittstelle, über die Programme miteinander sprechen, ohne Oberfläche |
 | Ampel | 🟢 macht der Agent selbst, 🟡 fragt er vorher, 🔴 tut er nie. Gilt für Handlungen, nicht für Skills |
 | Änderungsvorschlag | eine Änderung, die erst nach Freigabe gilt: im Start-Weg ein Vorschlag im Chat, im Ausbau-Weg ein Pull Request |
 | Anweisung | eine Regel, die nur als Text gilt. Der Agent hält sich daran, aber nichts hält ihn auf |
@@ -15,6 +16,7 @@
 | Freigabe-Katalog | Liste, was eine Automatisierung nach welcher Antwort eines Menschen tun darf |
 | Besitzer | die Person (Rolle), die entscheidet, was in einem Bereich oder Skill gilt |
 | Connector | die Verbindung des Agenten zu einem Tool, angemeldet mit dem Konto der Person |
+| Cowork | Arbeitsbereich in Claude (und in Microsoft Copilot), in dem der Agent längere Aufgaben erledigt, auch nach Zeitplan |
 | Entwurf | was der Agent nach außen höchstens erzeugt. Senden tut der Mensch |
 | „Fertig heißt …“ | die Prüfkriterien eines Skills: woran man ein gutes Ergebnis erkennt |
 | Freischalt-Gate | Testlauf, Gegenprobe der Sperren und Freigabe, bevor eine Automatisierung läuft |
@@ -27,6 +29,7 @@
 | Kontext-Hinweis | ein Logbuch-Eintrag, wenn Wissen fehlt oder dem Kontext widerspricht, mit Quelle |
 | Landkarte | das Verzeichnis der Daten außerhalb des Kontexts, mit den Grenzen dort (⛔) |
 | Lernschleife | alle Wege, auf denen das System durch Korrekturen und neues Wissen besser wird |
+| Markdown | einfaches Textformat mit wenigen Zeichen für Überschriften und Listen (`#`, `-`); alle Dateien hier sind Markdown (`.md`) |
 | Logbuch | ein kurzer Eintrag je erledigter Aufgabe: was, wann, welcher Skill, Link |
 | MCP | offener Standard, über den Agenten mit Tools verbunden werden |
 | Mess-Fall | eine eingefrorene Frage oder Bitte, mit der man Auffindbarkeit und Skill-Wahl misst |
@@ -43,8 +46,10 @@
 | Sperre | eine technische Grenze: das Tool verhindert eine Aktion |
 | Start-Weg, Ausbau-Weg | Start-Weg: alles im KI-Tool, ohne Programmieren. Ausbau-Weg: alles als Dateien in einem Repository |
 | Subagent | ein zweiter Agent, den der Agent für eine Teilaufgabe startet und der nur sieht, was er ihm mitgibt |
+| Thread | ein Antwortverlauf unter einer einzelnen Nachricht in einem Chat-Tool |
 | Tools | die Systeme, mit denen der Agent arbeitet, etwa Mail, Kalender, CRM und Ablage |
 | Vertrag zur Auftragsverarbeitung | Vertrag nach Datenschutzrecht, in dem der Anbieter zusagt, eure Daten nur nach euren Vorgaben zu verarbeiten (kurz AVV, englisch DPA) |
 | Werkzeug | eine einzelne Aktion eines Connectors, etwa „Mail senden“ |
 | Wissensbasis | anderes Wort für den Kontext: alle Kontext-Dateien mit Index und Landkarte |
+| Workflow | eine Kette von Schritten mit Auslöser, die ein Tool automatisch ausführt (z. B. Zeitplan → Agent → Ergebnis ablegen) |
 | Workspace, Tenant | die Umgebung eurer Firma im KI-Tool bzw. in Microsoft 365, mit gemeinsamen Einstellungen |

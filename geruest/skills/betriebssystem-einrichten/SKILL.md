@@ -9,6 +9,10 @@ metadata:
   ampel: "Grün: Texte schreiben, Vorlagen ausfüllen, lesen · Gelb: Gedächtnis-Eintrag auf Bitte · Rot: Einstellungen, Rechte oder Sperren selbst ändern, etwas senden"
   messwert: "Stunden bis zur ersten freigegebenen Kern-Anweisung; Anteil der Punkte in der Übersicht, die beim ersten Lauf belegt sind"
 ---
+<!--
+Ausfüllhilfe (diesen Block nach dem Anpassen löschen): Ersetze in metadata [ROLLE] und [DATUM]. Den Rest kannst du so
+lassen. Ändere Schritte nur, wenn eure Abläufe anders sind, und halte dann die Prüffälle in pruef-faelle/ nach.
+-->
 # KI-Betriebssystem einrichten
 
 Die Person soll nach diesem Lauf ein funktionierendes Grundgerüst haben: Kern-Anweisung, persönliche Anweisung, Ampel und
@@ -25,7 +29,7 @@ ihr genau, wo. Rechte gibst du dir nie selbst.
 `geruest/`. Die Pfade in diesem Skill beziehen sich auf das Repository; die anderen Skills beziehen sich auf euer
 ausgefülltes Gerüst (dort heißt es z. B. `regeln/ampel.md` statt `geruest/regeln/ampel.md`). Fehlen dir diese Dateien, bitte
 die Person, das Repository als ZIP herunterzuladen und die Ordner `konzept/`, `werkzeuge/` und `geruest/` bereitzustellen,
-z. B. als Projektdateien, als Wissen oder als Dateien im Skill (`werkzeuge/<tool>.md` nennt den Weg). Geht das nicht, bitte
+z. B. als Projektdateien oder als Wissen (`werkzeuge/<tool>.md`, Abschnitt „Einrichtungs-Skill bereitstellen“). Geht das nicht, bitte
 sie, die Datei, die du gerade brauchst, in den Chat einzufügen. Ohne `werkzeuge/<tool>.md` markierst du jede Tool-Angabe
 als [OFFEN: in der Doku des Anbieters prüfen], statt sie zu raten.
 
@@ -45,7 +49,7 @@ Pause an.
    - Lies `werkzeuge/<tool>.md`. Gibt es keine Seite für dieses Tool, nimm `werkzeuge/repository.md` als Muster und markiere
      Tool-Angaben als [OFFEN].
    - Frag, wer die Person ist: KI-Verantwortliche für die Firma (dann führst du alle Schritte) oder einzelne Person im Team,
-     für die schon alles steht (dann nur Schritte 5, 8 und 10).
+     für die schon alles steht (dann nur Schritte 5 und 10, dazu aus Schritt 8 nur, wie Korrekturen eingeordnet werden).
 1. **Rahmen klären**, weil ohne passenden Tarif keine echten Daten hineindürfen.
    - Anbieter-Check (`geruest/regeln/anbieter-check.md`): Frag die Fragen 1 bis 3 (Training aus, Vertrag zur
      Auftragsverarbeitung, Datenort). Kennt die Person die Antwort nicht, bleibt der Punkt offen; weiter nur mit erfundenen
@@ -54,7 +58,7 @@ Pause an.
      (zwei bis drei Personen, als Rollen)? Sind Datenschutz und Betriebsrat eingebunden?
    - Teamregel Gedächtnis: an oder aus? Vorschlag: aus, oder an mit der Regel „nur speichern, worum die Person ausdrücklich
      bittet“, weil Firmenwissen in den Kontext gehört (`konzept/01-agent.md`, Abschnitt Gedächtnis). Wo man es schaltet,
-     steht in `werkzeuge/<tool>.md`.
+     steht in `werkzeuge/<tool>.md`. Sag dazu, wenn das Abschalten dort gespeicherte Erinnerungen aller löscht.
 2. **Kern-Anweisung ausfüllen** (`geruest/AGENTS.md`). Kläre zuerst, wo das Team mit dem Agenten arbeitet: im normalen
    Chat oder in einem geteilten Agenten bzw. Projekt. Mach einen Vorschlag aus `werkzeuge/<tool>.md` und nenne den Grund.
    Davon hängt ab, in welches Feld die Kern-Anweisung kommt, wie viele Zeichen es fasst und wo Index, Landkarte und

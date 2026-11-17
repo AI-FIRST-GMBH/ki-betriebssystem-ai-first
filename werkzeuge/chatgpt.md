@@ -64,6 +64,14 @@ Was rot ist, schaltet der Admin oder Besitzer des Workspaces ab, nicht die einze
   [OFFEN: ob ein bestehender Workspace nachträglich umziehen kann]
 - Trag die Antworten in den [Anbieter-Check](../geruest/regeln/anbieter-check.md) ein. Keine Rechtsberatung.
 
+## Einrichtungs-Skill bereitstellen
+1. Pack den Ordner `geruest/skills/betriebssystem-einrichten/` als ZIP und lade ihn so hoch, wie es oben in der Zeile
+   „Skills“ steht.
+2. Leg `konzept/README.md`, diese Seite und den Ordner `geruest/` dorthin, wo der Agent Dateien liest (Zeile
+   „Kontext-Dateien“ oben). Für die Einrichtung reicht das; die Vorlagen verschiebst du danach an ihren Platz.
+3. Sag dem Agenten: „Richte unser KI-Betriebssystem ein.“
+[OFFEN: ob der Agent zusätzliche Dateien im ZIP des Skills liest; dann könnten die Vorlagen direkt mit in den Skill]
+
 ## So erkennt der Einrichtungs-Skill dieses Tool
 - **Woran der Agent merkt, dass er in ChatGPT läuft:** an seiner eigenen Umgebung (Name des Produkts in seinen Vorgaben,
   Projekte, Plugins, Scheduled). [OFFEN: OpenAI dokumentiert kein festes Merkmal dafür] Ist er unsicher, fragt er die Person.

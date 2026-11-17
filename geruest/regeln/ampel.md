@@ -15,6 +15,8 @@ Ordne jede Handlung einzeln ein.
 🔴 Nie: senden, veröffentlichen, löschen, bezahlen, Daten an Dritte geben, [WEITERES].
 Veröffentlichen heißt auch: einen Status setzen oder einen Knopf drücken, der etwas auslöst.
 Die ⛔-Grenzen in der Landkarte gelten immer.
+Einzige Ausnahme von „senden“: Automatisierungen melden ihr Ergebnis und ihre Fragen als eigene App in [KANAL], in dem nur
+[ROLLEN] sind, nach dem Freigabe-Katalog. Nie im Namen einer Person, nie nach außen.
 
 ## Fehlt eine Handlung oben, prüf der Reihe nach
 1. Sieht es jemand außerhalb von [FIRMENNAME], oder fließt Geld? → 🔴

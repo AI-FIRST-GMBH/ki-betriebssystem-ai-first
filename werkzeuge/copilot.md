@@ -71,6 +71,14 @@ Automate im Spiel sind, im Power Platform Admin Center. Trag das Ergebnis in die
 - Keine Rechtsberatung. Klärt Vertrag, Datenort und Modelle mit Datenschutz und IT, Fragen dazu in
   [geruest/regeln/anbieter-check.md](../geruest/regeln/anbieter-check.md).
 
+## Einrichtungs-Skill bereitstellen
+1. Pack den Ordner `geruest/skills/betriebssystem-einrichten/` als ZIP und lade ihn so hoch, wie es oben in der Zeile
+   „Skills“ steht.
+2. Leg `konzept/README.md`, diese Seite und den Ordner `geruest/` dorthin, wo der Agent Dateien liest (Zeile
+   „Kontext-Dateien“ oben). Für die Einrichtung reicht das; die Vorlagen verschiebst du danach an ihren Platz.
+3. Sag dem Agenten: „Richte unser KI-Betriebssystem ein.“
+[OFFEN: ob der Agent zusätzliche Dateien im ZIP des Skills liest; dann könnten die Vorlagen direkt mit in den Skill]
+
 ## So erkennt der Einrichtungs-Skill dieses Tool
 - **Woran du merkst, dass du in Copilot läufst:** Du bist ein Agent in Microsoft 365 Copilot, wenn deine Anweisung im
   Agent Builder oder in Copilot Studio steht und die Person dich über die Agenten-Liste oder per @ aufruft; im Eingabefeld

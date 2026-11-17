@@ -20,6 +20,7 @@ Gilt für: [Chat | geteilter Agent | Automatisierungen | Browser-Steuerung]
 | [CRM] | löschen, zusammenführen | bestehende Daten ändern | lesen, anlegen, Notizen |
 | [WEITERES TOOL] | [ ] | [ ] | [ ] |
 Neues Werkzeug: aus, wenn es sendet, teilt, einlädt, veröffentlicht, löscht oder bezahlt. Im Zweifel aus und [ROLLE] fragen.
+Ausnahme für Meldungen von Automatisierungen: eine eigene App, die nur in [KANAL] posten darf, als eigene Zeile führen.
 
 ## 2. Nie zusammen ohne Bestätigung
 Kein Agent und keine Automatisierung hat zugleich vertrauliche Daten, fremde Inhalte und einen Weg nach außen, ohne dass

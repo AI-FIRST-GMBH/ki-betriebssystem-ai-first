@@ -21,7 +21,7 @@ Wiederholung:  neu heißt: Mails seit dem letzten Lauf-Nachweis, höchstens 14 T
 Lauf-Nachweis: je Lauf ein Eintrag in der Liste „KI-Logbuch“, auch ohne Arbeit:
                „Service-Anfragen TT.MM. HH:MM: x neu, y Entwürfe, z Fragen, Sperren ok“, nur Zahlen
 Meldung:       nur, wenn die Leitung Service entscheiden muss: höchstens eine Nachricht je Lauf im Teams-Kanal
-               „Service-Entscheidungen“, über die eigene App; Fall im Freigabe-Katalog: keiner
+               „Service-Entscheidungen“, über die eigene App „Musterwerk-Meldungen“; Fall im Freigabe-Katalog: keiner
 Fehler:        Erledigtes bleibt, Eintrag Typ „Fehler“, kein zweiter Versuch; der nächste Lauf holt nach.
 Stop-Weg:      Agent in Copilot Studio ausschalten (IT oder Leitung Service) · getestet am [OFFEN: Datum Testlauf]
 Besitzer:      Leitung Service · Status: Entwurf

@@ -9,6 +9,10 @@ metadata:
   ampel: "Grün: Interview, Entwurf von SKILL.md und Prüffällen · Gelb: Skill für alle bereitstellen (nur der Besitzer) · Rot: echte Kunden- oder Personendaten in Beispiele oder Prüffälle"
   messwert: "Prüffälle beim ersten Lauf bestanden; echte Läufe in Folge ohne inhaltliche Korrektur"
 ---
+<!--
+Ausfüllhilfe (diesen Block nach dem Anpassen löschen): Ersetze in metadata [ROLLE] und [DATUM]. Den Rest kannst du so
+lassen. Ändere Schritte nur, wenn eure Abläufe anders sind, und halte dann die Prüffälle in pruef-faelle/ nach.
+-->
 # Skill bauen per Interview
 
 Ein guter Skill gibt dem Agenten einen Rahmen: Auslöser, Ergebnis mit prüfbaren Kriterien, Tools und Rechte, Wissen.
