@@ -9,7 +9,7 @@ Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
 - Jeder Ort bekommt mindestens eine ⛔-Grenze. Typisch: Status oder Knöpfe, die etwas auslösen (eine Mail an Kunden,
   eine Veröffentlichung). Solche Stellen lassen sich oft nicht technisch sperren, darum stehen sie hier.
 - Ein neues Tool oder ein neuer Ordner kommt hier hinein, bevor der Agent ihn nutzt.
-- Format je Zeile: - [Ort](Link): wofür, ein Satz. Was erlaubt ist. ⛔ Grenze.
+- Format je Zeile: - [Ort](LINK): wofür, ein Satz. Was erlaubt ist. ⛔ Grenze.
 -->
 
 ## [Kunden und Aufträge]

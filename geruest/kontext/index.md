@@ -8,7 +8,7 @@ Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
 - Schreib die Zeilen nicht frei, sondern lass sie vom Agenten aus den Beschreibungen erzeugen
   („Erzeuge den Index neu aus den beschreibung-Feldern“). So bleibt der Index richtig.
 - Ziel: unter 900 Zeichen, damit er in jede Anweisung passt.
-- Format je Zeile: - [Bereich](ordner/index.md): Was darin steht; wann man ihn braucht. · Dateien: [a](ordner/a.md) · [b](ordner/b.md)
+- Format je Zeile: - [Bereich](ORDNER/index.md): Was darin steht; wann man ihn braucht. · Dateien: [a](ORDNER/DATEI-A.md) · [b](ORDNER/DATEI-B.md)
 -->
 
 - [Firma](firma/index.md): [Steckbrief, Angebot, Zielgruppe, wie wir schreiben]; bei allem, was die Firma beschreibt. · Dateien: [Vorlage Thema](firma/thema-vorlage.md)

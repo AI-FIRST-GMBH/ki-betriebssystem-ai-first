@@ -28,5 +28,5 @@ Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
 - [OFFEN: Was fehlt? · klärt: ROLLE]
 - [WIDERSPRUCH: Bestand sagt … [QUELLE, DATUM]; DOKUMENT (DATUM) sagt …; Entscheidung BESITZER offen]
 
-Siehe auch: [THEMA](datei.md) · [THEMA](../bereich/datei.md)
+Siehe auch: [THEMA](DATEI.md) · [THEMA](../BEREICH/DATEI.md)
 Quellen: Ansage [ROLLE], [TT.MM.JJJJ] · [DOKUMENT, Stand, Ort oder Link]
