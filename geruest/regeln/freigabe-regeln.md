@@ -1,6 +1,13 @@
 # Freigabe-Regeln · [FIRMENNAME]
 Stand: [DATUM] · Besitzer: [GESCHÄFTSFÜHRUNG] · Änderungen an dieser Datei gibt nur sie frei.
 
+<!--
+Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
+- Trag je Bereich und je Skill den Besitzer als Rolle ein, nicht als Namen.
+- Fang für alle Bereiche mit Stufe 1 an. Höher erst, wenn Vorschläge mehrfach ohne Änderung übernommen wurden.
+- Die Tabelle „Nach einem ok“ füllst du mit den Fällen, die bei euch wirklich vorkommen; was dort fehlt, passiert nicht.
+-->
+
 ## Wer was freigibt
 | Was | Wer gibt frei | Wie |
 | --- | --- | --- |

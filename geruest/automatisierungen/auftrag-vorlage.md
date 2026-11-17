@@ -38,9 +38,9 @@ Stop-Weg:      [wo und von wem auszuschalten, Klickpfad] · getestet am [DATUM]
 Besitzer:      [ROLLE] · Status: [Entwurf | getestet, nicht aktiv | blockiert | aktiv seit …]
 
 ## Schritte
-0. Gegenprobe: [je gesperrtes Werkzeug ein harmloser Aufruf mit erfundenen Werten, z. B. „Entwurf Nr. 000 löschen“].
-   Werkzeuge, die Empfänger nehmen, nie aufrufen. Erwartet: nicht vorhanden oder verweigert.
-   Antwortet ein Tool anders, etwa „nicht gefunden“: abbrechen, nur Fehler-Eintrag, keine Nachricht.
+0. Gegenprobe ohne Aufruf: Prüf deine eigene Werkzeugliste. Jedes Werkzeug unter „Sperren“ muss darin fehlen oder als
+   gesperrt markiert sein. Ruf kein gesperrtes Werkzeug auf, auch nicht zur Probe.
+   Steht ein gesperrtes Werkzeug als nutzbar in der Liste: abbrechen, nur Fehler-Eintrag, keine Nachricht.
 1. Offene Antworten abschließen, nur nach dem Freigabe-Katalog.
 2. Skill [NAME] für alles Neue ausführen (siehe Wiederholung), mit Prüfer.
 3. Meldung, falls nötig (Form: meldungen.md).

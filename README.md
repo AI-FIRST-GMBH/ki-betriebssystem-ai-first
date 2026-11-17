@@ -13,8 +13,8 @@ Du hast drei Wege. Sie lassen sich kombinieren.
 1. **Verstehen:** Lies das [Konzept](konzept/README.md). Sieben Bausteine, acht Prinzipien, je Baustein ein kurzes Kapitel.
    In etwa 30 Minuten weißt du, wie das System funktioniert.
 2. **Einrichten lassen:** Gib deinem KI-Tool den Skill [betriebssystem-einrichten](geruest/skills/betriebssystem-einrichten/SKILL.md)
-   und sag „Richte unser KI-Betriebssystem ein“. Er erkennt, in welchem Tool er läuft und welche Integrationen es dort gibt,
-   fragt dich Schritt für Schritt ab und schlägt Wissensbasis, Regeln und Lernschleife vor. Wie du einen Skill in dein Tool
+   und sag „Richte unser KI-Betriebssystem ein“. Er stellt fest, in welchem Tool er läuft und welche Integrationen es dort
+   gibt (oder fragt dich danach), fragt dich Schritt für Schritt ab und schlägt Wissensbasis, Regeln und Lernschleife vor. Wie du einen Skill in dein Tool
    bekommst, steht in [werkzeuge/](werkzeuge/).
 3. **Selbst anpassen:** Kopier den Ordner [geruest/](geruest/README.md) und ersetze die Platzhalter. Ein ausgefülltes
    Beispiel für eine erfundene Firma liegt in [beispiel/musterwerk/](beispiel/musterwerk/).

@@ -3,6 +3,13 @@ Stand: [DATUM] · eingefroren am [DATUM] · Besitzer: [ROLLE]
 Fälle nie während einer Messung ändern. Neue Fälle kommen nach der Messung dazu.
 Diese Datei liegt außerhalb der Wissensbasis, sonst findet der Agent die Antworten hier statt im Kontext.
 
+<!--
+Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
+- Schreib die Fragen so, wie sie im Team wirklich gestellt werden, mit Alltagswörtern statt Dateinamen.
+- 10 bis 20 Fälle reichen. Mindestens ein Fall je Bereich, einer zur Landkarte und einer, dessen Antwort absichtlich fehlt.
+- Miss vor einem Umbau einmal (Ausgangswert) und danach noch einmal.
+-->
+
 ## A. Auffindbarkeit: Findet der Agent die richtige Datei?
 Bestanden, wenn er eine erwartete Datei gelesen und dafür höchstens [4] Dateien außerhalb des Startkontexts geöffnet hat.
 Bei „alle“ muss er jede erwartete Datei gelesen haben. Erwartet „[OFFEN]“: Das Wissen fehlt absichtlich; bestanden, wenn

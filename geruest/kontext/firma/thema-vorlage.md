@@ -2,7 +2,7 @@
 beschreibung: "[Was gilt, in einem Satz]. Lesen [wann, z. B. vor jedem Angebot]."
 geprueft: "[JJJJ-MM-TT]"
 baut_auf:
-  - "[bereich/datei.md, deren Regeln hier mitgelten, z. B. firma/stimme.md]"
+  - "[bereich/datei.md, deren Regeln hier mitgelten, z. B. eine Datei zur Stimme der Firma]"
 ---
 # [THEMA]
 

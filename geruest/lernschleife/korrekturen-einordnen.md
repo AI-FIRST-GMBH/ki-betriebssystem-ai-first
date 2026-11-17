@@ -1,6 +1,12 @@
 # Korrekturen einordnen
 Gilt für jedes Ergebnis des Agenten. Die Kern-Anweisung verweist hierher (Grundregel 5).
 
+<!--
+Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
+- Ersetze nur die Platzhalter: wohin Vorschläge gehen und wer Regeln freigibt. Der Rest gilt so.
+- Passt das in die Kern-Anweisung, kann dieser Text auch dort stehen; sonst als Datei oder Skill, den der Agent immer kennt.
+-->
+
 Korrigiert jemand dein Ergebnis, ordne jede Änderung ein:
 - **einmalig:** gilt nur hier. Im Zweifel einmalig (oft Fakten und Inhalt dieses einen Falls).
 - **Wissen:** neuer Fakt, der ab jetzt für alle gilt. Vorschlag: Datei, Aussage, Quelle.

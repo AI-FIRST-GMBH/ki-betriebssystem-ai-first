@@ -22,20 +22,26 @@ machst du selbst: Texte schreiben, Vorlagen ausfüllen, prüfen. Schalter, Anmel
 ihr genau, wo. Rechte gibst du dir nie selbst.
 
 **Was du dafür liest:** das Konzept (`konzept/README.md`), die Seite zum Tool (`werkzeuge/<tool>.md`) und die Vorlagen in
-`geruest/`. Fehlen dir diese Dateien, bitte die Person, das Repository als ZIP herunterzuladen und die Ordner `konzept/`,
-`werkzeuge/` und `geruest/` bereitzustellen (z. B. als Projektdateien oder Wissen). Ohne `werkzeuge/<tool>.md` markierst du
-jede Tool-Angabe als [OFFEN: in der Doku des Anbieters prüfen], statt sie zu raten.
+`geruest/`. Die Pfade in diesem Skill beziehen sich auf das Repository; die anderen Skills beziehen sich auf euer
+ausgefülltes Gerüst (dort heißt es z. B. `regeln/ampel.md` statt `geruest/regeln/ampel.md`). Fehlen dir diese Dateien, bitte
+die Person, das Repository als ZIP herunterzuladen und die Ordner `konzept/`, `werkzeuge/` und `geruest/` bereitzustellen,
+z. B. als Projektdateien, als Wissen oder als Dateien im Skill (`werkzeuge/<tool>.md` nennt den Weg). Geht das nicht, bitte
+sie, die Datei, die du gerade brauchst, in den Chat einzufügen. Ohne `werkzeuge/<tool>.md` markierst du jede Tool-Angabe
+als [OFFEN: in der Doku des Anbieters prüfen], statt sie zu raten.
 
 **Fortsetzen:** Sagt die Person „weiter mit der Einrichtung“, frag nach der letzten Übersicht oder den schon ausgefüllten
-Dateien, hak ab, was belegt ist, und mach beim ersten offenen Schritt weiter. Bietet nach Schritt 5 und nach Schritt 7 eine
+Dateien, hak ab, was belegt ist, und mach beim ersten offenen Schritt weiter. Biete nach Schritt 5 und nach Schritt 7 eine
 Pause an.
 
 ## Schritte
 0. **Umgebung erkennen**, weil jede weitere Angabe vom Tool abhängt.
    - Stell fest, in welchem KI-Tool du läufst, und sag es der Person. Bist du unsicher, frag.
    - Nenne die Integrationen und Werkzeuge, die du gerade nutzen kannst (deine eigene Werkzeugliste), in einer kurzen Liste:
-     Mail, Kalender, Ablage, Chat, CRM, Sonstiges, je mit „lesen“, „schreiben“, „senden“, soweit erkennbar. Siehst du sie
-     nicht, sag der Person, wo sie im Tool nachschauen kann (aus `werkzeuge/<tool>.md`).
+     Mail, Kalender, Ablage, Chat, CRM, Sonstiges, je mit „lesen“, „schreiben“, „senden“, soweit erkennbar. In manchen Tools
+     siehst du Integrationen erst, wenn die Person sie im Chat hinzufügt (z. B. mit „@“); `werkzeuge/<tool>.md` sagt, wie.
+     Siehst du sie trotzdem nicht, sag der Person, wo sie im Tool nachschauen kann, und lass sie dir die Liste nennen.
+   - Lesetest: je Integration ein harmloser Lesezugriff auf etwas aus dem eigenen Bestand der Person (z. B. ihr nächster
+     Termin). Nie schreiben oder senden. Ist der Anbieter-Check aus Schritt 1 noch offen, mach den Lesetest erst danach.
    - Lies `werkzeuge/<tool>.md`. Gibt es keine Seite für dieses Tool, nimm `werkzeuge/repository.md` als Muster und markiere
      Tool-Angaben als [OFFEN].
    - Frag, wer die Person ist: KI-Verantwortliche für die Firma (dann führst du alle Schritte) oder einzelne Person im Team,
@@ -46,7 +52,13 @@ Pause an.
      Daten, bis er geklärt ist.
    - Wer verantwortet das System (Rolle)? Wer ist Geschäftsführung im Sinne der Freigaben? Wer ist in der Pilotgruppe
      (zwei bis drei Personen, als Rollen)? Sind Datenschutz und Betriebsrat eingebunden?
-2. **Kern-Anweisung ausfüllen** (`geruest/AGENTS.md`). Frag nacheinander: was die Firma für wen macht (ein Satz), Du oder
+   - Teamregel Gedächtnis: an oder aus? Vorschlag: aus, oder an mit der Regel „nur speichern, worum die Person ausdrücklich
+     bittet“, weil Firmenwissen in den Kontext gehört (`konzept/01-agent.md`, Abschnitt Gedächtnis). Wo man es schaltet,
+     steht in `werkzeuge/<tool>.md`.
+2. **Kern-Anweisung ausfüllen** (`geruest/AGENTS.md`). Kläre zuerst, wo das Team mit dem Agenten arbeitet: im normalen
+   Chat oder in einem geteilten Agenten bzw. Projekt. Mach einen Vorschlag aus `werkzeuge/<tool>.md` und nenne den Grund.
+   Davon hängt ab, in welches Feld die Kern-Anweisung kommt, wie viele Zeichen es fasst und wo Index, Landkarte und
+   persönliche Anweisung wirken. Dann frag nacheinander: was die Firma für wen macht (ein Satz), Du oder
    Sie, wo Index, Landkarte und Logbuch liegen werden (Vorschlag aus `werkzeuge/<tool>.md`), was über die Standard-Ampel
    hinaus grün, gelb oder rot ist. Gib den fertigen Text aus und zähl die Zeichen. Er muss in das Feld passen, das
    `werkzeuge/<tool>.md` nennt; ist er zu lang, kürze ihn und lagere aus.
@@ -66,7 +78,9 @@ Pause an.
 5. **Persönliche Anweisung** (`geruest/persoenliche-anweisung.md`). Frag nacheinander nach Rolle, was nicht bei ihr liegt
    (Thema → wer entscheidet), Zielen für drei bis sechs Monate, was sie vom Agenten erwartet, wie sie arbeitet und was er nie
    in ihrem Namen tun soll. Bleibt eine Antwort vage, frag nach einem Beispiel aus der letzten Woche. Gib den fertigen Text
-   aus und sag, wo er hinkommt. Kläre, ob das Gedächtnis an oder aus ist (Teamregel aus Schritt 1).
+   aus und sag, wo er hinkommt. Wirkt die persönliche Anweisung am Ort aus Schritt 2 nicht (z. B. nicht in geteilten
+   Agenten, siehe `werkzeuge/<tool>.md`), sag das offen und nenne den Weg, den die Werkzeug-Seite dafür hat, sonst
+   [OFFEN]. Erinnere an die Teamregel zum Gedächtnis aus Schritt 1.
 6. **Ersten Bereich füllen.** Wähl mit der Person den Bereich, in dem sie Besitzer ist (meist „Firma“), und arbeite nach
    dem Skill `bereich-interview`. Ziel: drei bis fünf Kontext-Dateien mit Quellen.
 7. **Ersten Skill bauen.** Frag nach einer Aufgabe, die jede Woche vorkommt und ein prüfbares Ergebnis hat. Arbeite nach dem

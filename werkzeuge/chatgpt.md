@@ -9,7 +9,8 @@ Enterprise- oder Edu-Workspace (siehe unten). Private Tarife (Free, Go, Plus, Pr
 **Was gut und was schwierig ist:** Gut ist, dass ChatGPT alle Bausteine mitbringt: geteilte Projekte mit Anweisung und
 Dateien, Skills, Apps mit fein einstellbaren Aktionen und geplante Aufgaben. Schwierig ist, dass das Wissen an mehreren
 Stellen liegen muss, weil Projektdateien auf 40 begrenzt sind und geplante Aufgaben sie nicht lesen. Dazu ändern sich
-Namen und Menüs oft (aus dem App-Verzeichnis wurde im Juli 2026 das Plugin-Verzeichnis), prüf Klickpfade also am Link.
+Namen und Menüs oft (aus dem App-Verzeichnis wurde im Juli 2026 das Plugin-Verzeichnis,
+[Plugins](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt)), prüf Klickpfade also am Link.
 
 ## Wo kommt was hin?
 | Was | Wohin in ChatGPT (Klickpfad) | Grenzen | Beleg |

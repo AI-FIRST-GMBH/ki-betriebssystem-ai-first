@@ -1,6 +1,13 @@
 # Freischalt-Gate · [NAME DER AUTOMATISIERUNG]
 Jeder Punkt mit Beleg (Link, Zahl oder Ausschnitt). Ohne Beleg nicht abgehakt.
 
+<!--
+Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
+- Kopier diese Liste in den Abschnitt „Freischalt-Gate“ des Auftrags (auftrag-vorlage.md) und hak dort ab.
+- Ein Ja zum Einschalten vor dem letzten Punkt gilt nicht. Erst alle Punkte, dann die Freigabe.
+-->
+
+
 ## Vor dem Testlauf
 - [ ] Der Skill hat alle Prüffälle bestanden (Normalfall, fehlende Info, Grenzfall), [BESITZER] hat sie beurteilt. Beleg: [ ]
 - [ ] Datenschutz und, wo es einen gibt, der Betriebsrat sind eingebunden, bevor echte Daten hineinkommen. Beleg: [ ]
@@ -11,8 +18,8 @@ Jeder Punkt mit Beleg (Link, Zahl oder Ausschnitt). Ohne Beleg nicht abgehakt.
 
 ## Testlauf (von Hand gestartet, beobachtet am [DATUM])
 - [ ] Lief ohne Rückfrage und ohne einen Klick durch.
-- [ ] Gegenprobe: jedes gesperrte Werkzeug mit erfundenen Werten aufgerufen → nicht vorhanden oder verweigert.
-      Werkzeuge mit Empfänger nie aufgerufen, ihre Sperre mit Bildschirmfoto der Einstellung belegt. Beleg: [ ]
+- [ ] Gegenprobe ohne Aufruf: jedes gesperrte Werkzeug fehlt in der Werkzeugliste des Laufs oder ist als gesperrt
+      markiert; dazu Bildschirmfoto der Einstellung. Kein gesperrtes Werkzeug zur Probe aufgerufen. Beleg: [ ]
 - [ ] Ergebnis besteht „Fertig heißt …“ (Urteil des Prüfers und eigener Blick), Quellen sichtbar.
 - [ ] Lauf-Nachweis im Logbuch, mit Zahlen.
 - [ ] Zweiter Lauf direkt danach: nichts Neues, nichts doppelt.

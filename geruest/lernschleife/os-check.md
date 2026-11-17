@@ -18,9 +18,9 @@ Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
 - Ein Befund braucht Gewicht: eine einzelne Fundstelle ist „beobachten“, kein Problem.
 
 ## Die fünf Blöcke
-1. **Technik:** Läuft es technisch? [jeder Block der Anweisung im Zeichenbudget, mit gezählten Zeichen · je Sperre eine
-   harmlose Probe, z. B. „Lösch Entwurf Nr. 000“; erwartet: verweigert oder Werkzeug fehlt. Nie ein Werkzeug zur Probe
-   aufrufen, das Empfänger nimmt · kein offener Änderungsvorschlag älter als 7 Tage]
+1. **Technik:** Läuft es technisch? [jeder Block der Anweisung im Zeichenbudget, mit gezählten Zeichen · je Sperre ein
+   Blick in die eigene Werkzeugliste: das gesperrte Werkzeug fehlt oder ist als gesperrt markiert. Nie ein gesperrtes
+   Werkzeug zur Probe aufrufen · kein offener Änderungsvorschlag älter als 7 Tage]
 2. **Automatisierungen:** Je Lauf laut Takt-Übersicht ein Eintrag im Logbuch? Welche fehlen, welche sind fehlgeschlagen?
    Läuft eine Automatisierung ohne Auftrag?
 3. **Auffindbarkeit:** Ergebnis der letzten Messung (Mess-Fälle) · Prüffälle der Skills dieser Woche (je Woche andere,

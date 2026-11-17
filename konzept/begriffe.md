@@ -10,6 +10,9 @@
 | Auftrag | Datei je Automatisierung: Skill, Auslöser, Tools, Ergebnisort, was sie nie darf |
 | Automatisierung | eine Aufgabe, die der Agent ohne Bitte erledigt, nach Zeitplan oder Ereignis |
 | Bereich | ein Ordner im Kontext für ein Arbeitsgebiet, mit einem Besitzer |
+| CI | automatische Prüfung bei jeder Änderung in einem Repository (englisch „Continuous Integration“), z. B. mit GitHub Actions |
+| Evals | englisch für Prüffälle; manche Tools haben dafür eine eigene Funktion |
+| Freigabe-Katalog | Liste, was eine Automatisierung nach welcher Antwort eines Menschen tun darf |
 | Besitzer | die Person (Rolle), die entscheidet, was in einem Bereich oder Skill gilt |
 | Connector | die Verbindung des Agenten zu einem Tool, angemeldet mit dem Konto der Person |
 | Entwurf | was der Agent nach außen höchstens erzeugt. Senden tut der Mensch |
@@ -29,6 +32,7 @@
 | Mess-Fall | eine eingefrorene Frage oder Bitte, mit der man Auffindbarkeit und Skill-Wahl misst |
 | OS-Check | der wöchentliche Check, ob das System funktioniert |
 | persönliche Anweisung | Rolle, Ziele und Antwortstil einer Person; liegt nur bei ihr |
+| Prompt | der Text, mit dem du der KI eine Aufgabe gibst |
 | Prüfer | ein zweiter, unabhängiger Agent, der ein Ergebnis mit Beleg prüft |
 | Prüffall | eine Beispiel-Aufgabe mit erwartetem Ergebnis, mit der man einen Skill testet |
 | Pull Request | im Repository ein Änderungsvorschlag, den ein Mensch prüft und freigibt, bevor er gilt |
@@ -40,5 +44,7 @@
 | Start-Weg, Ausbau-Weg | Start-Weg: alles im KI-Tool, ohne Programmieren. Ausbau-Weg: alles als Dateien in einem Repository |
 | Subagent | ein zweiter Agent, den der Agent für eine Teilaufgabe startet und der nur sieht, was er ihm mitgibt |
 | Tools | die Systeme, mit denen der Agent arbeitet, etwa Mail, Kalender, CRM und Ablage |
+| Vertrag zur Auftragsverarbeitung | Vertrag nach Datenschutzrecht, in dem der Anbieter zusagt, eure Daten nur nach euren Vorgaben zu verarbeiten (kurz AVV, englisch DPA) |
 | Werkzeug | eine einzelne Aktion eines Connectors, etwa „Mail senden“ |
+| Wissensbasis | anderes Wort für den Kontext: alle Kontext-Dateien mit Index und Landkarte |
 | Workspace, Tenant | die Umgebung eurer Firma im KI-Tool bzw. in Microsoft 365, mit gemeinsamen Einstellungen |

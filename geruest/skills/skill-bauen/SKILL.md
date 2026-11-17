@@ -25,8 +25,9 @@ die sie nie aufschreibt.
 3. **Lücken schließen**, immer eine Frage mit Vorschlag. Frag nach dem, was nie aufgeschrieben wird:
    Woran erkennst du sofort, dass ein Ergebnis schlecht ist? Welche Ausnahme kommt immer wieder? Was darf auf keinen Fall
    passieren? Was fragen Neue am häufigsten? Ist eine Antwort zu allgemein („gute Qualität“), frag nach dem letzten echten Fall.
-4. **Wissen abtrennen**, weil es sonst an zwei Stellen steht: Firmenwissen (Preise, Produkte, Zuständigkeiten) kommt nicht in
-   den Skill. Nenne die Kontext-Datei, in der es steht, oder liste es unter „Fehlt im Kontext“.
+4. **Wissen abtrennen**, weil es sonst an zwei Stellen steht: Firmenwissen (Produkte, Zuständigkeiten, Listenpreise) kommt nicht in
+   den Skill. Nenne die Kontext-Datei, in der es steht, oder das Tool, in dem es live steht (z. B. Preise im ERP), oder
+   liste es unter „Fehlt im Kontext“.
 5. **Rahmen klären:** Besitzer (Rolle), Tools mit Rechten im Klartext, was der Skill dort darf und was nie, Messwert.
 6. **„Fertig heißt …“ vorschlagen:** drei bis sieben Kriterien, die jemand ohne Vorwissen mit Ja oder Nein prüfen kann,
    möglichst durch Nachlesen oder Zählen, dazu der Beleg. Plus ein Punkt „Prüfer-Urteil liegt vor“.
@@ -51,8 +52,9 @@ die sie nie aufschreibt.
 
 ## Stolperfallen
 - Der Skill schreibt jeden Schritt vor und bricht beim ersten Sonderfall: Rahmen statt Weg, Schritte nur, wo die Reihenfolge zählt.
-- Preise oder Zuständigkeiten stehen im Skill und veralten: Wissen gehört in den Kontext.
+- Preise oder Zuständigkeiten stehen im Skill und veralten: Wissen gehört in den Kontext oder wird live im Tool gelesen.
 
 ## Gute Beispiele
 - „Das Angebot für Wartungsverträge mache ich jede Woche, kann das der Agent?“ → Skill `angebot-wartung` mit fünf Kriterien,
-  Wissen aus `vertrieb/preise.md`, drei Prüffällen, ein Punkt „Fehlt im Kontext: Rabattregel“.
+  Wissen aus einer Kontext-Datei zum Vertrieb, Preise live aus dem ERP, drei Prüffällen, ein Punkt „Fehlt im Kontext:
+  Rabattregel“ (erfundenes Beispiel).

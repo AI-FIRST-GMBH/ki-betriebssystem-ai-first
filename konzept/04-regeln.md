@@ -19,8 +19,10 @@ Vorlage: [../geruest/regeln/ampel.md](../geruest/regeln/ampel.md).
 ## Anweisung oder Sperre
 Eine Regel im Text ist eine **Anweisung**: Der Agent hält sich daran, aber nichts hält ihn auf. Eine **Sperre** ist eine
 Einstellung im Tool: Der Agent kann es dann nicht. Darum gilt: **Was rot ist, wird im Tool gesperrt.** Sendende, löschende
-und teilende Aktionen der Connectors schaltet ein Admin ab. Was sich nicht sperren lässt (Status, Knöpfe), steht als
-⛔-Grenze in der Landkarte und als Restrisiko im Sicherheitsdokument.
+und teilende Aktionen der Connectors schaltet ein Admin ab. Was sich nicht sperren lässt, steht als ⛔-Grenze in der
+Landkarte und als Restrisiko im Sicherheitsdokument. Das sind immer Status und Knöpfe, die etwas auslösen, und je nach Tool
+auch mehr: In manchen Tools lässt sich nur eine ganze App abschalten statt einzelner Aktionen, oder Aktionen, die an einem
+Skill hängen, gelten auch ohne Freigabe im Agenten. Welche Grenzen dein Tool hat, steht in [../werkzeuge/](../werkzeuge/).
 Vorlage: [../geruest/regeln/sperren-checkliste.md](../geruest/regeln/sperren-checkliste.md). Wo du was abschaltest:
 [../werkzeuge/](../werkzeuge/).
 

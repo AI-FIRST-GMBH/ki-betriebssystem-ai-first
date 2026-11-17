@@ -11,13 +11,14 @@ Bei einer Aufgabe, die regelmäßig kommt, gleich gut werden soll und ein prüfb
 | Was es ist | Wohin |
 | --- | --- |
 | gilt für jede Aufgabe | Kern-Anweisung |
-| Wissen, das dauerhaft gilt (Preise, Produkte, Zuständigkeiten) | Kontext |
+| Wissen, das dauerhaft gilt (Produkte, Zuständigkeiten, freigegebene Listenpreise, wenn kein Tool sie führt) | Kontext |
 | wie eine bestimmte Aufgabe erledigt wird | Skill |
 | gilt nur für eine Person | persönliche Anweisung |
 | soll ohne Bitte laufen | Automatisierung (derselbe Skill mit Auslöser) |
 
 **Der Skill sagt, wie. Der Kontext sagt, was gilt.** Ein Skill verweist deshalb auf Kontext-Dateien, statt sie
-abzuschreiben. Ändert sich ein Preis, ändert er sich an einer Stelle.
+abzuschreiben. Ändert sich eine Zuständigkeit, ändert sie sich an einer Stelle. Preise, die ein Tool führt, liest der
+Agent dort live.
 
 ## Wie der Agent den Skill findet
 Der Agent wählt nur anhand der **Beschreibung** (description). Sie sagt, was der Skill macht und wann er passt, mit echten

@@ -11,8 +11,9 @@ Hinein gehört nur, was dauerhaft gilt. Drei Prüffragen:
 1. Gilt es in drei Monaten noch?
 2. Dürfen es alle lesen, die Zugriff auf den Kontext haben?
 3. Würde jemand damit anders arbeiten?
-Nicht hinein gehören Kunden- und Personendaten, Mails, Gesprächsmitschriften, Preise und Bestände aus dem ERP und alles
-Vertrauliche. Das bleibt in den Tools; der Agent liest es dort bei Bedarf live. Die vollständige Liste:
+Nicht hinein gehören Kunden- und Personendaten, Mails, Gesprächsmitschriften, Preise und Bestände, die ein Tool wie das
+ERP führt, und alles Vertrauliche. Das bleibt in den Tools; der Agent liest es dort bei Bedarf live. Freigegebene
+Listenpreise dürfen in den Kontext, wenn kein Tool sie führt und sie sich selten ändern; kundenindividuelle Preise nie. Die vollständige Liste:
 [../geruest/regeln/nie-in-die-wissensbasis.md](../geruest/regeln/nie-in-die-wissensbasis.md).
 
 ## Wie der Kontext aufgebaut ist

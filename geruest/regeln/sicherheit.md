@@ -4,6 +4,13 @@ Weicht dieses Dokument von der Kern-Anweisung ab, gilt die Kern-Anweisung.
 „Technisch gesperrt“ heißt: Der Agent kann es nicht. „Regel“ heißt: Er soll es nicht, aber nichts hält ihn auf.
 Dieses Dokument ist keine Rechtsberatung. Klärt Vertrag und Datenschutz mit euren Fachleuten.
 
+<!--
+Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
+- Das Dokument ist für Menschen: alle, die mit dem Agenten arbeiten, sollen es in fünf Minuten lesen können.
+- Die Tabelle „Technisch gesperrt und nur Regel“ füllst du aus der Sperren-Checkliste (sperren-checkliste.md).
+- Die Notfallkarte braucht echte Klickpfade und echte Rollen. Druck sie aus oder heft sie dort an, wo das Team sie findet.
+-->
+
 ## Grundsätze
 1. Der Agent hat nie mehr Rechte als die Person, mit der er arbeitet.
 2. In die Wissensbasis kommt nur, was alle im Team sehen dürfen.

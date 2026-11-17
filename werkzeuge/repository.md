@@ -31,6 +31,7 @@ mehr Aufwand als der Start-Weg im KI-Tool, aber er erlaubt etwas, das der Start-
   Beispiel ist das Prüftor in [../pruefung/](../pruefung/README.md).
 - **Sperren als Code:** Viele Coding-Agenten erlauben Regeln, die bestimmte Werkzeuge oder Befehle vor der Ausführung
   blockieren. So wird „nie senden“ von einer Anweisung zu einer Sperre. Wie das geht, steht in der Doku deines Agenten.
+  [OFFEN: Doku-Links je Coding-Agent]
 - **Verlauf:** Die alte Fassung jeder Datei steht in der Historie. Deshalb gilt im Kontext „ersetzen statt anhängen“.
 
 ## Was du abschalten musst

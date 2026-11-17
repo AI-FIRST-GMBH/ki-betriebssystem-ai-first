@@ -62,7 +62,8 @@ Das System ist an kein bestimmtes KI-Tool gebunden. Dein Setup muss aber diese D
 1. **Einen Agenten**, der Aufgaben in mehreren Schritten ausführt und über Connectors eure Tools nutzt.
 2. **Ein aktuelles, leistungsfähiges Modell.** Welches, ist zweitrangig.
 3. **Einen Ort für Kontext und Skills**, an dem der Agent Dateien lesen kann. Ideal ist eine eingebaute Skill-Funktion.
-4. **Anweisungen, die immer gelten:** eine für alle und eine je Person.
+4. **Anweisungen, die immer gelten:** eine für alle und eine je Person. Wo ein Tool sie nicht überall anwendet, steht in
+   [../werkzeuge/](../werkzeuge/).
 5. **Auslöser für Automatisierungen**, nach Zeitplan oder bei einem Ereignis.
 
 Dazu kommen drei Dinge, die ihr selbst klären müsst: ein Tarif für Unternehmen mit Vertrag zur Auftragsverarbeitung, in

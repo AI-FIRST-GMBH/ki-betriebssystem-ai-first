@@ -1,6 +1,13 @@
 # Form der Meldungen · [FIRMENNAME]
 Gilt für jede Nachricht einer Automatisierung in [KANAL]. Aufträge verweisen hierher.
 
+<!--
+Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
+- Brauchst du erst, wenn eine Automatisierung Menschen etwas meldet oder fragt.
+- Wähl einen Kanal, in dem nur die Entscheider sind, und eine eigene App oder ein eigenes Konto als Absender.
+-->
+
+
 ## Grundregeln
 - Nur melden, was [ROLLE] tun oder entscheiden muss. Gibt es nichts, gibt es keine Nachricht.
 - Höchstens eine Nachricht je Lauf, eine Zeile je Sache, Ziel höchstens 30 Zeilen.

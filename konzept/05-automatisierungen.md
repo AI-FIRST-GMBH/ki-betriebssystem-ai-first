@@ -29,7 +29,8 @@ Vorlage: [../geruest/automatisierungen/auftrag-vorlage.md](../geruest/automatisi
 ## Das Freischalt-Gate
 Eingeschaltet wird erst nach sechs Stationen, jede mit Beleg:
 1. **Testlauf**, von Hand gestartet und beobachtet,
-2. **Gegenprobe der Sperren** mit erfundenen Werten (nie mit echten Empfängern),
+2. **Gegenprobe der Sperren** ohne Aufruf: Die gesperrten Werkzeuge fehlen in der Werkzeugliste, dazu ein Bildschirmfoto
+   der Einstellung,
 3. **Prüfer** hat das Ergebnis bestanden,
 4. **Fehler und Stop-Weg** ausprobiert,
 5. **Bewährung**, z. B. zwei Wochen mit wenig Nacharbeit,

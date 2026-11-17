@@ -26,6 +26,9 @@ Zu Beginn jeder Aufgabe weiß der Agent nur, was er liest. Deshalb liest er imme
 2. den **Index** des Kontexts: das Inhaltsverzeichnis des Firmenwissens,
 3. die **Landkarte**: wo Daten außerhalb liegen und was er dort nie tut,
 4. die **persönliche Anweisung** der Person ([../geruest/persoenliche-anweisung.md](../geruest/persoenliche-anweisung.md)).
+Nicht jedes Tool wendet jede dieser Anweisungen überall an: Manche ersetzen in geteilten Agenten oder Projekten die
+Anweisung für alle oder die persönliche Anweisung durch die des Agenten. Was in deinem Tool wo wirkt, steht in
+[../werkzeuge/](../werkzeuge/); im Zweifel kommt das Wichtigste in die Anweisung des geteilten Agenten.
 Alles andere lädt er erst, wenn die Aufgabe es braucht. Je weniger er am Anfang liest, desto besser bleibt er bei der
 Aufgabe. Die Kern-Anweisung verweist deshalb auf Wissen, statt es zu enthalten. Richtwert: Kern-Anweisung, Ampel, Index
 und Landkarte zusammen unter etwa 6.000 Zeichen.

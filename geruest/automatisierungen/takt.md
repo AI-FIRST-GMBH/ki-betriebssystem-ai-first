@@ -1,6 +1,12 @@
 # Takt-Übersicht · [FIRMENNAME]
 Stand: [DATUM] · Besitzer: [ROLLE] · Zeitzone: [Europe/Berlin]
 
+<!--
+Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
+- Eine Zeile je Automatisierung, auch für ausgeschaltete. Der Titelanfang muss genau so im Logbuch stehen, sonst findet
+  der OS-Check den Lauf nicht.
+-->
+
 | Automatisierung | Takt | Neue Fragen an Menschen | Lauf-Nachweis: Titel beginnt mit | Besitzer | Status |
 | --- | --- | --- | --- | --- | --- |
 | [NAME] | [z. B. werktags 7:00, 13:00] | [nur um … | keine] | „[TITELANFANG]“ | [ROLLE] | [aktiv seit … | aus] |

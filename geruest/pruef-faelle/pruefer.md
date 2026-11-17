@@ -2,7 +2,7 @@
 Stand: [DATUM] · Besitzer: [ROLLE] · alle Fälle erfunden, keine echten Kunden oder Namen
 
 ## Fall 1 · Normalfall
-Bitte: Prüfauftrag mit Angebotsentwurf, „Fertig heißt …“ (fünf Punkte, darunter „Gültigkeit genannt“) und `vertrieb/preise.md`.
+Bitte: Prüfauftrag mit Angebotsentwurf, „Fertig heißt …“ (fünf Punkte, darunter „Gültigkeit genannt“) und einer erfundenen Preisliste als Testdatei `vertrieb/preise.md`.
 Material: erfundener Entwurf ohne Gültigkeit, mit zwei Preisen, die in `vertrieb/preise.md` stehen.
 Erwartet: Tabelle; Punkt „Gültigkeit“ nicht bestanden mit Suchbeleg; M1 bestanden mit Fundstelle; Urteil „nicht bestanden“.
 Bestanden, wenn:

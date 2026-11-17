@@ -4,8 +4,13 @@ Die Musterwerk GmbH ist **erfunden**. Sie zeigt, wie das [Gerüst](../../geruest
 Rollen, Orte und Abläufe sind ausgedacht; Ähnlichkeiten mit echten Firmen sind Zufall.
 
 **Steckbrief:** Hersteller von Förderanlagen für Lager und Logistik, etwa 180 Mitarbeitende, Kunden im DACH-Raum. Das Team
-arbeitet mit Microsoft Copilot und einem geteilten Agenten „Musterwerk-Assistent“. Das Wissen liegt in einer
-SharePoint-Bibliothek „KI-Kontext“. Pilotgruppe: Vertriebsinnendienst und Service.
+arbeitet mit Microsoft Copilot und einem geteilten Agenten „Musterwerk-Assistent“, gebaut in Copilot Studio, weil nur
+dort ein Agent Entwürfe und CRM-Notizen anlegen kann. Das Wissen liegt in einer SharePoint-Bibliothek „KI-Kontext“.
+Pilotgruppe: Vertriebsinnendienst und Service.
+
+Hier im Repository liegen die Dateien als Markdown, damit du sie lesen kannst. In SharePoint liegen sie als Word-Dateien
+(`.docx`), und Kern-Anweisung, Index und ⛔-Grenzen stehen in den Instructions des Agenten. Warum: siehe
+[../../werkzeuge/copilot.md](../../werkzeuge/copilot.md).
 
 ## Was hier ausgefüllt ist
 | Datei | Vorlage im Gerüst |
