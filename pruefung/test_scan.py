@@ -82,6 +82,15 @@ class ScanTest(unittest.TestCase):
         code, ausgabe = self.lauf({"a.md": "[THEMA](../BEREICH/DATEI.md) [Ort](LINK)\n"})
         self.assertEqual(code, 0, ausgabe)
 
+    def test_id_in_oeffentlicher_adresse_erlaubt(self):
+        code, ausgabe = self.lauf({"a.md": "[Hilfe](https://hilfe.example/artikel-" + UUID + ")\n"})
+        self.assertEqual(code, 0, ausgabe)
+
+    def test_id_in_notion_adresse_bleibt_rot(self):
+        code, ausgabe = self.lauf({"a.md": "https://app." + "notion.com/p/" + HEX32 + "\n"})
+        self.assertEqual(code, 1, ausgabe)
+        self.assertIn("Notion-Adresse", ausgabe)
+
     def test_erlaubt_kommentar(self):
         code, ausgabe = self.lauf({"a.md": "Seite " + HEX32 + " <!-- scan: erlaubt -->\n"})
         self.assertEqual(code, 0, ausgabe)

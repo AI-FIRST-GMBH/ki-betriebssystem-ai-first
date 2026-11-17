@@ -42,6 +42,10 @@ MUSTER = [
     ("Telefonnummer", re.compile(r"(?:\+\d{2}[\s/-]?\d{2,5}|\(0\d{2,5}\)|\b0\d{2,5})[\s/-]\d{3,}(?:[\s-]?\d{2,})?")),
 ]
 MAIL = re.compile(r"[\w.+-]+@([\w-]+(?:\.[\w-]+)+)")
+URL = re.compile(r"https?://[^\s)>\]]+")
+# IDs in öffentlichen Web-Adressen (z. B. Artikelnummern in Hilfeseiten) sind harmlos. Notion-Adressen fängt die eigene
+# Regel „Notion-Adresse“, deshalb dürfen diese beiden Arten innerhalb einer Adresse übersprungen werden.
+IN_URL_ERLAUBT = {"Notion-ID", "UUID"}
 LINK = re.compile(r"\]\(([^)\s]+)\)")
 PLATZHALTER = re.compile(r"[A-ZÄÖÜ]{3,}")
 
@@ -87,8 +91,11 @@ def pruefe_datei(datei, wurzel, regeln):
     for nr, zeile in enumerate(zeilen, 1):
         if ERLAUBT in zeile:
             continue
+        url_bereiche = [(u.start(), u.end()) for u in URL.finditer(zeile)]
         for art, muster in regeln:
             for treffer in muster.finditer(zeile):
+                if art in IN_URL_ERLAUBT and any(a <= treffer.start() < e for a, e in url_bereiche):
+                    continue
                 funde.append((rel, nr, art, treffer.group(0)))
         for treffer in MAIL.finditer(zeile):
             if not treffer.group(1).lower().endswith(".example"):
