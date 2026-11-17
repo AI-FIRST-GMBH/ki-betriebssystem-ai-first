@@ -31,7 +31,7 @@ den du beim Schreiben gedacht hast.
 
 ## Wie ein Skill aufgebaut ist
 Skills folgen einem offenen Standard: ein Ordner je Skill mit einer Datei `SKILL.md`, Längeres in `references/`.
-Vorlage: [../geruest/skills/vorlage-skill/SKILL.md](../geruest/skills/vorlage-skill/SKILL.md).
+Vorlage: [../geruest/skills/vorlage-skill.md](../geruest/skills/vorlage-skill.md).
 - **Kopf:** `name` (klein, mit Bindestrichen, nie umbenennen), `description` (höchstens 800 Zeichen, besser 300 bis 400),
   `metadata` mit Besitzer, Stand, genutztem Wissen, Tools mit Rechten im Klartext, Ampel und Messwert.
 - **Ergebnis** und **Eingaben**.
@@ -62,7 +62,7 @@ Wenn er seine Prüffälle bestanden hat und in fünf echten Fällen in Folge ohn
 Freigeben tut der Besitzer.
 
 ## Vorlagen
-Skill-Vorlage: [../geruest/skills/vorlage-skill/SKILL.md](../geruest/skills/vorlage-skill/SKILL.md) · Prüffälle:
+Skill-Vorlage: [../geruest/skills/vorlage-skill.md](../geruest/skills/vorlage-skill.md) · Prüffälle:
 [../geruest/pruef-faelle/vorlage.md](../geruest/pruef-faelle/vorlage.md) · Skills [skill-bauen](../geruest/skills/skill-bauen/SKILL.md)
 und [pruefer](../geruest/skills/pruefer/SKILL.md)
 
