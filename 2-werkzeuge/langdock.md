@@ -80,7 +80,8 @@ Datenschutz-Fachleuten bestätigen.
 
 ## Einrichtungs-Skill bereitstellen
 So im Test am 18.11.2026 durchgespielt (deutsche Oberfläche):
-1. **ZIP bauen:** oben im Archiv die Datei `SKILL.md` aus `3-skills/betriebssystem-einrichten/`, daneben die Ordner
+1. **ZIP bauen:** Fertig gebaut liegt sie in [`0-start-hier/einrichtung-langdock.zip`](../0-start-hier/einrichtung-langdock.zip),
+   mit Anleitung für Einsteiger daneben. Selbst bauen: oben im Archiv die Datei `SKILL.md` aus `3-skills/betriebssystem-einrichten/`, daneben die Ordner
    `1-konzept/`, `2-werkzeuge/` (mindestens diese Seite), `3-skills/` und `4-vorlagen/`. Den
    Unterordner `3-skills/_pruef-faelle/` lässt du weg: Sonst liest der Agent beim Testen die erwarteten Antworten mit. Langdock behält die
    Zusatzdateien im Skill, und der Agent liest sie.

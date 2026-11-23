@@ -8,7 +8,10 @@ ChatGPT, Langdock oder Microsoft Copilot nutzt.
 sind einfache Textdateien, die du im Browser lesen und für deine Firma anpassen kannst.
 
 ## So fängst du an
-Du hast drei Wege. Sie lassen sich kombinieren.
+**Ihr nutzt Langdock?** Dann fang hier an: [Anleitung für Langdock](0-start-hier/langdock.md). Schritt für Schritt, ohne
+Technik-Kenntnisse. Anleitungen für Claude, ChatGPT und Microsoft Copilot folgen.
+
+Alle anderen Wege im Überblick. Sie lassen sich kombinieren.
 
 1. **Verstehen:** Lies das [Konzept](1-konzept/README.md). Sieben Bausteine, acht Prinzipien, je Baustein ein kurzes Kapitel.
    In etwa 30 Minuten weißt du, wie das System funktioniert.
@@ -26,6 +29,7 @@ Du hast drei Wege. Sie lassen sich kombinieren.
 ## Was hier liegt
 | Ordner | Inhalt |
 | --- | --- |
+| [0-start-hier/](0-start-hier/langdock.md) | Anleitung für Einsteiger und die fertige Datei zum Hochladen in Langdock |
 | [1-konzept/](1-konzept/README.md) | das Konzept zum Lesen: Prinzipien, sieben Bausteine, Begriffe |
 | [2-werkzeuge/](2-werkzeuge/) | je KI-Tool: wo welche Vorlage hinkommt, was du abschalten musst, Datenschutz |
 | [3-skills/](3-skills/README.md) | die fünf Skills, darunter Einrichten und Skills bauen, mit ihren Prüffällen |
