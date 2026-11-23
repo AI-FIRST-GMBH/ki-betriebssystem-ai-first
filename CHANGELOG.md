@@ -3,10 +3,13 @@
 Je Stand: Datum und was neu ist. Neue Stände kündigen wir an; deine Kopie pflegst du selbst.
 
 ## [OFFEN: Datum der Veröffentlichung] · Stand 1
+- Vorgehen in sieben Schritten vom Download bis zum Pilot im Team (`VORGEHEN.md`)
 - Konzept mit acht Prinzipien und sieben Bausteinen, je Baustein ein Kapitel
-- Gerüst mit allen Vorlagen: Kern-Anweisung, persönliche Anweisung, Kontext (Index, Landkarte, Kontext-Datei), Regeln
+- Vorlagen: Kern-Anweisung, persönliche Anweisung, Kontext (Index, Landkarte, Kontext-Datei), Regeln
   (Ampel, Freigaben, Sicherheit, was nie hineindarf, Anbieter-Check, Sperren), Automatisierungen (Auftrag, Freischalt-Gate,
   Freigabe-Katalog, Meldungen, Takt), Lernschleife (Korrekturen, Logbuch, Wochen-Auswertung, Mess-Fälle, OS-Check)
 - Fünf Skills: betriebssystem-einrichten, bereich-interview, wissen-einpflegen, skill-bauen, pruefer
 - Werkzeug-Seiten für Claude, ChatGPT, Langdock, Microsoft Copilot und den Weg mit einem Repository
-- Ausgefülltes Beispiel: Musterwerk GmbH (erfunden)
+- Ausgefülltes Beispiel: Musterwerk GmbH (erfunden), mit dem Auftrag „Wissen einsammeln“
+- Vorlagen für die Stimme der Firma, die wöchentliche Wissens-Pflege, den Verlauf der Wissensbasis und den Ordner für Rohdaten
+- Getestet in Langdock

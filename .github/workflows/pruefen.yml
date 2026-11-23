@@ -9,10 +9,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.9"
+      # Das Prüfskript braucht nur die Standardbibliothek; das vorinstallierte python3 des Runners reicht.
+      # Eine feste Version (früher 3.9) gibt es auf neuen Runnern nicht mehr (Fehlschlag am 17.11.2026).
+      - name: Python-Version
+        run: python3 --version
       - name: Tests des Prüfskripts
-        run: python3 -m unittest discover -s pruefung
+        run: python3 -m unittest discover -s .github/pruefung
       - name: Repository prüfen
-        run: python3 pruefung/scan.py
+        run: python3 .github/pruefung/scan.py
