@@ -3,14 +3,14 @@
 ## Was ist der Agent?
 Die KI, die die Arbeit macht. „Agent“ heißt: Sie beantwortet nicht nur Fragen, sondern erledigt eine Aufgabe in mehreren
 Schritten selbst, liest dafür Dateien und arbeitet in euren Tools. Der Agent ist austauschbar. Was ihn gut macht, liegt in
-Textdateien außerhalb von ihm: Kontext, Skills und Regeln.
+Textdateien außerhalb von ihm: Wissensbasis, Skills und Regeln.
 
 ## Ein Agent statt vieler
 Viele Firmen bauen für jede Aufgabe einen eigenen Agenten oder GPT. Jeder hat seine eigene lange Anleitung, und in jeder
 steht ein Teil des Firmenwissens, ein Teil der Regeln und ein Ablauf. Das Wissen ist dann zehnmal da und zehnmal
 unterschiedlich. Zerlegt man diese Anleitungen, bestehen sie immer aus vier Teilen:
 - Abläufe werden **Skills**,
-- Wissen wird **Kontext**,
+- Wissen kommt in die **Wissensbasis**,
 - Grenzen werden **Regeln**,
 - Systeme werden **Tools**.
 So entsteht ein Agent mit vielen Skills. Für bestehende Agenten gibt es unten einen Prompt, der sie zerlegt.
@@ -23,7 +23,7 @@ Rechte vergibt nur das Tool selbst. Fehlt dem Agenten ein Zugriff, sagt er es un
 ## Was er zuerst liest
 Zu Beginn jeder Aufgabe weiß der Agent nur, was er liest. Deshalb liest er immer zuerst vier Dinge:
 1. die **Kern-Anweisung** ([../4-vorlagen/AGENTS.md](../4-vorlagen/AGENTS.md)): Wer wir sind, wo was liegt, Ampel, Grundregeln,
-2. den **Index** des Kontexts: das Inhaltsverzeichnis des Firmenwissens,
+2. den **Index** der Wissensbasis: das Inhaltsverzeichnis des Firmenwissens,
 3. die **Landkarte**: wo Daten außerhalb liegen und was er dort nie tut,
 4. die **persönliche Anweisung** der Person ([../4-vorlagen/persoenliche-anweisung.md](../4-vorlagen/persoenliche-anweisung.md)).
 Nicht jedes Tool wendet jede dieser Anweisungen überall an: Manche ersetzen in geteilten Agenten oder Projekten die
@@ -35,7 +35,7 @@ und Landkarte zusammen unter etwa 6.000 Zeichen.
 
 ## So läuft eine Aufgabe ab
 1. Der Agent wählt anhand der Beschreibungen den passenden Skill.
-2. Er lädt den Kontext, den der Skill nennt.
+2. Er lädt die Dateien der Wissensbasis, die der Skill nennt.
 3. Er prüft die Regeln: Ampel und Grenzen der Landkarte.
 4. Er arbeitet mit den Tools, nur mit den Rechten der Person.
 5. Ein zweiter, unabhängiger Agent prüft das Ergebnis gegen die Kriterien des Skills.
@@ -43,7 +43,7 @@ und Landkarte zusammen unter etwa 6.000 Zeichen.
 
 ## Gedächtnis
 Viele Tools haben ein Gedächtnis, das sich Dinge aus Chats merkt. Für ein Betriebssystem ist das eine Teamregel:
-Firmenwissen gehört in den Kontext, wo alle es sehen und der Besitzer es prüft, nicht in das Gedächtnis einer Person.
+Firmenwissen gehört in die Wissensbasis, wo alle es sehen und der Besitzer es prüft, nicht in das Gedächtnis einer Person.
 Legt fest, ob das Gedächtnis an oder aus ist. Ist es an, speichert der Agent nur, worum die Person ausdrücklich bittet.
 
 ## Rollen
@@ -70,7 +70,7 @@ Und hier unsere Kern-Anweisung: [KERN-ANWEISUNG | noch keine]
 
 Sortier jeden Satz der Anleitungen in eine Spalte:
 - Kern-Anweisung: gilt für alle Aufgaben, nur was in unserer Kern-Anweisung noch fehlt
-- Kontext: Wissen über uns (mit Thema)
+- Wissensbasis: Wissen über uns (mit Thema)
 - Skill: Schritte einer bestimmten Aufgabe (mit Aufgabe)
 - persönlich: gilt nur für eine Person (mit Rolle)
 - Grenze: was der Agent in einem Tool nie tut (mit Tool)
@@ -79,8 +79,8 @@ Sortier jeden Satz der Anleitungen in eine Spalte:
 - streichen: veraltet, doppelt, Allgemeinwissen oder Rollensätze („Du bist …“)
 Markiere doppelte Sätze und Widersprüche zwischen den Anleitungen.
 Ändere keinen Wortlaut. Enthält ein Satz zwei Dinge, setz ihn in jede passende Spalte und markier ihn mit „geteilt“.
-Gib am Ende aus: eine Themenliste für den Kontext, mögliche Skills mit je einem Satz Beschreibung und die Widersprüche
+Gib am Ende aus: eine Themenliste für die Wissensbasis, mögliche Skills mit je einem Satz Beschreibung und die Widersprüche
 als Fragen an [ROLLE].
 ```
 
-Weiter: [2. Kontext](02-kontext.md)
+Weiter: [2. Wissensbasis](02-wissensbasis.md)

@@ -5,6 +5,9 @@ Ein Agent, der in euren Tools arbeitet, kann auch Schaden anrichten: eine Mail a
 veröffentlichen, eine Rechnung festschreiben. Die wichtigste Regel deshalb: **Nach außen geht nichts ohne einen Menschen.**
 Der Agent bereitet vor, der Mensch entscheidet und sendet.
 
+Diese Regeln sind nicht dasselbe wie eure KI-Richtlinie. Die Richtlinie gilt für die Menschen im Team: welche Tools
+erlaubt sind, welche Daten in KI-Tools dürfen, wie ihr mit Ergebnissen umgeht. Die Regeln hier liest die KI bei jeder Aufgabe mit.
+
 ## Die Ampel
 - 🟢 **Darf er selbst:** lesen, recherchieren, Entwürfe anlegen.
 - 🟡 **Fragt er vorher:** bestehende Daten ändern, Termine anlegen.
@@ -36,11 +39,11 @@ Drei Regeln, die immer gelten:
 
 ## Drei Orte, eine Regel
 Daten liegen an drei Orten, und das legt fest, wer was sehen kann:
-- **Kontext:** alle mit Zugriff sehen ihn. Vertrauliches kommt nie hinein.
+- **Wissensbasis:** alle mit Zugriff sehen sie. Vertrauliches kommt nie hinein.
 - **Tools:** Kundendaten, Mails und Verträge bleiben dort. Der Agent liest sie live, mit den Rechten der Person.
 - **Persönliches:** persönliche Anweisung, eigene Skills, Chats. Liegt nur bei der Person.
 **Ein Ergebnis ist nie breiter sichtbar als seine Quelle.** Fasst der Agent eine Mail aus einem Postfach zusammen, landet
-die Zusammenfassung nicht im Kontext, den alle lesen.
+die Zusammenfassung nicht in der Wissensbasis, die alle lesen.
 
 ## Datenschutz
 Der Tarif entscheidet, nicht der Anbieter: Derselbe Anbieter behandelt Daten im Privat- und im Firmentarif oft anders. Der

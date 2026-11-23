@@ -2,13 +2,13 @@
 
 ## Was ist die Lernschleife?
 Alle Wege, auf denen das System besser wird. Der Agent selbst lernt nicht dazu. **Besser werden die Dateien, die er liest:**
-der Kontext und die Skills. Eine Korrektur, die nur in einem Chat passiert, ist im nächsten wieder weg. Kommt sie als
+die Wissensbasis und die Skills. Eine Korrektur, die nur in einem Chat passiert, ist im nächsten wieder weg. Kommt sie als
 Änderung zurück ins System, profitieren alle, und derselbe Fehler passiert nicht noch einmal.
 
 ## Drei Wege
-1. **Neuer Kontext kommt hinein:** Besitzer sagen „Pflege das ein …“, alle anderen „Fürs Wiki: …“.
-2. **Bestehender Kontext bleibt aktuell:** Jede Änderung zeigt, welche anderen Dateien betroffen sind; eine wöchentliche
-   Pflege prüft den ganzen Kontext ([../4-vorlagen/lernschleife/wissen-pflegen.md](../4-vorlagen/lernschleife/wissen-pflegen.md)).
+1. **Neues Wissen kommt hinein:** Besitzer sagen „Pflege das ein …“, alle anderen „Fürs Wiki: …“.
+2. **Bestehendes Wissen bleibt aktuell:** Jede Änderung zeigt, welche anderen Dateien betroffen sind; eine wöchentliche
+   Pflege prüft die ganze Wissensbasis ([../4-vorlagen/lernschleife/wissen-pflegen.md](../4-vorlagen/lernschleife/wissen-pflegen.md)).
 3. **Skills werden besser:** Korrekturen werden eingeordnet und, wenn sie immer gelten sollen, zur Regel im Skill.
 Darüber liegt der **OS-Check**: wöchentlich prüfen, ob das Ganze funktioniert.
 

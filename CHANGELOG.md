@@ -5,7 +5,7 @@ Je Stand: Datum und was neu ist. Neue Stände kündigen wir an; deine Kopie pfle
 ## [OFFEN: Datum der Veröffentlichung] · Stand 1
 - Vorgehen in sieben Schritten vom Download bis zum Pilot im Team (`VORGEHEN.md`)
 - Konzept mit acht Prinzipien und sieben Bausteinen, je Baustein ein Kapitel
-- Vorlagen: Kern-Anweisung, persönliche Anweisung, Kontext (Index, Landkarte, Kontext-Datei), Regeln
+- Vorlagen: Kern-Anweisung, persönliche Anweisung, Wissensbasis (Index, Landkarte, Themen-Datei), Regeln
   (Ampel, Freigaben, Sicherheit, was nie hineindarf, Anbieter-Check, Sperren), Automatisierungen (Auftrag, Freischalt-Gate,
   Freigabe-Katalog, Meldungen, Takt), Lernschleife (Korrekturen, Logbuch, Wochen-Auswertung, Mess-Fälle, OS-Check)
 - Fünf Skills: betriebssystem-einrichten, bereich-interview, wissen-einpflegen, skill-bauen, pruefer

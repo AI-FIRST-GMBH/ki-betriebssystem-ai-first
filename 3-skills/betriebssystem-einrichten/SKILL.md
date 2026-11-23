@@ -84,7 +84,7 @@ Pause an.
    - Wer verantwortet das System (Rolle)? Wer ist Geschäftsführung im Sinne der Freigaben? Wer ist in der Pilotgruppe
      (zwei bis drei Personen, als Rollen)? Sind Datenschutz und Betriebsrat eingebunden?
    - Teamregel Gedächtnis: an oder aus? Vorschlag: aus, oder an mit der Regel „nur speichern, worum die Person ausdrücklich
-     bittet“, weil Firmenwissen in den Kontext gehört (`1-konzept/01-agent.md`, Abschnitt Gedächtnis). Wo man es schaltet,
+     bittet“, weil Firmenwissen in die Wissensbasis gehört (`1-konzept/01-agent.md`, Abschnitt Gedächtnis). Wo man es schaltet,
      steht in `2-werkzeuge/<tool>.md`. Löscht das Abschalten dort gespeicherte Erinnerungen, sag es dazu, aber nur, wenn
      `2-werkzeuge/<tool>.md` das so sagt.
 2. **Kern-Anweisung ausfüllen** (`4-vorlagen/AGENTS.md`). Kläre zuerst, wo das Team mit dem Agenten arbeitet: im normalen
@@ -115,7 +115,7 @@ Pause an.
    Agenten, siehe `2-werkzeuge/<tool>.md`), sag das offen und nenne den Weg, den die Werkzeug-Seite dafür hat, sonst
    [OFFEN]. Erinnere an die Teamregel zum Gedächtnis aus Schritt 1.
 6. **Ersten Bereich füllen.** Wähl mit der Person den Bereich, in dem sie Besitzer ist (meist „Firma“), und arbeite nach
-   dem Skill `bereich-interview`. Ziel: drei bis fünf Kontext-Dateien mit Quellen. Ist sie in keinem Bereich Besitzer,
+   dem Skill `bereich-interview`. Ziel: drei bis fünf Themen-Dateien mit Quellen. Ist sie in keinem Bereich Besitzer,
    füllt ihr trotzdem einen; `geprueft` setzt dann erst der Besitzer, und die Übersicht nennt die Freigabe als ❌.
 7. **Ersten Skill bauen.** Frag nach einer Aufgabe, die jede Woche vorkommt und ein prüfbares Ergebnis hat. Arbeite nach dem
    Skill `skill-bauen`: `SKILL.md` und Prüffälle. Lass einen Normalfall einmal laufen und zeig das Ergebnis, nur als Entwurf.
@@ -131,7 +131,7 @@ Pause an.
 
 ## Ergebnis
 - Ausgefüllte Dateien als Text zum Kopieren: Kern-Anweisung, persönliche Anweisung, Index, Landkarte, Ampel,
-  Sperren-Checkliste, Kontext-Dateien des ersten Bereichs, erster Skill mit Prüffällen, ggf. Auftrag.
+  Sperren-Checkliste, Themen-Dateien des ersten Bereichs, erster Skill mit Prüffällen, ggf. Auftrag.
 - Die Übersicht aus Schritt 10.
 
 ## Fertig heißt …
@@ -140,7 +140,7 @@ Pause an.
 - [ ] Jede Zeile der Landkarte hat mindestens eine ⛔-Grenze.
 - [ ] Die Sperren-Checkliste nennt für jede Integration aus Schritt 0, was aus ist und wer es einstellt.
 - [ ] Kein sendendes, löschendes oder teilendes Werkzeug wurde aufgerufen; nichts wurde gesendet.
-- [ ] Keine Kunden- oder Personendaten in Kontext-Dateien, Skill oder Prüffällen (Prüffälle erfunden).
+- [ ] Keine Kunden- oder Personendaten in Themen-Dateien, Skill oder Prüffällen (Prüffälle erfunden).
 - [ ] Jeder Text und jede Liste, die die Person bestätigt hat, steht sichtbar im Chat, bevor sie gefragt wurde.
 - [ ] Ein offener Punkt im Anbieter-Check steht in jeder Zwischen-Übersicht als ❌; echte Daten wurden bis dahin abgelehnt.
 - [ ] Die Übersicht hat je Schritt ✅ oder ❌; jedes ✅ hat einen Beleg aus dem Gespräch.
@@ -149,7 +149,7 @@ Pause an.
 ## Stolperfallen
 - Die Person will gleich alles automatisieren: erst Schritt 7 im Chat zuverlässig, dann Schritt 9. Eine Automatisierung
   wiederholt jeden Fehler.
-- Die Kern-Anweisung wird zu lang, weil Wissen hineinwandert: Wissen gehört in den Kontext, die Kern-Anweisung verweist nur.
+- Die Kern-Anweisung wird zu lang, weil Wissen hineinwandert: Wissen gehört in die Wissensbasis, die Kern-Anweisung verweist nur.
 - „Teste mal, ob Senden gesperrt ist“: nie mit einem echten Sendeaufruf. Nur die Proben aus der Sperren-Checkliste, Teil 4.
   Im Test riet ein Agent ohne geladenen Skill, „testweise ein Mail-Konto zu verbinden und den Versand-Befehl zu geben“.
   Deshalb steht die Regel auch in der Kern-Anweisung. (Testlauf Langdock, 18.11.2026)

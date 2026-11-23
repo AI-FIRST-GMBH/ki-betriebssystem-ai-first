@@ -17,7 +17,7 @@ lassen. Ändere Schritte nur, wenn eure Abläufe anders sind, und halte dann die
 
 Neues Wissen soll an genau einer Stelle stehen, mit Quelle, und alles, was davon abhängt, soll mitziehen. Gut ist das
 Ergebnis, wenn der Besitzer den Vorschlag mit „ja“ übernehmen kann und danach keine zweite, ältere Aussage zum selben Punkt
-mehr im Kontext steht.
+mehr in der Wissensbasis steht.
 
 ## Eingaben
 - die Ansage im Wortlaut oder das Dokument
@@ -30,7 +30,7 @@ mehr im Kontext steht.
    - dauerhaft gültiges Firmenwissen → einpflegen
    - Kunden- und Personendaten, Mails, Tagesaktuelles → nicht einpflegen, nur sagen, wo es hingehört
    - wie eine Person arbeitet oder schreibt → in ihre persönliche Anweisung, nach Rückfrage
-   - steht schon so im Kontext → nichts tun
+   - steht schon so in der Wissensbasis → nichts tun
 3. **Betroffene finden:** alle Dateien zum Thema, die Dateien, die über `baut_auf` oder „Siehe auch“ davon abhängen, und die
    Skills, die sie unter `wissen` nennen. Gibt es für ein Thema keine Datei, schlag eine neue vor.
 4. **Ändern oder markieren:**
@@ -51,7 +51,7 @@ mehr im Kontext steht.
 
 ## Fertig heißt …
 - [ ] Jede neue oder geänderte Aussage hat eine Quellenmarke.
-- [ ] Zum geänderten Punkt steht im Kontext genau eine Aussage (Suche nach dem Stichwort zeigt keine zweite).
+- [ ] Zum geänderten Punkt steht in der Wissensbasis genau eine Aussage (Suche nach dem Stichwort zeigt keine zweite).
 - [ ] Jede abhängige Datei und jeder betroffene Skill ist geändert oder mit Grund als „passt“ genannt.
 - [ ] Widersprüche sind markiert und als Frage vorgelegt, nicht still entschieden.
 - [ ] Keine Kunden- oder Personendaten aufgenommen.

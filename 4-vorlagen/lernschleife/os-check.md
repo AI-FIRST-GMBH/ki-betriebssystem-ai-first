@@ -28,12 +28,12 @@ Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
 4. **Nutzung:** Läufe je Skill in 4 Wochen laut Logbuch · Skills ohne Lauf, die älter als 4 Wochen sind · übernommene
    gegenüber verworfenen Entwürfen
 5. **Abweichung:** Passt das System noch zur echten Arbeit? Vergleiche [geteilte Orte: Team-Kanäle, CRM, gemeinsame
-   Ablage] mit Kontext und Landkarte: neues Werkzeug, neuer Prozess, abweichender Listenpreis. Je Befund eine Fundstelle.
+   Ablage] mit Wissensbasis und Landkarte: neues Werkzeug, neuer Prozess, abweichender Listenpreis. Je Befund eine Fundstelle.
 
 ## Bewertungen
 in Ordnung: alles geprüft, nichts auffällig
 beobachten: [z. B. ein Skill 4 Wochen ungenutzt · ein Werkzeug fehlt in der Landkarte · etwas nicht geprüft]
-handeln: [z. B. Sperre greift nicht · Automatisierung läuft ohne Auftrag · Listenpreis weicht vom Kontext ab]
+handeln: [z. B. Sperre greift nicht · Automatisierung läuft ohne Auftrag · Listenpreis weicht von der Wissensbasis ab]
 nicht geprüft: [Leserecht fehlt, mit Grund]
 
 ## Ergebnis (genau diese Form, an [ERGEBNISORT])

@@ -4,7 +4,7 @@ description: "Prüft ein fertiges Ergebnis eines anderen Skills unabhängig und 
 metadata:
   besitzer: "[ROLLE, z. B. KI-Verantwortliche]"
   stand: "[DATUM]"
-  wissen: "kontext/landkarte.md, regeln/nie-in-die-wissensbasis.md, kontext/firma/stimme.md, die Kontext-Dateien, die das Ergebnis direkt erfüllen muss"
+  wissen: "kontext/landkarte.md, regeln/nie-in-die-wissensbasis.md, kontext/firma/stimme.md, die Themen-Dateien, die das Ergebnis direkt erfüllen muss"
   tools: "nur lesen"
   ampel: "Grün: lesen, urteilen · Rot: das Ergebnis ändern, etwas speichern oder senden"
   messwert: "Anteil der Fehler, die nach dem Prüfer noch beim Menschen auffallen (Ziel: sinkt)"
@@ -26,7 +26,7 @@ Kann das Tool das nicht, prüft der Agent selbst in einem eigenen Schritt und sc
 1. Ergebnis, wie es abgelegt werden soll, mit geplantem Ort und Status
 2. Auftrag im Wortlaut und Belegliste (je Zahl, Zitat, Aussage über Kunden die Fundstelle) oder bei kurzem Material das Material selbst
 3. „Fertig heißt …“ des Skills, wörtlich
-4. Regeln: nur die Kontext-Dateien, die das Ergebnis direkt erfüllen muss, und die Landkarte
+4. Wissen und Grenzen: nur die Themen-Dateien, die das Ergebnis direkt erfüllen muss, und die Landkarte
 5. Belege für Schritte, die man dem Ergebnis nicht ansieht
 Fehlt etwas davon, rate nicht: Die betroffenen Kriterien sind „offen“. Sag, was fehlt.
 

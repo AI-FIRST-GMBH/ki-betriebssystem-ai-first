@@ -17,7 +17,7 @@ zugesagt wird, was der Vertrieb nicht zusagen darf. Was die Anfrage nicht hergib
 als [OFFEN: …].
 
 Lies vor der Arbeit `vertrieb/angebote.md` und `firma/steckbrief.md`. Preise kommen nur aus dem ERP, weil sie sich ändern
-und im Kontext veralten würden.
+und in der Wissensbasis veralten würden.
 
 ## Ergebnis
 - Angebotsentwurf als Kopie der Angebotsvorlage im Ordner der Anfrage

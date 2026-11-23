@@ -5,7 +5,7 @@ Stand: [DATUM] · Besitzer: [GESCHÄFTSFÜHRUNG] · Änderungen an dieser Datei 
 Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
 - Diese Datei liest der Agent bei JEDER Aufgabe zuerst. Halte sie kurz. Die Grenze setzt das Feld deines Tools
   (z. B. 3.000 Zeichen in Claude, siehe 2-werkzeuge/); gezählt wird ohne diesen Block.
-- Sie verweist auf Wissen, statt es zu enthalten. Preise, Abläufe, Zuständigkeiten gehören in den Kontext.
+- Sie verweist auf Wissen, statt es zu enthalten. Preise, Abläufe, Zuständigkeiten gehören in die Wissensbasis.
 - Ersetze alles in [eckigen Klammern]. [OFFEN: …] und [WIDERSPRUCH: …] bleiben stehen, das sind Marken.
 - Wo die Datei in deinem KI-Tool hinkommt: 2-werkzeuge/<dein-tool>.md, Zeile „Kern-Anweisung“.
 -->

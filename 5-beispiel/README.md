@@ -5,7 +5,7 @@ Rollen, Orte und Abläufe sind ausgedacht; Ähnlichkeiten mit echten Firmen sind
 
 **Steckbrief:** Hersteller von Förderanlagen für Lager und Logistik, etwa 180 Mitarbeitende, Kunden im DACH-Raum. Das Team
 arbeitet mit Microsoft Copilot und einem geteilten Agenten „Musterwerk-Assistent“, gebaut in Copilot Studio, weil nur
-dort ein Agent Entwürfe und CRM-Notizen anlegen kann. Das Wissen liegt in einer SharePoint-Bibliothek „KI-Kontext“.
+dort ein Agent Entwürfe und CRM-Notizen anlegen kann. Das Wissen liegt in einer SharePoint-Bibliothek „KI-Wissensbasis“.
 Pilotgruppe: Vertriebsinnendienst und Service.
 
 Hier im Repository liegen die Dateien als Markdown, damit du sie lesen kannst. In SharePoint liegen sie als Word-Dateien

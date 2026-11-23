@@ -34,4 +34,4 @@ Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):
 Nach jeder Aufgabe ein Eintrag in [ORT]: Titel (ein Satz Ergebnis, ohne Namen, Kunden, Betreff), Typ, Skill, Status, Link.
 Keine Inhalte, keine Zitate. Was noch zu tun ist, wartet am Ergebnisort.
 Typ „Fehler“ nur, wenn eine Sperre oder ein Abbruch einen Schritt verhinderte.
-Fehlt Wissen oder widerspricht es dem Kontext: Typ „Kontext-Hinweis“ mit Quelle.
+Fehlt Wissen oder widerspricht es der Wissensbasis: Typ „Kontext-Hinweis“ mit Quelle.

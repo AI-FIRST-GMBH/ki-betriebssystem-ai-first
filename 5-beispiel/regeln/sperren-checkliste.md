@@ -8,7 +8,7 @@ Gilt für: geteilter Agent und Automatisierungen
 | --- | --- | --- | --- |
 | Mail (Outlook) | senden, antworten, weiterleiten, löschen | keins | lesen, Entwürfe anlegen |
 | Kalender | löschen, auf Einladungen antworten | Termin anlegen, Termin ändern | lesen |
-| SharePoint | teilen, löschen, verschieben | keins | lesen; schreiben nur in „KI-Kontext“ für Besitzer |
+| SharePoint | teilen, löschen, verschieben | keins | lesen; schreiben nur in „KI-Wissensbasis“ für Besitzer |
 | Teams | senden, Dateien hochladen | keins | lesen im Kanal „Fürs Wiki“ |
 | Teams-App „Musterwerk-Meldungen“ (eigene App, kein Personenkonto) | alles außer posten im Kanal „Service-Entscheidungen“ | keins | posten nur in diesem Kanal, nach Freigabe-Katalog |
 | CRM | löschen, zusammenführen | bestehende Daten ändern | lesen, Notizen anlegen |

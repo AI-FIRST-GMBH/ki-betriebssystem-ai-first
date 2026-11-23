@@ -1,7 +1,7 @@
 # Mess-Fälle · [FIRMENNAME]
 Stand: [DATUM] · eingefroren am [DATUM] · Besitzer: [ROLLE]
 Fälle nie während einer Messung ändern. Neue Fälle kommen nach der Messung dazu.
-Diese Datei liegt außerhalb der Wissensbasis, sonst findet der Agent die Antworten hier statt im Kontext.
+Diese Datei liegt außerhalb der Wissensbasis, sonst findet der Agent die Antworten hier statt in den Themen-Dateien.
 
 <!--
 Ausfüllhilfe (diesen Block nach dem Ausfüllen löschen):

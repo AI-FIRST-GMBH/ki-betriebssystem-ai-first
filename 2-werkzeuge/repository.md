@@ -11,7 +11,7 @@ mehr Aufwand als der Start-Weg im KI-Tool, aber er erlaubt etwas, das der Start-
 | --- | --- | --- |
 | Kern-Anweisung | `AGENTS.md` im Hauptordner | Offene Konvention für Anweisungen an Coding-Agenten ([agents.md](https://agents.md)). Agenten, die eine eigene Datei erwarten (z. B. `CLAUDE.md` bei Claude Code, [Doku](https://docs.claude.com/en/docs/claude-code/memory)), bekommen dort nur einen Verweis auf `AGENTS.md`. |
 | Persönliche Anweisung | auf dem eigenen Rechner, z. B. im Benutzerordner des Agenten | nie ins Repository, weil alle mit Zugriff es sehen |
-| Kontext-Dateien | `kontext/<bereich>/<thema>.md` | eine Datei je Thema, Kopf mit `beschreibung` und `geprueft` |
+| Wissensbasis (Themen-Dateien) | `kontext/<bereich>/<thema>.md` | eine Datei je Thema, Kopf mit `beschreibung` und `geprueft` |
 | Index | `kontext/index.md` und `kontext/<bereich>/index.md` | ein kleines Programm kann ihn aus den Beschreibungen erzeugen und prüfen |
 | Landkarte | `kontext/landkarte.md` | Änderungen gibt die Geschäftsführung frei |
 | Skills | `skills/<name>/SKILL.md` | offener Standard für Skills ([agentskills.io](https://agentskills.io)); manche Agenten erwarten einen eigenen Ordner, dann dorthin verweisen |
@@ -26,13 +26,13 @@ mehr Aufwand als der Start-Weg im KI-Tool, aber er erlaubt etwas, das der Start-
 - **Freigabe durch den Besitzer:** Mit einer Datei `CODEOWNERS` legt GitHub fest, wer Änderungen an welchem Ordner freigeben
   muss ([Doku](https://docs.github.com/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-code-owners)).
   Der Hauptzweig wird geschützt, sodass nichts ohne Freigabe hineinkommt.
-- **Prüfprogramme:** Kleine Programme prüfen bei jedem Änderungsvorschlag, ob jede Kontext-Datei Beschreibung und Prüfdatum
+- **Prüfprogramme:** Kleine Programme prüfen bei jedem Änderungsvorschlag, ob jede Themen-Datei Beschreibung und Prüfdatum
   hat, ob Links ins Leere zeigen, ob ein Skill seine Pflichtabschnitte hat oder ob sensible Daten hineingeraten sind. Ein
   Beispiel ist das Prüftor in [../.github/pruefung/README.md](../.github/pruefung/README.md).
 - **Sperren als Code:** Viele Coding-Agenten erlauben Regeln, die bestimmte Werkzeuge oder Befehle vor der Ausführung
   blockieren. So wird „nie senden“ von einer Anweisung zu einer Sperre. Wie das geht, steht in der Doku deines Agenten.
   [OFFEN: Doku-Links je Coding-Agent]
-- **Verlauf:** Die alte Fassung jeder Datei steht in der Historie. Deshalb gilt im Kontext „ersetzen statt anhängen“.
+- **Verlauf:** Die alte Fassung jeder Datei steht in der Historie. Deshalb gilt in der Wissensbasis „ersetzen statt anhängen“.
 
 ## Was du abschalten musst
 Dasselbe wie im Start-Weg: Alle Aktionen der Connectors, die senden, löschen oder teilen, sind aus

@@ -39,7 +39,7 @@ Einrichtung brauchst du ihn nicht.
 | Baustein | Was er ist |
 | --- | --- |
 | Agent | die KI, die Aufgaben in mehreren Schritten selbst erledigt, mit den Rechten der Person |
-| Kontext | das Firmenwissen als kurze Textdateien, eine je Thema, mit Quelle an jeder Aussage |
+| Wissensbasis | das Firmenwissen als kurze Textdateien, eine je Thema, mit Quelle an jeder Aussage |
 | Skills | schriftliche Anleitungen für wiederkehrende Aufgaben, mit prüfbaren Kriterien |
 | Tools | die Systeme der Firma, verbunden über Connectors |
 | Regeln | was der Agent selbst darf, was er vorher fragt und was er nie tut, dazu Sperren im Tool |

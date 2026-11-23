@@ -31,7 +31,7 @@ Muster, die schon als Regel übernommen sind, zählen nicht neu, nur als Rückfa
 - Kein Muster mit 3 Fällen: „noch zu wenig Daten“, mit Zahl der Paare je Quelle. Das ist ein gültiges Ergebnis.
 
 ## 4. Vorschläge
-Je Vorschlag: Muster · Zahl der Fälle mit Links · Ort (Kontext-Datei, Skill oder persönliche Anweisung) · Wortlaut ·
+Je Vorschlag: Muster · Zahl der Fälle mit Links · Ort (Themen-Datei, Skill oder persönliche Anweisung) · Wortlaut ·
 Prüffall (erfundenes Beispiel mit erwartetem Ergebnis, nie ein Originaltext mit Namen).
 Jeder Vorschlag einzeln, damit [ROLLE] je Nummer mit Ja oder Nein entscheiden kann.
 

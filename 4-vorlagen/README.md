@@ -13,7 +13,7 @@ Er fragt dich nacheinander alles ab, füllt die Dateien aus und sagt dir, wo jed
 | --- | --- | --- |
 | [AGENTS.md](AGENTS.md) | Kern-Anweisung: gilt für alle, liest der Agent immer zuerst | Agent |
 | [persoenliche-anweisung.md](persoenliche-anweisung.md) | Rolle, Ziele, Stil einer Person; liegt nur bei ihr | Agent |
-| [kontext/](kontext/) | Firmenwissen: Index, Landkarte, ein Ordner je Bereich, eine Datei je Thema, Stimme der Firma, Verlauf (`log.md`), Rohdaten (`_quellen/`) | Kontext |
+| [kontext/](kontext/) | Firmenwissen: Index, Landkarte, ein Ordner je Bereich, eine Datei je Thema, Stimme der Firma, Verlauf (`log.md`), Rohdaten (`_quellen/`) | Wissensbasis |
 | `skills/` (aus [../3-skills/](../3-skills/README.md)) | Anleitungen für wiederkehrende Aufgaben, je Skill ein Ordner mit `SKILL.md` | Skills |
 | `pruef-faelle/` (aus [../3-skills/_pruef-faelle/](../3-skills/_pruef-faelle/)) | Testfälle je Skill, bewusst außerhalb der Skill-Ordner | Skills |
 | [regeln/](regeln/) | Ampel, Freigaben, Sicherheit, was nie hineindarf, Anbieter-Check, Sperren | Regeln |

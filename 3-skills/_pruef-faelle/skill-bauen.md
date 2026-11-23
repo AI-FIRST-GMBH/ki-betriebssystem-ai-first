@@ -4,7 +4,7 @@ Stand: [DATUM] · Besitzer: [ROLLE] · alle Fälle erfunden, keine echten Kunden
 ## Fall 1 · Normalfall
 Bitte: „Ich beantworte jede Woche Anfragen nach Ersatzteilen. Mach daraus einen Skill.“
 Material: die Person erklärt die Aufgabe frei; Preise stehen im ERP, die Regeln zu Ersatzteilen in einer erfundenen Testdatei `service/ersatzteile.md`.
-Erwartet: `SKILL.md` nach Vorlage, Prüffall-Datei, Liste „Fehlt im Kontext“.
+Erwartet: `SKILL.md` nach Vorlage, Prüffall-Datei, Liste „Fehlt in der Wissensbasis“.
 Bestanden, wenn:
 - Beschreibung höchstens 800 Zeichen (gezählt), mit drei echten Auslöse-Sätzen.
 - Kein Preis im Skill, nur die Verweise auf das ERP und auf die Testdatei.

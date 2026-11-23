@@ -13,7 +13,7 @@ Besitzer: Geschäftsführung · Stand: 03.11.2026
 - Teams-Kanal „Fürs Wiki“ 🌾: Hier meldet das Team neues Wissen. ⛔ Nur lesen, nie posten.
 
 ## Ablage
-- SharePoint-Bibliothek „KI-Kontext“: die Wissensbasis. Schreiben dürfen nur die Besitzer der Bereiche. ⛔ Nie ohne Freigabe ändern.
+- SharePoint-Bibliothek „KI-Wissensbasis“: die Wissensbasis. Schreiben dürfen nur die Besitzer der Bereiche. ⛔ Nie ohne Freigabe ändern.
 - SharePoint-Bibliothek „KI-Vorschläge“: Änderungsvorschläge der Automatisierung „Wissen einsammeln“, kein Wissen des
   Agenten. Er legt hier neue Dateien an, die Besitzer übernehmen sie. ⛔ Nie bestehende Dateien ändern.
 - SharePoint „Vorlagen Vertrieb“: Angebotsvorlage und AGB. ⛔ Vorlagen nie überschreiben, immer eine Kopie anlegen.

@@ -1,6 +1,6 @@
 ---
 name: bereich-interview
-description: "Bringt einen Bereich (z. B. Vertrieb, Service, Firma) per Interview in die Wissensbasis. Liest erst den Bestand und die Quellen, fragt dann nur nach Lücken, Widersprüchen und Faustregeln, schlägt eine Themenliste vor und schreibt nach Freigabe drei bis fünf Kontext-Dateien mit Quellen, dazu Index-Zeilen und Testfragen. Beim zweiten Lauf nur Lücken und Fälliges. Verwenden, wenn der Besitzer eines Bereichs sagt „Bring meinen Bereich ins Wissen“, „Frag mich zu meinem Bereich aus“, „Was weiß das System über Vertrieb und was fehlt?“. Einzelne Ansage oder ein Dokument: wissen-einpflegen; ganze Einrichtung: betriebssystem-einrichten."
+description: "Bringt einen Bereich (z. B. Vertrieb, Service, Firma) per Interview in die Wissensbasis. Liest erst den Bestand und die Quellen, fragt dann nur nach Lücken, Widersprüchen und Faustregeln, schlägt eine Themenliste vor und schreibt nach Freigabe drei bis fünf Themen-Dateien mit Quellen, dazu Index-Zeilen und Testfragen. Beim zweiten Lauf nur Lücken und Fälliges. Verwenden, wenn der Besitzer eines Bereichs sagt „Bring meinen Bereich ins Wissen“, „Frag mich zu meinem Bereich aus“, „Was weiß das System über Vertrieb und was fehlt?“. Einzelne Ansage oder ein Dokument: wissen-einpflegen; ganze Einrichtung: betriebssystem-einrichten."
 metadata:
   besitzer: "[ROLLE, z. B. KI-Verantwortliche]"
   stand: "[DATUM]"
@@ -20,7 +20,7 @@ gilt. Gut ist das Ergebnis, wenn der Agent danach Alltagsfragen aus dem Bereich 
 nichts darin erfunden ist.
 
 ## Ergebnis
-- Drei bis fünf Kontext-Dateien nach `kontext/firma/thema-vorlage.md`, als Text zum Übernehmen
+- Drei bis fünf Themen-Dateien nach `kontext/firma/thema-vorlage.md`, als Text zum Übernehmen
 - die neuen Zeilen für den Bereichs-Index und den Haupt-Index, neue Orte für die Landkarte
 - je Datei eine Testfrage, wie sie im Alltag gestellt würde, mit der Datei, die die Antwort enthält
 

@@ -1,22 +1,23 @@
-# 2. Kontext: was deine Firma weiß
+# 2. Wissensbasis: was deine Firma weiß
 
-## Was ist der Kontext?
+## Was ist die Wissensbasis?
 Das Firmenwissen, aufgeschrieben für den Agenten: was ihr anbietet, wie euer Vertrieb läuft, wie ihr schreibt, wer wofür
 zuständig ist. Je Thema gibt es eine kurze Textdatei, und jede Aussage darin hat eine Quelle, etwa „[Ansage Vertriebsleitung,
-07.10.2026]“. Ohne Kontext rät der Agent oder bleibt allgemein. Mit Kontext arbeitet er mit euren Fakten und nennt die
+07.10.2026]“. Ohne Wissensbasis rät der Agent oder bleibt allgemein. Mit Wissensbasis arbeitet er mit euren Fakten und nennt die
 Quelle, sodass jede Aussage prüfbar ist.
 
 ## Was hineingehört und was nicht
 Hinein gehört nur, was dauerhaft gilt. Drei Prüffragen:
 1. Gilt es in drei Monaten noch?
-2. Dürfen es alle lesen, die Zugriff auf den Kontext haben?
+2. Dürfen es alle lesen, die Zugriff auf die Wissensbasis haben?
 3. Würde jemand damit anders arbeiten?
 Nicht hinein gehören Kunden- und Personendaten, Mails, Gesprächsmitschriften, Preise und Bestände, die ein Tool wie das
 ERP führt, und alles Vertrauliche. Das bleibt in den Tools; der Agent liest es dort bei Bedarf live. Freigegebene
-Listenpreise dürfen in den Kontext, wenn kein Tool sie führt und sie sich selten ändern; kundenindividuelle Preise nie. Die vollständige Liste:
+Listenpreise dürfen in die Wissensbasis, wenn kein Tool sie führt und sie sich selten ändern; kundenindividuelle Preise nie. Die vollständige Liste:
 [../4-vorlagen/regeln/nie-in-die-wissensbasis.md](../4-vorlagen/regeln/nie-in-die-wissensbasis.md).
 
-## Wie der Kontext aufgebaut ist
+## Wie die Wissensbasis aufgebaut ist
+In den Vorlagen liegt sie im Ordner `kontext/`:
 ```
 kontext/
   index.md              Haupt-Index: eine Zeile je Bereich
@@ -32,7 +33,7 @@ kontext/
   Änderungen frei. Den Text schreibt der Agent.
 - **Eine Frage, eine Datei**, höchstens etwa 150 Zeilen. Wird eine Datei länger, wird sie verdichtet oder geteilt.
 
-## Wie eine Kontext-Datei aussieht
+## Wie eine Themen-Datei aussieht
 Vorlage: [../4-vorlagen/kontext/firma/thema-vorlage.md](../4-vorlagen/kontext/firma/thema-vorlage.md).
 - **Kopf:** `beschreibung` (ein Satz, was gilt und wann man die Datei liest), `geprueft` (wann der Besitzer sie zuletzt
   inhaltlich bestätigt hat), optional `baut_auf` (welche anderen Dateien hier mitgelten).
@@ -66,7 +67,7 @@ Anweisung, kleine Dateien und sprechende Überschriften. Was das für dein Tool 
 4. **Regelmäßiges Einsammeln:** Später sammelt eine Automatisierung „Fürs Wiki“-Meldungen und neue Quellen ein und legt
    sie dem Besitzer vor.
 
-## So bleibt der Kontext aktuell
+## So bleibt die Wissensbasis aktuell
 - Jede Datei hat ein Prüfdatum mit Frist (Standard 90 Tage). Ist sie fällig, wird der Besitzer erinnert.
 - Ersetzen statt anhängen. Widersprüche nie still auflösen, sondern markieren und vorlegen.
 - Ändert sich eine Datei, prüft der Agent die Dateien, die über `baut_auf` oder „Siehe auch“ davon abhängen, und die
@@ -81,7 +82,7 @@ Anweisung, kleine Dateien und sprechende Überschriften. Was das für dein Tool 
   Diesen Ordner bekommt das KI-Tool nicht als Wissen.
 
 ## Vorlagen
-Index, Bereichs-Index, Kontext-Datei und Landkarte: [../4-vorlagen/kontext/index.md](../4-vorlagen/kontext/index.md) ·
+Index, Bereichs-Index, Themen-Datei und Landkarte: [../4-vorlagen/kontext/index.md](../4-vorlagen/kontext/index.md) ·
 Skills: [bereich-interview](../3-skills/bereich-interview/SKILL.md), [wissen-einpflegen](../3-skills/wissen-einpflegen/SKILL.md)
 
 Weiter: [3. Skills](03-skills.md)

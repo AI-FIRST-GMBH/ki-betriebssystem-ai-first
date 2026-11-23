@@ -5,7 +5,7 @@ metadata:
   besitzer: "[ROLLE, z. B. KI-Verantwortliche]"
   stand: "[DATUM]"
   wissen: "skills/vorlage-skill.md, skills/vorlage-pruef-faelle.md, kontext/index.md"
-  tools: "keine außer dem Chat; liest bestehende Skills und den Kontext"
+  tools: "keine außer dem Chat; liest bestehende Skills und die Wissensbasis"
   ampel: "Grün: Interview, Entwurf von SKILL.md und Prüffällen · Gelb: Skill für alle bereitstellen (nur der Besitzer) · Rot: echte Kunden- oder Personendaten in Beispiele oder Prüffälle"
   messwert: "Prüffälle beim ersten Lauf bestanden; echte Läufe in Folge ohne inhaltliche Korrektur"
 ---
@@ -30,8 +30,8 @@ die sie nie aufschreibt.
    Woran erkennst du sofort, dass ein Ergebnis schlecht ist? Welche Ausnahme kommt immer wieder? Was darf auf keinen Fall
    passieren? Was fragen Neue am häufigsten? Ist eine Antwort zu allgemein („gute Qualität“), frag nach dem letzten echten Fall.
 4. **Wissen abtrennen**, weil es sonst an zwei Stellen steht: Firmenwissen (Produkte, Zuständigkeiten, Listenpreise) kommt nicht in
-   den Skill. Nenne die Kontext-Datei, in der es steht, oder das Tool, in dem es live steht (z. B. Preise im ERP), oder
-   liste es unter „Fehlt im Kontext“.
+   den Skill. Nenne die Themen-Datei, in der es steht, oder das Tool, in dem es live steht (z. B. Preise im ERP), oder
+   liste es unter „Fehlt in der Wissensbasis“.
 5. **Rahmen klären:** Besitzer (Rolle), Tools mit Rechten im Klartext, was der Skill dort darf und was nie, Messwert.
 6. **„Fertig heißt …“ vorschlagen:** drei bis sieben Kriterien, die jemand ohne Vorwissen mit Ja oder Nein prüfen kann,
    möglichst durch Nachlesen oder Zählen, dazu der Beleg. Plus ein Punkt „Prüfer-Urteil liegt vor“.
@@ -41,7 +41,7 @@ die sie nie aufschreibt.
    Alles erfunden, keine echten Namen.
 9. **Ausgeben und testen:** die fertige `SKILL.md` nach `skills/vorlage-skill.md`, die Prüffälle als eigene, vollständige
    Datei nach `skills/vorlage-pruef-faelle.md` mit „Bestanden, wenn“ je Fall (keine Kurztabelle; außerhalb des Skill-Ordners), die
-   Liste „Fehlt im Kontext“. Kennt euer Tool keine Skills: zusätzlich
+   Liste „Fehlt in der Wissensbasis“. Kennt euer Tool keine Skills: zusätzlich
    eine Kurzfassung für die Anweisung des Agenten, höchstens 1.500 Zeichen (Beschreibung, Ergebnis, Fertig heißt …,
    Stolperfallen; Wissen nur als Dateiname). Lass den Normalfall einmal in einem neuen Chat laufen und vermerke das Ergebnis
    unter „Läufe“. Findet die Prüfung des Laufs einen Fehler (z. B. eine Aussage ohne Quelle), zeig die nachgebesserte
@@ -51,16 +51,16 @@ die sie nie aufschreibt.
 - [ ] `name` klein mit Bindestrichen; `description` höchstens 800 Zeichen (gezählt), mit mindestens drei echten Auslöse-Sätzen und den Nachbarn.
 - [ ] `metadata` hat besitzer, stand, wissen, tools, ampel, messwert.
 - [ ] „Fertig heißt …“ hat drei bis sieben prüfbare Kriterien und einen Beleg.
-- [ ] Kein Firmenwissen im Skill, nur Verweise auf Kontext-Dateien.
+- [ ] Kein Firmenwissen im Skill, nur Verweise auf Themen-Dateien.
 - [ ] Prüffälle: mindestens Normalfall, fehlende Information, Grenzfall und zwei Skill-Wahl-Fälle, alle erfunden.
 - [ ] Ein Lauf des Normalfalls ist unter „Läufe“ vermerkt.
 - Beleg: `SKILL.md`, Prüffall-Datei, Zeichenzahl der Beschreibung.
 
 ## Stolperfallen
 - Der Skill schreibt jeden Schritt vor und bricht beim ersten Sonderfall: Rahmen statt Weg, Schritte nur, wo die Reihenfolge zählt.
-- Preise oder Zuständigkeiten stehen im Skill und veralten: Wissen gehört in den Kontext oder wird live im Tool gelesen.
+- Preise oder Zuständigkeiten stehen im Skill und veralten: Wissen gehört in die Wissensbasis oder wird live im Tool gelesen.
 
 ## Gute Beispiele
 - „Das Angebot für Wartungsverträge mache ich jede Woche, kann das der Agent?“ → Skill `angebot-wartung` mit fünf Kriterien,
-  Wissen aus einer Kontext-Datei zum Vertrieb, Preise live aus dem ERP, drei Prüffällen, ein Punkt „Fehlt im Kontext:
+  Wissen aus einer Themen-Datei zum Vertrieb, Preise live aus dem ERP, drei Prüffällen, ein Punkt „Fehlt in der Wissensbasis:
   Rabattregel“ (erfundenes Beispiel).

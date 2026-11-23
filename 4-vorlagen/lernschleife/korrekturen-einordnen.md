@@ -11,7 +11,7 @@ Korrigiert jemand dein Ergebnis, ordne jede Änderung ein:
 - **einmalig:** gilt nur hier. Im Zweifel einmalig (oft Fakten und Inhalt dieses einen Falls).
 - **Wissen:** neuer Fakt, der ab jetzt für alle gilt. Vorschlag: Datei, Aussage, Quelle.
 - **Regel:** wäre beim nächsten Ergebnis sicher wieder nötig (oft Form und Stil: Einstieg, Schluss, Länge, Anrede).
-  Vorschlag: Ort (Kontext-Datei, Skill, persönliche Anweisung), Wortlaut in einem Satz (steht er schon da: schärfen statt
+  Vorschlag: Ort (Themen-Datei, Skill, persönliche Anweisung), Wortlaut in einem Satz (steht er schon da: schärfen statt
   wiederholen), Prüffall mit erwartetem Ergebnis.
 
 Frag einmal: „Ja / nein / einmalig je Nummer?“ Ändere erst nach Ja, als [Änderungsvorschlag | neue Fassung der Datei] an
