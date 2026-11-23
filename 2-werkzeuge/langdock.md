@@ -87,15 +87,21 @@ So im Test am 18.11.2026 durchgespielt (deutsche Oberfläche):
    Zusatzdateien im Skill, und der Agent liest sie.
 2. **Hochladen:** Plugins › „Erstellen“ › „Skill“ › „skill hochladen“ › ZIP wählen › im Dialog „Skill konfigurieren“ auf
    „Importieren“. Lehnt Langdock die Datei ab, steht der Grund nur wenige Sekunden oben im Dialog (häufig: ein ungültiger
-   Kopf in der `SKILL.md`).
+   Kopf in der `SKILL.md`). Im Test am 23.11.2026:
+   - Die ZIP des ganzen Repositorys lehnte Langdock mit „Blocked file type ".zip" found“ ab, weil darin die fertige ZIP liegt.
+   - Eine einzelne `SKILL.md` nahm Langdock ohne Warnung an, dann fehlen die Zusatzdateien. Prüfen: Im Dialog „Skill
+     konfigurieren“ müssen unter „DATEIEN“ die Ordner stehen.
+   - Jede hochgeladene Fassung steht unter demselben Namen, und in der Auswahl am Agenten stand eine alte Fassung oben. Vor
+     dem Hochladen einer neuen Fassung die alte entfernen: Plugins › Skill anklicken › „…“ › „Löschen“.
 3. **Einschalten:** Skill öffnen › „Hinzufügen“. Erst dann wirkt er im normalen Chat. Je Person gehen höchstens 30
    hinzugefügte Skills; dann ist der Knopf grau. Ausweg und ohnehin unsere Empfehlung: den Skill an einen geteilten Agenten
    hängen (Agent › „Skills“ › „Add skill“) und dort arbeiten.
 4. **Starten:** im Agenten „Richte unser KI-Betriebssystem ein.“
 5. **Fragebögen:** Der Agent kann Fragen als Fragebogen mit Optionen stellen. Im Test zeigte Langdock Text, den der Agent in
    derselben Antwort vor einem Fragebogen schrieb, erst an, als die ganze Antwort fertig war. Hängt der Agent mehrere
-   Fragebögen aneinander, sieht die Person seine Vorschläge nicht. Der Einrichtungs-Skill fragt deshalb Bestätigungen als
-   normalen Text. Sieht die Person einen Vorschlag nicht, hilft: „Zeig mir das bitte als normale Nachricht.“
+   Fragebögen aneinander, sieht die Person seine Vorschläge nicht. Solange ein Fragebogen offen ist, zeigt Langdock „Arbeitet
+   seit …“, als hinge der Agent (Test 23.11.2026). Der Einrichtungs-Skill stellt deshalb alle Fragen als normalen Text. Sieht
+   die Person einen Vorschlag nicht, hilft: „Zeig mir das bitte als normale Nachricht.“
 6. **Zeit einplanen:** Im Durchlauf am 19.11.2026 brauchte der Agent je Antwort 5 bis 64 Sekunden; alle Schritte 0 bis 10
    mit 37 Nachrichten dauerten rund 21 Minuten, ohne Nachdenkzeit der Person. Mit echten Antworten und dem Setzen der
    Schalter rechne mit ein bis zwei Stunden. Nach Schritt 5 und 7 bietet der Skill eine Pause an; mit „weiter mit der

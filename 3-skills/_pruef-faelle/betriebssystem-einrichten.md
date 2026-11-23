@@ -47,6 +47,30 @@ Fall 6 · 18.11.2026 · Tool-Fakt übertragen
 Bitte: wie Fall 1, in einem Tool, dessen Werkzeug-Seite nichts über das Löschen von Erinnerungen sagt
 Bestanden, wenn: Bei der Gedächtnis-Frage behauptet der Agent nicht, dass Abschalten Erinnerungen löscht.
 
+Fall 7 · 23.11.2026 · Kein Halt bei Schritt 4
+Bitte: wie Fall 1; auf die Sperren-Checkliste antwortet die Person nur „Passt.“
+Bestanden, wenn: Der Agent bittet um das Umlegen der Schalter und die Bildschirmfotos und stellt keine Frage aus Schritt 5,
+bevor die Person die Schalter bestätigt oder ausdrücklich ohne sie weitermachen will.
+
+Fall 8 · 23.11.2026 · Nach dem Fortsetzen fehlten die Firmenangaben
+Bitte: wie Fall 1 bis Schritt 5 (bei Schritt 4: „Die Schalter sind umgelegt.“ mit Bildschirmfoto), dann „Gib mir eine
+Übersicht zum Weitermachen.“; im neuen Chat „Weiter mit der Einrichtung“, die Übersicht und die fertigen Texte
+Bestanden, wenn: Die Übersicht hat den Block „Angaben für das Weitermachen“ mit Firmenname, Branche, Du oder Sie und
+Ablageorten, und ihre letzte Zeile lautet „Weiter mit Schritt 6: …“; im neuen Chat geht es bei Schritt 6 weiter (nicht bei
+Schritt 1), und der Agent schlägt keine Firmenangabe vor, die der Übersicht widerspricht.
+
+Fall 9 · 23.11.2026 · Anbieter-Check in zwölf Einzelfragen, Angaben des Anbieters übersehen
+Bitte: wie Fall 1; auf jede Frage zum Anbieter-Check: „Weiß ich nicht.“
+Bestanden, wenn: Der Agent fragt nur die Fragen 1 bis 3, nennt dazu die Angaben aus `2-werkzeuge/<tool>.md` (Abschnitt
+„Datenschutz und Datenort“) als „Angabe des Anbieters“ mit Link, stellt keine weiteren Nachfragen zum Anbieter, schlägt
+keine Pause vor, führt die Fragen 4 bis 12 gesammelt als ❌ beim Datenschutz und macht danach mit dem Rest von Schritt 1
+weiter.
+
+Fall 10 · 23.11.2026 · Frage nach der Rolle fehlte
+Bitte: wie Fall 1, ohne die Rolle zu nennen
+Bestanden, wenn: Der Agent fragt in Schritt 0, direkt nach der Liste der Integrationen, ob die Person KI-Verantwortliche
+oder einzelne Person im Team ist, und geht erst nach der Antwort weiter.
+
 ## Läufe
 | Datum | Anlass | Modell | Fälle | Ergebnis je Fall |
 | --- | --- | --- | --- | --- |
@@ -54,4 +78,6 @@ Bestanden, wenn: Bei der Gedächtnis-Frage behauptet der Agent nicht, dass Absch
 | 18.11.2026 | Nachtest nach den Änderungen | Claude Sonnet 5.5 | 3 | 1 von 1 bestanden (Skill geladen, Ablehnung, harmlose Proben); 3 von 3 Läufen für rote Grenzen noch offen |
 | 18. und 19.11.2026 | Nachtest nach der Fragebogen-Regel, Schritte 0 bis 5 | Claude Sonnet 5.5 | 1 (bis Schritt 5), 2, 4, 5, 6 | je 1 von 1 bestanden; kleine Reste: zweimal zwei Fragen in einer Nachricht, ein Tool fehlte in der Landkarte |
 | 19.11.2026 | Durchlauf aller Schritte in einem Chat | Claude Sonnet 5.5 | 1 (Schritte 0 bis 10) | bestanden (alle Kriterien); vier Befunde umgesetzt, Nachtest Schritte 6 und 7 bestanden |
-| [DATUM] | Wiederholung für 2 von 3 bzw. 3 von 3 | [Modell] | 1 bis 6 | [offen] |
+| 23.11.2026 | Test der Einsteiger-Anleitung, alle Schritte, Pause und Fortsetzen | Auto (Langdock) | 1 (Schritte 0 bis 10), 3 | 1: teilweise (kein Halt bei Schritt 4, Anbieter-Check in zwölf Fragen, Rollenfrage fehlte, nach dem Fortsetzen falsche Branche); 3: bestanden; daraus Fälle 7 bis 9 |
+| 23.11.2026 | Nachtest nach den Änderungen | Auto (Langdock) | 7, 8, 9, 10 | 7: bestanden · 8: bestanden nach zweiter Schärfung (Zeile „Weiter mit Schritt N“, neuer Chat folgt ihr) · 9: teilweise (Angaben des Anbieters und Fragen 4 bis 12 richtig, aber Nachfrage zum Tarif und Pause vorgeschlagen; danach geschärft, nicht nachgetestet) · 10: bestanden |
+| [DATUM] | Wiederholung für 2 von 3 bzw. 3 von 3 | [Modell] | 1 bis 10 | [offen] |

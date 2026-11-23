@@ -75,7 +75,8 @@ Programme zeigt und fragt, ob sie vollständig ist.
 5. Willst du aufhören, schreib „Gib mir eine Übersicht zum Weitermachen“. Der Assistent bietet dir nach Schritt 5 und 7
    selbst eine Pause an, du kannst aber jederzeit aufhören.
 6. Kopier die Übersicht in dein Dokument.
-7. Zum Weitermachen öffne einen neuen Chat, schreib „Weiter mit der Einrichtung“ und füg die Übersicht ein.
+7. Zum Weitermachen öffne einen neuen Chat, schreib „Weiter mit der Einrichtung“ und füg die Übersicht und die schon
+   fertigen Texte ein, mindestens die Kern-Anweisung. Ein neuer Chat kennt das alte Gespräch nicht.
 
 Drei Texte aus dem Gespräch kommen auf dieser Seite noch öfter vor:
 - **Kern-Anweisung:** der Grundtext, den die KI bei jeder Aufgabe liest. Darin steht, wer ihr seid, wie ihr schreibt und
@@ -153,8 +154,8 @@ Abschnitt „Wo kommt was hin?“. Geh in dieser Reihenfolge vor:
    Fragen noch einmal und siehst, ob es besser geworden ist.
 5. Gib die KI mit ihren Skills zuerst nur zwei, drei Kollegen. Wirkt eine Einstellung in deinem Tool sofort für alle (das
    ist bei der Anweisung für alle in Claude so), sag es dem ganzen Team vorher.
-6. Jede dieser Personen richtet ihre persönliche Anweisung ein. Dafür schreibt sie dem Einrichtungs-Assistenten „Richte
-   unser KI-Betriebssystem ein“. Fragt er, wer sie ist, antwortet sie „einzelne Person im Team“. Dann fragt er nur nach
+6. Jede dieser Personen richtet ihre persönliche Anweisung ein. Dafür schreibt sie dem Einrichtungs-Assistenten: „Richte
+   unser KI-Betriebssystem ein. Ich bin eine einzelne Person im Team, für die schon alles steht.“ Dann fragt er nur nach
    ihren persönlichen Wünschen und wie Korrekturen eingeordnet werden, und zeigt am Ende eine Übersicht.
 7. Wirkt die persönliche Anweisung in eurem gemeinsamen Assistenten nicht, schau auf deiner Tool-Seite in die Zeile
    „Persönliche Anweisung“. Dort steht, was stattdessen gilt.

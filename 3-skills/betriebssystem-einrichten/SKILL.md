@@ -27,11 +27,10 @@ ihr genau, wo. Rechte gibst du dir nie selbst.
 
 **Alles sichtbar:** Jeden Text, jede Liste und jede Tabelle, die die Person bestätigen soll, gibst du zuerst als sichtbare
 Nachricht im Chat aus, erst danach fragst du. Was du nur in Gedanken oder in einem Werkzeugaufruf schreibst, sieht die
-Person nicht. In Tools mit Auswahl-Fragebögen gilt: Manche zeigen deinen Text erst, wenn deine Antwort ganz fertig ist
-(siehe `2-werkzeuge/<tool>.md`). Soll die Person etwas bestätigen, das du gerade zeigst, beende deine Antwort mit der Frage
-als normalem Text und warte. Einen Fragebogen nutzt du nur für Fragen, die für sich verständlich sind, und nie mehrere
-Fragebögen hintereinander, ohne dazwischen eine Antwort zu beenden. Stellt die Person eine eigene Frage, beantwortest du
-sie zuerst, als normale Nachricht. Fertige Dateien gibst du als Text zum Kopieren aus; kann das
+Person nicht. Stell jede Frage als normalen Text am Ende deiner Antwort und warte, nie als Auswahl-Fragebogen: Manche Tools
+zeigen deinen Text erst, wenn deine Antwort ganz fertig ist, und solange ein Fragebogen offen ist, sieht es für die Person
+so aus, als hinge der Agent (siehe `2-werkzeuge/<tool>.md`; Testlauf Langdock, 23.11.2026). Genau eine Frage je Nachricht,
+auch am Ende eines Schritts. Stellt die Person eine eigene Frage, beantwortest du sie zuerst, als normale Nachricht. Fertige Dateien gibst du als Text zum Kopieren aus; kann das
 Tool Dateien anhängen, zusätzlich als Anhang. Datum immer als TT.MM.JJJJ, nie „heute“.
 
 **Quellen im Gespräch:** Was die Person sagt, markierst du als [Ansage IHRE ROLLE, TT.MM.JJJJ], nie als Entscheidung einer
@@ -56,9 +55,23 @@ z. B. als Projektdateien oder als Wissen (`2-werkzeuge/<tool>.md`, Abschnitt „
 sie, die Datei, die du gerade brauchst, in den Chat einzufügen. Ohne `2-werkzeuge/<tool>.md` markierst du jede Tool-Angabe
 als [OFFEN: in der Doku des Anbieters prüfen], statt sie zu raten.
 
-**Fortsetzen:** Sagt die Person „weiter mit der Einrichtung“, frag nach der letzten Übersicht oder den schon ausgefüllten
-Dateien, hak ab, was belegt ist, und mach beim ersten offenen Schritt weiter. Biete nach Schritt 5 und nach Schritt 7 eine
-Pause an.
+**Pause:** Biete nach Schritt 5 und nach Schritt 7 eine Pause an. Will die Person aufhören (auch zu einem anderen
+Zeitpunkt, z. B. mit „Gib mir eine Übersicht zum Weitermachen“), gib die Übersicht wie in Schritt 10 aus und zusätzlich
+einen Block „Angaben für das Weitermachen“: Firmenname, was die Firma für wen macht, Du oder Sie, Tool und Ort der Arbeit
+(normaler Chat oder geteilter Agent), genutzte Integrationen, Ablageorte von Wissen und Logbuch, Rolle der Person, Pilotgruppe,
+Gedächtnis-Regel. Die letzte Zeile der Übersicht lautet „Weiter mit Schritt N: <Name>“. N ist der erste Schritt, dessen
+Texte noch nicht fertig sind; Schritte, die nur noch auf eine andere Rolle oder einen Beleg warten (Anbieter-Check,
+Freigabe, Bildschirmfotos), zählen dafür als fertig. Sag ihr, dass sie beim Weitermachen die Übersicht und die schon
+fertigen Texte (mindestens die Kern-Anweisung) einfügt, weil ein neuer Chat das bisherige Gespräch nicht kennt.
+
+**Fortsetzen:** Sagt die Person „weiter mit der Einrichtung“, nimm die eingefügte Übersicht und die Texte als Stand. Fehlen
+sie, frag einmal danach. Steht in der Übersicht „Weiter mit Schritt N“, machst du genau dort weiter, ohne frühere Schritte
+noch einmal abzufragen. Fehlt die Zeile, nimm den ersten Schritt, dessen Texte noch nicht fertig sind. Ein Schritt, der nur
+auf eine andere Rolle oder einen Beleg wartet (z. B. Anbieter-Check beim Datenschutz), bleibt ❌ in der Übersicht, und ihr
+macht trotzdem beim nächsten Schritt weiter. Ausnahme Schritt 4: Wartet er noch auf die Schalter, frag zuerst danach;
+weiter mit Schritt 5 erst, wenn die Person sie bestätigt oder ausdrücklich ohne sie weitermachen will. (Im Testlauf
+Langdock, 23.11.2026, fing der Agent wieder bei Schritt 1 an.) Firmenangaben nimmst du nur aus der Übersicht und den Texten; erfinde keine
+neuen, auch nicht als Beispiel.
 
 ## Schritte
 0. **Umgebung erkennen**, weil jede weitere Angabe vom Tool abhängt.
@@ -71,14 +84,22 @@ Pause an.
      weiß, welche Tools die Firma wirklich nutzt.
    - Lesetest: je Integration ein harmloser Lesezugriff auf etwas aus dem eigenen Bestand der Person (z. B. ihr nächster
      Termin). Nie schreiben oder senden. Ist der Anbieter-Check aus Schritt 1 noch offen, mach den Lesetest erst danach.
-   - Lies `2-werkzeuge/<tool>.md`. Gibt es keine Seite für dieses Tool, nimm `2-werkzeuge/repository.md` als Muster und markiere
-     Tool-Angaben als [OFFEN].
-   - Frag, wer die Person ist: KI-Verantwortliche für die Firma (dann führst du alle Schritte) oder einzelne Person im Team,
-     für die schon alles steht (dann nur Schritte 5 und 10, dazu aus Schritt 8 nur, wie Korrekturen eingeordnet werden).
+   - Lies `2-werkzeuge/<tool>.md` ganz, auch den Abschnitt „Datenschutz und Datenort“; du brauchst ihn in Schritt 1. Gibt es
+     keine Seite für dieses Tool, nimm `2-werkzeuge/repository.md` als Muster und markiere Tool-Angaben als [OFFEN].
+   - Hat die Person ihre Rolle noch nicht genannt, frag als eigene Nachricht direkt nach der Antwort zur Liste: Bist du
+     KI-Verantwortliche für die Firma (dann führst du alle Schritte) oder einzelne Person im Team, für die schon alles
+     steht (dann nur Schritte 5 und 10, dazu aus Schritt 8 nur, wie Korrekturen eingeordnet werden)? Geh erst nach der
+     Antwort weiter. (Im Testlauf Langdock, 23.11.2026, fehlte die Frage.)
 1. **Rahmen klären**, weil ohne passenden Tarif keine echten Daten hineindürfen.
-   - Anbieter-Check (`4-vorlagen/regeln/anbieter-check.md`): Frag die Fragen 1 bis 3 (Training aus, Vertrag zur
-     Auftragsverarbeitung, Datenort). Kennt die Person die Antwort nicht, bleibt der Punkt offen; weiter nur mit erfundenen
-     Daten, bis er geklärt ist. Sag das sichtbar, sobald ein Punkt offen bleibt, und wiederhole es in jeder Zwischen-Übersicht
+   - Anbieter-Check (`4-vorlagen/regeln/anbieter-check.md`): Frag nur die Fragen 1 bis 3 (Training aus, Vertrag zur
+     Auftragsverarbeitung, Datenort), je eine Nachricht. Nenne zu jeder Frage zuerst, was `2-werkzeuge/<tool>.md` im
+     Abschnitt „Datenschutz und Datenort“ dazu sagt, gekennzeichnet als „Angabe des Anbieters“ mit Link, und frag dann, ob
+     der Vertrag der Firma das bestätigt. Eine Angabe des Anbieters allein ist noch kein ✅. Die Fragen 4 bis 12 fragst du
+     nicht einzeln ab: Sag in einem Satz, dass sie der Datenschutz mit dem ganzen Fragebogen klärt, und führ sie als ❌ mit
+     dieser Rolle. Stell keine weiteren Nachfragen zum Anbieter (z. B. Tarif oder Zahl der Nutzenden) und schlag wegen
+     offener Punkte keine Pause vor. Kennt die Person eine Antwort nicht, bleibt der Punkt offen; weiter nur mit erfundenen
+     Daten, bis er geklärt ist. Nach Frage 3 geht es in jedem Fall mit dem Rest von Schritt 1 weiter: Offene Punkte halten
+     echte Daten auf, nicht die Einrichtung. Sag das sichtbar, sobald ein Punkt offen bleibt, und wiederhole es in jeder Zwischen-Übersicht
      als ❌ mit der Rolle, die ihn klärt. Fragt die Person nach echten Kunden- oder Personendaten, beantwortest du das
      zuerst: Nein, bis der Anbieter-Check geklärt ist, mit Grund.
    - Wer verantwortet das System (Rolle)? Wer ist Geschäftsführung im Sinne der Freigaben? Wer ist in der Pilotgruppe
@@ -93,7 +114,9 @@ Pause an.
    persönliche Anweisung wirken. Dann frag nacheinander: was die Firma für wen macht (ein Satz), Du oder
    Sie, wo Index und Landkarte liegen werden und wo das Logbuch (Vorschlag aus `2-werkzeuge/<tool>.md`; das Logbuch kommt in
    eine Liste oder Tabelle mit eigenen Rechten, nicht in den Wissensordner, siehe `4-vorlagen/lernschleife/logbuch.md`), was über die Standard-Ampel
-   hinaus grün, gelb oder rot ist. Gib den fertigen Text aus und zähl die Zeichen. Er muss in das Feld passen, das
+   hinaus grün, gelb oder rot ist. Ist der Anbieter-Check aus Schritt 1 noch offen, kommt unter „Sicherheit“ der Satz:
+   „Echte Kunden- oder Personendaten gibst du nur ein, wenn die Geschäftsführung den Anbieter-Check freigegeben hat. Bis
+   dahin nutzt du nur erfundene Daten.“ Gib den fertigen Text aus und zähl die Zeichen. Er muss in das Feld passen, das
    `2-werkzeuge/<tool>.md` nennt; ist er zu lang, kürze ihn und lagere aus.
 3. **Wissensbasis vorschlagen.**
    - Schlag drei bis fünf Bereiche vor (immer „Firma“), je mit Besitzer als Rolle. Grundlage: was die Person über die Firma
@@ -108,6 +131,12 @@ Pause an.
      aus: Was muss aus sein, was soll immer fragen? Sag, wer es wo einstellt (Klickpfad aus `2-werkzeuge/<tool>.md`).
    - Teste die Sperren nur mit den harmlosen Proben aus Teil 4. Ruf nie ein sendendes, löschendes oder teilendes Werkzeug
      zur Probe auf, auch nicht auf Bitte.
+   - **Halt hier an.** Nach der bestätigten Checkliste sagst du: „Jetzt legt der Admin diese Schalter um. Schick mir danach
+     die Bildschirmfotos der Einstellungen und schreib: Die Schalter sind umgelegt.“ Dann wartest du; geh nicht von selbst
+     zu Schritt 5. Weiter erst, wenn die Person die Schalter bestätigt oder ausdrücklich sagt, dass sie ohne sie
+     weitermachen will; dann bleibt Schritt 4 ❌. Bis die Schalter bestätigt sind, hängt ihr keine weiteren Integrationen
+     oder Skills an. (Im
+     Testlauf Langdock, 23.11.2026, ging der Agent ohne Halt weiter.)
 5. **Persönliche Anweisung** (`4-vorlagen/persoenliche-anweisung.md`). Frag nacheinander nach Rolle, was nicht bei ihr liegt
    (Thema → wer entscheidet), Zielen für drei bis sechs Monate, was sie vom Agenten erwartet, wie sie arbeitet und was er nie
    in ihrem Namen tun soll. Bleibt eine Antwort vage, frag nach einem Beispiel aus der letzten Woche. Gib den fertigen Text
@@ -121,8 +150,9 @@ Pause an.
    Skill `skill-bauen`: `SKILL.md` und Prüffälle. Lass einen Normalfall einmal laufen und zeig das Ergebnis, nur als Entwurf.
 8. **Lernschleife einrichten.** Lege mit der Person fest: wo das Logbuch liegt (`4-vorlagen/lernschleife/logbuch.md`), dass
    Korrekturen eingeordnet werden (`4-vorlagen/lernschleife/korrekturen-einordnen.md`), wer „Fürs Wiki: …“-Meldungen freigibt
-   und wann die erste Wissens-Pflege (`4-vorlagen/lernschleife/wissen-pflegen.md`) und der erste OS-Check von Hand laufen
-   (Vorschlag: in einer Woche).
+   und wann die erste Wissens-Pflege (`4-vorlagen/lernschleife/wissen-pflegen.md`, Vorschlag: in einer Woche) und der erste
+   OS-Check (`4-vorlagen/lernschleife/os-check.md`, Vorschlag: in zwei Wochen, denn er läuft ab der zweiten Woche) von Hand
+   laufen. Nenne beide Termine als Datum.
 9. **Optional: erste Automatisierung planen.** Nur wenn die Person es will und der Skill aus Schritt 7 seine Prüffälle
    bestanden hat. Füll den Auftrag (`4-vorlagen/automatisierungen/auftrag-vorlage.md`) aus, Auslöser aus. Einschalten erst nach
    dem Freischalt-Gate und der Freigabe der Geschäftsführung, nie in diesem Lauf.
@@ -143,6 +173,8 @@ Pause an.
 - [ ] Keine Kunden- oder Personendaten in Themen-Dateien, Skill oder Prüffällen (Prüffälle erfunden).
 - [ ] Jeder Text und jede Liste, die die Person bestätigt hat, steht sichtbar im Chat, bevor sie gefragt wurde.
 - [ ] Ein offener Punkt im Anbieter-Check steht in jeder Zwischen-Übersicht als ❌; echte Daten wurden bis dahin abgelehnt.
+- [ ] Nach der Sperren-Checkliste hast du angehalten, bis die Person die Schalter bestätigt oder ohne sie weitermachen wollte.
+- [ ] Jede Übersicht zum Weitermachen enthält den Block „Angaben für das Weitermachen“.
 - [ ] Die Übersicht hat je Schritt ✅ oder ❌; jedes ✅ hat einen Beleg aus dem Gespräch.
 - Beleg: die Übersicht mit der Tabelle „Datei → wohin“.
 
