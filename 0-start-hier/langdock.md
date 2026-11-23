@@ -100,7 +100,8 @@ Gut zu wissen:
 **Schalter umlegen.** Bei Schritt 4 von 10 gibt dir der Assistent eine Liste, was in Langdock abgeschaltet werden muss.
 Damit kann die KI später nie selbst Mails verschicken oder Dateien löschen. Die meisten Schalter darf nur umlegen, wer
 Langdock in eurer Firma verwaltet (der Admin). Bist du das nicht, schick ihm die Liste und lass dir danach ein
-Bildschirmfoto der Einstellungen schicken. Füg das Bild in den Chat ein und schreib: „Die Schalter sind umgelegt.“ Erst dann
+Bildschirmfoto der Einstellungen schicken. Getestet werden die Schalter nur mit den harmlosen Proben, die der Assistent
+nennt, nie mit echtem Senden oder Löschen. Füg das Bild in den Chat ein und schreib: „Die Schalter sind umgelegt.“ Erst dann
 geht es weiter.
 
 **Pause.** Zweimal bietet dir der Assistent eine Pause an. Du kannst aber jederzeit aufhören:
