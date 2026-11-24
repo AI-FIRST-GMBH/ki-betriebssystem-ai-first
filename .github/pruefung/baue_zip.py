@@ -1,7 +1,10 @@
 """Baut die fertige Datei zum Hochladen in Langdock: 0-start-hier/einrichtung-langdock.zip.
 
-Inhalt genau wie in 2-werkzeuge/langdock.md, Abschnitt „Einrichtungs-Skill bereitstellen“: oben im Archiv die SKILL.md des
-Einrichtungs-Skills, daneben 1-konzept/, 2-werkzeuge/langdock.md, 3-skills/ ohne _pruef-faelle/ und 4-vorlagen/.
+Inhalt genau wie in 2-werkzeuge/langdock.md, Abschnitt „Einrichtungs-Skill bereitstellen“: im Archiv genau ein Ordner
+betriebssystem-einrichten/ (so heißt der Skill). Darin die SKILL.md des Skills und daneben, was er liest: 1-konzept/,
+2-werkzeuge/langdock.md, 3-skills/ (die übrigen Skills und Vorlagen, ohne _pruef-faelle/) und 4-vorlagen/.
+Langdock verlangt die SKILL.md oben im Archiv oder in einem einzigen Ordner obenauf
+(https://docs.langdock.com/en/using-langdock/skills/creating-skills, Abschnitt „ZIP bundle“).
 
 Aufruf aus dem Hauptordner:
   python3 .github/pruefung/baue_zip.py            baut die ZIP neu
@@ -15,25 +18,31 @@ import sys
 import zipfile
 
 ZIEL = os.path.join("0-start-hier", "einrichtung-langdock.zip")
+SKILL = "betriebssystem-einrichten"
 ORDNER = ("1-konzept", "3-skills", "4-vorlagen")
 AUSGELASSEN = {"_pruef-faelle", ".DS_Store"}
+# Der Skill selbst liegt im Archiv schon als SKILL.md im Ordner obenauf; unter 3-skills/ wäre er doppelt.
+DOPPELT = os.path.join("3-skills", SKILL)
 ZEIT = (2026, 1, 1, 0, 0, 0)
 
 
 def inhalt(wurzel):
     """Liste von (Name im Archiv, Pfad der Quelle), sortiert."""
     eintraege = [
-        ("SKILL.md", os.path.join(wurzel, "3-skills", "betriebssystem-einrichten", "SKILL.md")),
-        ("2-werkzeuge/langdock.md", os.path.join(wurzel, "2-werkzeuge", "langdock.md")),
+        (SKILL + "/SKILL.md", os.path.join(wurzel, "3-skills", SKILL, "SKILL.md")),
+        (SKILL + "/2-werkzeuge/langdock.md", os.path.join(wurzel, "2-werkzeuge", "langdock.md")),
     ]
     for ordner in ORDNER:
         for verzeichnis, unter, dateien in os.walk(os.path.join(wurzel, ordner)):
-            unter[:] = sorted(u for u in unter if u not in AUSGELASSEN)
+            rel = os.path.relpath(verzeichnis, wurzel)
+            unter[:] = sorted(
+                u for u in unter if u not in AUSGELASSEN and os.path.join(rel, u) != DOPPELT
+            )
             for datei in sorted(dateien):
                 if datei in AUSGELASSEN:
                     continue
                 pfad = os.path.join(verzeichnis, datei)
-                eintraege.append((os.path.relpath(pfad, wurzel).replace(os.sep, "/"), pfad))
+                eintraege.append((SKILL + "/" + os.path.relpath(pfad, wurzel).replace(os.sep, "/"), pfad))
     return eintraege
 
 
