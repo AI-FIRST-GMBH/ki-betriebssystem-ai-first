@@ -92,4 +92,4 @@ Je höher die Stufe, desto mehr Arbeit übernimmt die KI selbst. Ein KI-Betriebs
 
 </details>
 
-Lizenz: siehe [LICENSE.md](LICENSE.md). Was sich geändert hat: [CHANGELOG.md](CHANGELOG.md).
+Lizenz: siehe [LICENSE.md](LICENSE.md).

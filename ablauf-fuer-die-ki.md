@@ -77,7 +77,7 @@ Jede wiederkehrende Aufgabe der Abteilung wird ein Skill. Alle Skills haben dies
 
 Welche Skills sich lohnen und wie du sie baust und testest, steht in Schritt 2.
 
-Beispiel Langdock: „Plugins“ in der Seitenleiste → „Erstellen“ → „Skill“ → „skill-Anweisungen schreiben“ → Name, Beschreibung und Anweisungen in die drei Felder (Stand 24.11.2026, in der deutschen Oberfläche geprüft). Dann beim Agenten im Abschnitt „Skills“ mit „Skill hinzufügen“ anhängen. Ein neuer Skill hängt nicht von selbst am Agenten.
+Beispiel Langdock: „Plugins“ in der Seitenleiste → „Erstellen“ → „Skill“ → „skill-Anweisungen schreiben“ → Name, Beschreibung und Anweisungen in die drei Felder. Dann beim Agenten im Abschnitt „Skills“ mit „Skill hinzufügen“ anhängen. Ein neuer Skill hängt nicht von selbst am Agenten.
 
 **Vorlage:** [2-skills/vorlage-skill.md](2-skills/vorlage-skill.md).
 

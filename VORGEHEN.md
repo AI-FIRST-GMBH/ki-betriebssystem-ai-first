@@ -4,25 +4,25 @@ So bringst du das KI-Betriebssystem in eine echte Abteilung oder Firma. Wie du d
 [Schritt 0](0-START-HIER.md) und in den Ordnern der Bausteine. Hier geht es um den Weg drumherum: wer mitmacht, in welcher
 Reihenfolge und wie es danach weiterläuft.
 
-Bisher hast du den Agenten gebaut und getestet. Jetzt bringst du ihn in den Alltag der Abteilung: mit Führung und Team an Bord, einer schlanken Wissensbasis, ersten Skills und einer Lernschleife. Der Weg dahin hat drei Phasen mit acht Schritten.
+Der Weg hat drei Phasen. Phase 1 klärst du am besten, bevor du baust. Phase 2 ist der Aufbau selbst; wie er geht, steht in Schritt 0. Phase 3 beginnt, wenn der Agent steht.
 
-**Danach hast du:** einen Plan für deine Pilot-Abteilung mit deinen nächsten drei Schritten. Den hältst du in deinem eigenen Plan fest.
+**Danach hast du:** einen Plan für deine Pilot-Abteilung mit deinen nächsten drei Schritten.
 
 **Der wichtigste Satz:** Gut genug zum Starten schlägt den perfekten Plan. Plane die nächsten zwei, drei Schritte konkret und fang an.
 
 Unser Vorschlag für den Zeitrahmen: Vorbereitung in ein bis zwei Wochen, Aufbau in zwei bis vier Wochen, danach läuft Phase 3 dauerhaft.
 
-| Phase | Ziel | Schritte |
+| Phase | Ziel | Was dazugehört |
 | --- | --- | --- |
-| 1 · Vorbereitung | Die Abteilung passt, Führung und Team sind an Bord | 1 Abteilung qualifizieren · 2 Führung und Team gewinnen |
-| 2 · Aufbau | Der Agent kennt die Abteilung und kann erste Aufgaben | 3 Abteilungsprofil · 4 Schlanke Wissensbasis · 5 Skills-Workshop |
-| 3 · Nutzung und Verbesserung | Das Team nutzt ihn, jedes Feedback macht ihn besser | 6 Nutzen und Feedback · 7 Wissen und Skills ausbauen · 8 Schrittweise automatisieren |
+| 1 · Vorbereitung | Die Abteilung passt, Führung und Team sind an Bord | Abteilung qualifizieren · Führung und Team gewinnen |
+| 2 · Aufbau | Der Agent kennt die Abteilung und kann erste Aufgaben | Abteilungsprofil · Schlanke Wissensbasis · Skills-Workshop |
+| 3 · Nutzung und Verbesserung | Das Team nutzt ihn, jedes Feedback macht ihn besser | Nutzen und Feedback · Wissen und Skills ausbauen · Schrittweise automatisieren |
 
 ## Phase 1 · Vorbereitung
 
 Ziel: Die Abteilung passt, und Führung und Team sind an Bord.
 
-### Schritt 1 · Abteilung qualifizieren
+### Abteilung qualifizieren
 
 Prüf zuerst vier Grundlagen und gib jeder eine Ampel (🟢 steht, 🟡 teilweise, 🔴 fehlt):
 
@@ -35,7 +35,7 @@ Prüf dann, ob die Abteilung bereit ist (Abschnitt „Wann eine Abteilung bereit
 
 Starte am besten mit einer Abteilung, die schon motiviert ist. Ein funktionierender Pilot wird zur Vorlage für alle weiteren.
 
-### Schritt 2 · Führung und Team gewinnen
+### Führung und Team gewinnen
 
 Ohne Mandat und feste Zeit bleibt das KI-Betriebssystem ein Nebenprojekt einer einzelnen Person. Ob es klappt, entscheidet sich an Rollen und Verantwortung, nicht am Tool. Dein Pilot braucht vier Rollen:
 
@@ -52,26 +52,15 @@ Für das Gespräch mit der Führungskraft reichen 30 Minuten. Zeig zuerst deinen
 
 Ziel: Der Agent kennt die Abteilung und kann erste Aufgaben übernehmen.
 
-### Schritt 3 · Abteilungsprofil
+### Abteilungsprofil
 
 Hast du das [Abteilungsprofil](1-agent/vorlage-profil.md) noch nicht mit dem Process Owner gemacht, hol das jetzt nach. Den Prompt dazu findest du in [1-agent/prompt-profil-interview.md](1-agent/prompt-profil-interview.md).
 
-### Schritt 4 · Schlanke Wissensbasis
+### Schlanke Wissensbasis
 
-Zehn aktuelle Dokumente bringen mehr als zweihundert alte. In die Wissensbasis kommt nur, was eure Skills wirklich brauchen, meist 5 bis 12 Dateien, eine je Thema. Was im Abteilungsprofil steht, schreibst du nicht noch einmal auf.
+Zehn aktuelle Dokumente bringen mehr als zweihundert alte. In die Wissensbasis kommt nur, was eure Skills wirklich brauchen, meist 5 bis 12 Dateien, eine je Thema. Wie du sie aufbaust, steht im [Ablauf](ablauf-fuer-die-ki.md), Schritt 3. Für das Team zählt dabei vor allem eins: Jede Datei hat einen Besitzer, der sie aktuell hält.
 
-Du gehst in vier Schritten vor, für die ersten drei gibt es Prompts:
-
-1. **Themen festlegen:** Aus dem Abteilungsprofil ableiten, welche Dateien ihr braucht, mit Priorität ([Prompt W1](3-wissensbasis/prompt-w1-themen-festlegen.md)).
-2. **Bestand prüfen:** Was ist da, was ist veraltet, was widerspricht sich, was fehlt ([Prompt W2](3-wissensbasis/prompt-w2-bestand-pruefen.md))?
-3. **Aufbereiten:** Je nachdem, wo das Wissen heute steckt, nimmst du einen von drei Wegen. Gibt es ein langes oder altes Dokument, kürzt und aktualisierst du es ([W3](3-wissensbasis/prompt-w3-dokument-aufbereiten.md)). Steckt es verstreut in Mails, Tickets und Tabellen, ziehst du es zusammen ([W4](3-wissensbasis/prompt-w4-zusammenziehen.md)). Die KI erkennt dabei den Normalfall meist gut, Sonderfälle klärst du danach mit der zuständigen Person. Steckt es nur im Kopf einer Person, schreibst du es im Interview auf ([W5](3-wissensbasis/prompt-w5-interview.md)).
-4. **Besitzer festlegen:** Für jede Datei klärst du, wer sie bis wann aufbaut und wer sie danach aktuell hält. Im Kopf jeder Datei stehen Beschreibung, Besitzer, Stand, geprüft am und „prüfen alle 90 Tage“.
-
-Damit der Agent das Wissen auch findet, braucht er zwei Dinge: den Kontext-Index als Wegweiser ([Wissensbasis](3-wissensbasis/README.md)) und Skills, die ihre Dateien beim Namen nennen:
-
-Die Prompts W3 bis W5 geben die fertige Datei als Codeblock aus. Kopier sie, speichere sie als Markdown-Datei (.md) mit einem sprechenden Namen wie leistungen.md und leg sie in den Wissensordner des Agenten. So geht's: Text in einen einfachen Editor kopieren (Windows: Editor, Mac: TextEdit mit „In reinen Text umwandeln“), als name.md speichern und in den Ordner hochladen. Bei einer bestehenden Datei ersetzt du sie durch die neue Version, damit der Link gleich bleibt. Word- oder PDF-Dateien wandelst du vorher mit Prompt W3 um. Dann trägst du die Datei im kontext-index ein (Tab Dateien, bei Bedarf Tab Aufgaben). Beim ersten Mal füllt das der Prompt [Index einrichten](3-wissensbasis/prompt-index-einrichten.md) für alle Dateien auf einmal. Den Dateinamen trägst du im Abschnitt „Kontext“ jedes Skills ein, der sie braucht. Läuft der Skill kontext-einpflegen schon, kann er neue Dateien nach deiner Freigabe selbst anlegen und eintragen.
-
-### Schritt 5 · Skills-Workshop mit dem Team
+### Skills-Workshop mit dem Team
 
 Im Skills-Workshop baut das Team gemeinsam die ersten zwei bis drei Skills. Gleichzeitig ist das der Start des KI-Betriebssystems im Team. Plane einen halben bis ganzen Tag ein, damit die Skills getestet und optimiert sind, wenn ihr auseinandergeht. Zum Beispiel so:
 
@@ -88,17 +77,17 @@ Die Prompts dafür: [Skills finden](2-skills/prompt-skills-finden.md) und [Skill
 
 Ziel: Das Team nutzt den Agenten im Alltag, und jedes Feedback macht ihn besser.
 
-### Schritt 6 · Nutzen und Feedback geben
+### Nutzen und Feedback geben
 
 Das Team nutzt den Agenten für echte Aufgaben. Was nicht passt, sagt es dem Agenten, und der Feedback-Skill trägt es ins Feedback-Log ein ([Feedback-Skill](5-lernschleife/README.md)). Für alles, was nicht in den Chat passt, gibt es einen zweiten Kanal, zum Beispiel fünf Minuten im Team-Meeting. Wichtig ist ein fester Termin, an dem der KI-Enabler das Log durchgeht und die Besitzer die Einträge übernehmen. Unser Vorschlag: in den ersten Wochen wöchentlich 30 Minuten, danach monatlich.
 
-### Schritt 7 · Wissen und Skills ausbauen
+### Wissen und Skills ausbauen
 
 Neue Skills findest du mit dem Prompt „Skills finden“, etwa einmal im Quartal oder immer dann, wenn jemand sagt: „Das mache ich jede Woche.“ Jede Wissensdatei hat einen Besitzer und wird regelmäßig geprüft: Der Skill kontext-pflege zeigt, was überfällig ist oder sich widerspricht, und der Skill kontext-einpflegen trägt neues Wissen nach Freigabe ein. Unser Vorschlag: Die Pflege läuft einmal im Monat im Log-Termin mit. Liefert ein Skill nicht, gehst du die sechs Hebel aus Schritt 2 im [Ablauf](ablauf-fuer-die-ki.md) durch.
 
-### Schritt 8 · Schrittweise automatisieren
+### Schrittweise automatisieren
 
-Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Dann in drei Stufen: Zuerst schlägt der Agent Änderungen am Wissen vor und ein Mensch bestätigt sie. Danach arbeitet er freigegebene Einträge aus dem Feedback-Log selbst ein. Zuletzt starten Abläufe zu einer festen Zeit oder bei einem Ereignis von selbst, am Anfang nur als Entwurf.
+Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Die drei Stufen dahin stehen bei den [Automatisierungen](6-automatisierungen/README.md).
 
 ## Wann eine Abteilung bereit ist
 
@@ -129,5 +118,3 @@ Nicht alles muss am Anfang stehen.
 ## Auf weitere Abteilungen übertragen
 
 Dein Pilot ist die Vorlage für die nächste Abteilung. Vieles übernimmst du direkt: die Anweisungen des Agenten (nur Name, Abteilung, Kürzel und Wissensordner ändern), Teil 1 des Governance-Handbuchs, die Skill-Vorlage mit ihren Prompts, Feedback-Skill und Feedback-Log, die Kontext-Skills und den Aufbau des kontext-index, das Rollenmodell und dieses Repository. Neu baut jede Abteilung ihr Abteilungsprofil, Teil 2 des Governance-Handbuchs, ihre Wissensbasis und ihre Skills und besetzt die Rollen. Am besten begleitet der KI-Enabler aus dem Pilot die nächste Abteilung durch den Aufbau.
-
-Mehr zum Automatisieren: [Automatisierungen](6-automatisierungen/README.md).

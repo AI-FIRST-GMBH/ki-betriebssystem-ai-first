@@ -37,8 +37,8 @@ Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../platt
 ## Was du anders machen kannst
 
 - **Name und Kürzel** wählst du frei.
-- **Kürzen**, wenn das Feld deiner Plattform kleiner ist. Zuerst den Abschnitt „Dateien und konkurrierende Skills“ (893
-  Zeichen).
+- **Kürzen**, wenn das Feld deiner Plattform kleiner ist. Die Reihenfolge steht bei
+  [Copilot](../plattformen/copilot.md), Abschnitt „Kürzen auf 8.000 Zeichen“.
 - **Ohne Feedback-Skill starten:** Streich die Stellen, die auf ihn verweisen. **Ohne Index starten:** Der Agent sagt
   dann offen, dass der Index fehlt, und arbeitet nach den Dateien, die der Skill nennt.
 - **Bleiben muss:** Routing, Skill-Auswahl, Ausführung, die Ampel und „Wichtige Regeln“ in den Anweisungen. Im Profil

@@ -31,4 +31,4 @@ Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../platt
 
 - **Die Reihenfolge der Stufen** ist ein Vorschlag. Ihr könnt auch nur Stufe 1 nutzen.
 - **Bleiben muss:** Von selbst läuft nur, was von Hand zuverlässig lief. Wann das im Team dran ist, steht im
-  [Vorgehen](../VORGEHEN.md), Schritt 8.
+  [Vorgehen](../VORGEHEN.md), Abschnitt „Schrittweise automatisieren“.

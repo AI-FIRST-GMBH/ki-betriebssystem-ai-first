@@ -56,4 +56,4 @@
 ## Zusatz: [✏️ optional, z. B. Prüfregeln oder Definitionen, nur wenn der Skill sie braucht]
 ```
 
-Den Prompt, der diese Vorlage im Interview für dich ausfüllt, findest du im Ordner 04-Prompts.
+Den Prompt, der diese Vorlage im Interview für dich ausfüllt, findest du in [prompt-skill-bauen.md](prompt-skill-bauen.md).

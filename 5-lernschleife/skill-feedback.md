@@ -84,7 +84,7 @@ Die Tabelle hat 18 Spalten. Du hast drei Wege, sie anzulegen.
 ID	Datum	Gemeldet von	Skill	Datei	Stelle	Problem	Kurzbeschreibung	Kontext	Lösung	Vorher (exakter Text)	Nachher (exakter Text)	Änderungs-Prompt	Prüffall	Owner	Status	Erledigt am	Erledigt von
 ```
 
-**2. Datei importieren** in Excel, Google Sheets oder Notion:
+**2. Datei importieren** in Excel, Google Sheets oder Notion: [vorlage-feedback-log.csv](vorlage-feedback-log.csv).
 
 **3. Anlegen lassen** mit diesem Prompt:
 

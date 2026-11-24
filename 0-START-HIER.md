@@ -16,9 +16,7 @@ Wissen, hält eure Regeln ein und lernt aus Feedback. Eine KI führt dich durch 
 ## 1 · Zwei Dateien hochladen
 
 Öffne auf deiner Plattform einen **normalen Chat**, keinen Agenten. Wähl dort das stärkste Modell, das bei euch
-freigeschaltet ist. In Langdock ist das der Knopf „Auto“ neben dem Eingabefeld. In unserem Test am 24.11.2026 führte ein
-starkes Modell deutlich besser durch den Aufbau als die Voreinstellung: Es nannte die Knöpfe auf Deutsch, fragte
-gezielter und antwortete schneller.
+freigeschaltet ist. In Langdock stellst du es am Knopf „Auto“ neben dem Eingabefeld um.
 
 Lade dann zwei Dateien aus dem entpackten Ordner hoch:
 
@@ -46,7 +44,7 @@ Lies zuerst beide Dateien ganz. Führe mich dann Schritt für Schritt durch das 
 2. Die Seite meiner Plattform sagt dir Klickwege, Grenzen (zum Beispiel wie lang die Anweisungen sein dürfen), wie Integrationen verbunden werden und was auf der Plattform nicht geht. Fehlt dort ein Klickweg oder wirkt er veraltet, prüf ihn in der offiziellen Doku der Plattform (Links auf der Seite). Kannst du im Web suchen, tu das. In Langdock fragst du den eingebauten Skill „Platform Help“. Erst wenn das nicht reicht, bitte mich um einen Screenshot und führe mich von dort weiter. Rate nicht.
 3. Geh in der Reihenfolge des Ablaufs vor: Schritt 1 Grundgerüst (1.1 bis 1.6), Schritt 2 erste Skills, Schritt 3 Wissen eintragen, Schritt 4 Testen. Als Erstes lege ich mit dir den Agenten an. Alles Weitere kommt dorthin oder in den Wissensordner, nicht in diesen Chat.
 4. Die Vorlagen liegen im Repository in den Ordnern 1-agent, 2-skills, 3-wissensbasis, 4-governance und 5-lernschleife. Brauchst du eine, nenn mir Ordner und Dateinamen so, wie der Ablauf sie nennt, und ich lade sie hoch. Dateien mit „prompt-“ enthalten ihre Vorlage schon: Dann reicht diese eine Datei.
-5. Die Vorlagen sind ein Vorschlag. Passt etwas nicht zu meiner Plattform oder meinem Team, schlag eine Anpassung vor und sag, was sich dadurch ändert. Was die Seiten als „Bleiben muss“ nennen (Ampel, Gliederung der Skills, Freigabe durch einen Menschen), bleibt.
+5. Die Vorlagen sind ein Vorschlag. Passt etwas nicht zu meiner Plattform oder meinem Team, schlag eine Anpassung vor und sag, was sich dadurch ändert. Drei Dinge bleiben immer: die Ampel, die Gliederung der Skills und die Freigabe durch einen Menschen.
 6. Integrationen: Richte mit mir genau die Verbindungen ein, die der Ablauf verlangt (Dateien lesen und schreiben, Tabellen für Index, Log und Feedback-Log), und die Systeme, die ich dir nenne. Nimm die Rechte, die die Seite meiner Plattform nennt. Kann der Agent auf meiner Plattform nicht schreiben, sag mir das und nimm den Weg aus dem Ablauf: Der Skill gibt die neue Fassung oder Zeile aus, und ich trage sie selbst ein.
 7. Passt ein Text nicht in das Feld meiner Plattform, kürze ihn nach der Regel auf der Seite meiner Plattform und sag mir, was weggefallen ist.
 8. Es geht nur um den Aufbau. Frag nicht nach Rollen, Mandat, Budget, Rollout oder Zeitplan. Eine Frage zum Team stellst du nur, wenn eine Vorlage sie braucht.

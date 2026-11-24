@@ -40,6 +40,11 @@ Vorlage wortgleich. Änderst du eine Vorlage, ändere denselben Text im zugehör
 „Plugins“ › „Erstellen“ › „Skill“, Schritt 0 und die Langdock-Seite nennen die Modellwahl, und im Kopf einer Vorlage steht
 kein festes Datum.
 
+## Schnitt nach dem Audit
+`SchnittTest` hält drei Entscheidungen vom 24.11.2026 fest: Im Text für Nutzer stehen keine Arbeitsspuren (Prüfdaten,
+Testberichte, Commits), nummerierte Schritte hat nur `ablauf-fuer-die-ki.md`, und die Plattform-Seiten sammeln offene
+Punkte im letzten Abschnitt „Noch offen“ statt als Marken im Text. Das Changelog liegt in `.github/CHANGELOG.md`.
+
 ## Nicht im Download
 Dieser Ordner und die Git-Dateien bleiben beim Herunterladen als ZIP weg (`.gitattributes`, `export-ignore`). Auf GitHub
 läuft die Prüfung unverändert. Ein Test baut den Download nach und wird rot, wenn dort Pflege-Dateien auftauchen.

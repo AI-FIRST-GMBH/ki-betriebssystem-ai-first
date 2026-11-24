@@ -2,6 +2,22 @@
 
 Je Stand: Datum und was neu ist.
 
+## 24.11.2026 · Schlanker nach dem Audit
+Drei unabhängige Prüfer haben das Repository gelesen (Laie, Redakteur, Architekt). Umgesetzt sind Fehler, Arbeitsspuren
+und Doppelungen; der Ablauf für die KI ist noch nicht neu geschrieben.
+- Vier Fehler behoben: toter Verweis auf „04-Prompts“ in der Skill-Vorlage, Satz ohne Ziel im Feedback-Skill, „Bleiben
+  muss“ im Start-Prompt ausgeschrieben, Widerspruch zu „Replace file“ geklärt (in Langdock am 24.11.2026 nachgesehen:
+  Google Drive hat die Aktion, SharePoint nicht)
+- Arbeitsspuren aus dem Nutzertext: Testbericht in Schritt 0, Prüfvermerke auf der Langdock-Seite und im Ablauf. Dieses
+  Changelog liegt jetzt unter `.github` und ist nicht mehr im Download
+- Plattform-Seiten neu geschnitten: keine eigene Schrittliste mehr, jede Angabe einmal je Baustein, offene Punkte
+  gesammelt unter „Noch offen“. Langdock nennt die Aktionen von Google Drive und SharePoint so, wie sie in der
+  Oberfläche heißen. Auf der Copilot-Seite entfallen der Punkt „Zweiter Agent zum Prüfen“ (verwies auf eine
+  Prüf-Anleitung, die es nicht mehr gibt) und der Hinweis auf IT und Betriebsrat beim Feedback-Log
+- Vorgehen: die wortgleiche Kopie zur Wissensbasis aus dem Ablauf durch einen Verweis ersetzt, die eigene Zählung
+  „Schritt 1 bis 8“ entfernt, Kursreste gestrichen
+- Neuer Test `SchnittTest`; der Download-Test prüft jetzt den vorgemerkten Stand statt HEAD
+
 ## 24.11.2026 · Nach dem Testlauf in Langdock
 - Klickweg für Skills in Langdock berichtigt: „Plugins“ › „Erstellen“ › „Skill“, angehängt wird im Agenten unter
   „Skills“ › „Skill hinzufügen“. Vorher stand ein Weg über die Seitenleiste „Skills“, den es dort nicht gibt

@@ -146,6 +146,49 @@ class LangdockTest(unittest.TestCase):
         self.assertEqual(funde, [])
 
 
+class SchnittTest(unittest.TestCase):
+    """Nach dem Audit vom 24.11.2026: Was Nutzer lesen, trägt keine Arbeitsspuren, und jede Zählung gibt es einmal."""
+
+    SPUR = re.compile(r"geprüft am \d|\(geprüft|In unserem Test|git-Historie|Commit [0-9a-f]{7}")
+    PLATTFORM_SEITEN = ("plattformen/langdock.md", "plattformen/copilot.md")
+
+    def nutzer_dateien(self):
+        for ordner, unter, dateien in os.walk(REPOSITORY):
+            unter[:] = [u for u in unter if u not in (".git", ".github")]
+            for datei in dateien:
+                if datei.endswith(".md"):
+                    yield os.path.relpath(os.path.join(ordner, datei), REPOSITORY)
+
+    def test_keine_arbeitsspuren_im_nutzertext(self):
+        # Wann und wie wir etwas geprüft haben, steht im Changelog unter .github, nicht im Text für Nutzer.
+        funde = []
+        for pfad in self.nutzer_dateien():
+            for nummer, zeile in enumerate(lies(REPOSITORY, pfad).splitlines(), 1):
+                if self.SPUR.search(zeile):
+                    funde.append(f"{pfad}:{nummer}")
+        self.assertEqual(funde, [])
+
+    def test_nur_der_ablauf_zaehlt_schritte(self):
+        # „Schritt 4“ hieß in vier Dateien etwas anderes. Nummerierte Schritte hat nur noch der Ablauf.
+        funde = []
+        for pfad in self.nutzer_dateien():
+            if pfad == "ablauf-fuer-die-ki.md":
+                continue
+            for nummer, zeile in enumerate(lies(REPOSITORY, pfad).splitlines(), 1):
+                if re.match(r"#+ Schritt [1-9]", zeile):
+                    funde.append(f"{pfad}:{nummer}")
+        self.assertEqual(funde, [])
+
+    def test_plattform_seiten_sammeln_offenes_am_ende(self):
+        # Offene Punkte stehen einmal, im letzten Abschnitt, nicht als Marke mitten im Text.
+        for pfad in self.PLATTFORM_SEITEN:
+            text = lies(REPOSITORY, pfad)
+            self.assertNotIn("[OFFEN", text, pfad)
+            abschnitte = [z for z in text.splitlines() if z.startswith("## ")]
+            self.assertEqual(abschnitte[-1], "## Noch offen", pfad)
+            self.assertEqual(len(abschnitte), len(set(abschnitte)), pfad)
+
+
 class DownloadTest(unittest.TestCase):
     """Im ZIP-Download liegt nur, was jemand zum Einrichten braucht: kein Prüfprogramm, keine Git-Dateien."""
 
@@ -154,13 +197,17 @@ class DownloadTest(unittest.TestCase):
         import subprocess
         import zipfile
 
+        # Der Stand im Index, nicht HEAD: So prüft der Test auch, was gerade zum Commit vorgemerkt ist.
+        baum = subprocess.run(["git", "write-tree"], cwd=REPOSITORY, capture_output=True, check=True, text=True).stdout.strip()
         daten = subprocess.run(
-            ["git", "archive", "--format=zip", "--worktree-attributes", "HEAD"],
+            ["git", "archive", "--format=zip", "--worktree-attributes", baum],
             cwd=REPOSITORY, capture_output=True, check=True,
         ).stdout
         namen = zipfile.ZipFile(io.BytesIO(daten)).namelist()
         self.assertIn("0-START-HIER.md", namen)
         self.assertEqual([n for n in namen if n.startswith(".git")], [])
+        # Das Changelog ist Pflege-Doku und liegt deshalb in .github.
+        self.assertEqual([n for n in namen if "CHANGELOG" in n.upper()], [])
 
 
 if __name__ == "__main__":
