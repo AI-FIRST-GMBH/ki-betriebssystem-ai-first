@@ -8,36 +8,34 @@ ChatGPT, Langdock oder Microsoft Copilot nutzt.
 sind einfache Textdateien, die du im Browser lesen und für deine Firma anpassen kannst.
 
 ## So fängst du an
-**Ihr nutzt Langdock?** Dann fang hier an: [Anleitung für Langdock](0-start-hier/langdock.md). Schritt für Schritt, ohne
-Technik-Kenntnisse. Anleitungen für Claude, ChatGPT und Microsoft Copilot folgen.
+**Fang hier an:** [KI-Betriebssystem einrichten](0-start-hier/README.md). Schritt für Schritt, ohne Technik-Kenntnisse,
+mit einer Anleitung je Tool (fertig für Langdock; Microsoft Copilot, Claude, Claude Code und ChatGPT folgen).
 
-Alle anderen Wege im Überblick. Sie lassen sich kombinieren.
+Daneben gibt es zwei weitere Wege. Sie lassen sich mit der Einrichtung kombinieren.
 
 1. **Verstehen:** Lies das [Konzept](1-konzept/README.md). Sieben Bausteine, acht Prinzipien, je Baustein ein kurzes Kapitel.
    In etwa 30 Minuten weißt du, wie das System funktioniert.
-2. **Einrichten lassen:** Gib deinem KI-Tool den Skill [betriebssystem-einrichten](3-skills/betriebssystem-einrichten/SKILL.md)
-   und sag „Richte unser KI-Betriebssystem ein“. Er stellt fest, in welchem Tool er läuft und welche Integrationen es dort
-   gibt (oder fragt dich danach), fragt dich Schritt für Schritt ab und schlägt Wissensbasis, Regeln und Lernschleife vor. Wie du einen Skill in dein Tool
-   bekommst, steht in [2-werkzeuge/](2-werkzeuge/).
-3. **Selbst anpassen:** Kopier den Ordner [4-vorlagen/](4-vorlagen/README.md) und ersetze die Platzhalter. Ein ausgefülltes
+2. **Selbst anpassen:** Kopier den Ordner [4-vorlagen/](4-vorlagen/README.md) und ersetze die Platzhalter. Ein ausgefülltes
    Beispiel für eine erfundene Firma liegt in [5-beispiel/](5-beispiel/).
 
 **Der ganze Weg in sieben Schritten**, vom Download bis das Team damit arbeitet: [VORGEHEN.md](VORGEHEN.md).
 
-**Herunterladen:** oben auf dieser Seite „Code“ → „Download ZIP“. Oder, wenn du mit Git arbeitest: das Repository klonen.
+**Das ganze Repository herunterladen** (zum Lesen oder Selbst-Anpassen; für die Einrichtung brauchst du das nicht, dort
+steht die richtige Datei): oben auf dieser Seite „Code“ → „Download ZIP“. Oder, wenn du mit Git arbeitest: das Repository
+klonen.
 
 ## Was hier liegt
 | Ordner | Inhalt |
 | --- | --- |
-| [0-start-hier/](0-start-hier/langdock.md) | Anleitung für Einsteiger und die fertige Datei zum Hochladen in Langdock |
+| [0-start-hier/](0-start-hier/README.md) | die Einrichtung für Einsteiger: Startseite und je Tool eine Schritt-für-Schritt-Anleitung |
 | [1-konzept/](1-konzept/README.md) | das Konzept zum Lesen: Prinzipien, sieben Bausteine, Begriffe |
 | [2-werkzeuge/](2-werkzeuge/) | je KI-Tool: wo welche Vorlage hinkommt, was du abschalten musst, Datenschutz |
 | [3-skills/](3-skills/README.md) | die fünf Skills, darunter Einrichten und Skills bauen, mit ihren Prüffällen |
 | [4-vorlagen/](4-vorlagen/README.md) | die Vorlagen zum Kopieren und Ausfüllen |
 | [5-beispiel/](5-beispiel/) | dieselben Vorlagen, ausgefüllt für die erfundene Musterwerk GmbH |
 
-Der Ordner `.github/` enthält ein Prüfprogramm, das vor jeder Veröffentlichung nach sensiblen Daten sucht. Für deine
-Einrichtung brauchst du ihn nicht.
+Der Ordner `.github/` enthält ein Prüfprogramm, das vor jeder Veröffentlichung nach sensiblen Daten sucht, und baut bei
+jedem neuen Stand die Datei zum Hochladen in Langdock. Für deine Einrichtung brauchst du ihn nicht.
 
 ## Die sieben Bausteine auf einen Blick
 | Baustein | Was er ist |

@@ -50,10 +50,11 @@ Datenschutz-Fachleute es bestätigt haben. **Bis dahin nutzt du in allen Schritt
 Die Einrichtung macht ein Assistent in eurem KI-Tool. Er bekommt dafür eine Anleitung, den „Einrichtungs-Skill“. Ein
 Skill ist eine Anleitung, die die KI befolgt.
 
-1. **Ihr nutzt Langdock?** Mach die Schritte 1 bis 3 der [Anleitung für Langdock](0-start-hier/langdock.md). Dann weiter
-   mit Schritt 3 auf dieser Seite.
-2. **Ein anderes Tool?** Mach, was auf deiner Tool-Seite im Abschnitt „Einrichtungs-Skill bereitstellen“ steht. Beim Weg
-   mit einem Repository liegt der Skill schon im heruntergeladenen Ordner (Zeile „Skills“ auf der Seite).
+1. Mach die Schritte 1 bis 3 auf der Seite für dein Tool. Welche es gibt, steht auf der Startseite
+   [KI-Betriebssystem einrichten](0-start-hier/README.md). Dann weiter mit Schritt 3 auf dieser Seite.
+2. **Steht dort für dein Tool noch „folgt“?** Mach, was auf deiner Tool-Seite im Abschnitt „Einrichtungs-Skill
+   bereitstellen“ steht. Beim Weg mit einem Repository liegt der Skill schon im heruntergeladenen Ordner (Zeile „Skills“
+   auf der Seite).
 3. Lade den Ordner „_pruef-faelle“ nicht mit hoch. Darin stehen Testaufgaben mit den richtigen Antworten. Sähe der
    Assistent sie, wären die Tests wertlos.
 4. Stell den Skill erst nur für dich bereit, wo dein Tool das kann. Gilt in deinem Tool alles sofort für alle (das ist bei
@@ -70,13 +71,10 @@ Programme zeigt und fragt, ob sie vollständig ist.
    für die KI, euer Firmenwissen, Regeln, deine persönlichen Wünsche, den ersten Bereich, die erste Aufgabe für die KI,
    das Lernen aus Korrekturen, auf Wunsch eine Aufgabe, die von selbst läuft, und eine Übersicht am Ende.
 3. Kopier jeden Text, den er dir gibt, in ein Dokument.
-4. **Bei Schritt 4 von 10 hältst du an.** Jetzt schaltet der Admin die gefährlichen Funktionen ab (Schritt 4 auf dieser
-   Seite). Erst wenn die Bildschirmfotos davon im Chat sind, geht das Gespräch weiter.
-5. Willst du aufhören, schreib „Gib mir eine Übersicht zum Weitermachen“. Der Assistent bietet dir nach Schritt 5 und 7
-   selbst eine Pause an, du kannst aber jederzeit aufhören.
-6. Kopier die Übersicht in dein Dokument.
-7. Zum Weitermachen öffne einen neuen Chat, schreib „Weiter mit der Einrichtung“ und füg die Übersicht und die schon
-   fertigen Texte ein, mindestens die Kern-Anweisung. Ein neuer Chat kennt das alte Gespräch nicht.
+4. **Bei Punkt 4 von 10 im Gespräch hältst du an.** Jetzt schaltet der Admin die gefährlichen Funktionen ab (Schritt 4 auf
+   dieser Seite). Erst wenn die Bildschirmfotos davon im Chat sind, geht das Gespräch weiter.
+5. Tipps fürs Gespräch, Pausen und das Weitermachen in einem neuen Chat stehen auf der Startseite
+   [KI-Betriebssystem einrichten](0-start-hier/README.md), Abschnitte „Im Gespräch“ und „Unterwegs“.
 
 Drei Texte aus dem Gespräch kommen auf dieser Seite noch öfter vor:
 - **Kern-Anweisung:** der Grundtext, den die KI bei jeder Aufgabe liest. Darin steht, wer ihr seid, wie ihr schreibt und
@@ -91,7 +89,7 @@ Plan ein bis zwei Stunden ein (so im Test mit Langdock).
 Beleg aus dem Gespräch), was offen ist und wer es klärt (❌), und welcher Text wohin gehört.
 
 ## Schritt 4: Gefährliche Funktionen abschalten
-**Wer:** der Admin, während du im Gespräch bei Schritt 4 von 10 bist.
+**Wer:** der Admin, während du im Gespräch bei Punkt 4 von 10 bist.
 
 Die KI soll nie selbst Mails verschicken, Dateien löschen oder etwas veröffentlichen. Das regelt nicht nur ein Text,
 sondern ein Schalter im Tool. Bis diese Schalter stehen, darf die KI in euren Programmen nur lesen, und ihr hängt keine

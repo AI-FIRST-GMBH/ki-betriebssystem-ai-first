@@ -1,24 +1,14 @@
 # KI-Betriebssystem in Langdock einrichten
 
-Diese Anleitung ist für dich, wenn deine Firma Langdock nutzt. Du brauchst keine Technik-Kenntnisse.
+Das sind die Schritte 1 bis 4 aus der [Startseite zum Einrichten](README.md), genau für Langdock. Was im Gespräch wichtig
+ist, wie Pausen gehen und was am Ende kommt, steht dort.
 
-**Worum es geht:** Ein KI-Betriebssystem ist eine Sammlung kurzer Texte. Sie sagen der KI, wie eure Firma arbeitet, was
-sie weiß und was die KI darf und was nicht.
-
-**So läuft es ab:** Du lädst eine Datei herunter, gibst sie Langdock und legst einen Assistenten an. Der Assistent stellt dir
-dann Fragen zu deiner Firma, eine nach der anderen. Am Ende hast du alle Texte für euer KI-Betriebssystem.
-
-**Dauer:** 10 Minuten zum Vorbereiten, dann 1 bis 2 Stunden im Gespräch. Du kannst zwischendurch Pause machen.
-
-**Bevor du anfängst:**
-- Du brauchst einen Zugang zu Langdock in deiner Firma.
-- Nimm am Anfang nur erfundene Beispiele, keine echten Namen von Kunden oder Kollegen. Echte Daten kommen erst dazu,
-  wenn eure Datenschutz-Fachleute zugestimmt haben. Der Assistent erinnert dich daran.
-- Die Knöpfe unten heißen so in der deutschen Oberfläche von Langdock. Ist dein Langdock auf Englisch eingestellt, heißen
-  sie anders.
+Die Knöpfe unten heißen so in der deutschen Oberfläche von Langdock. Ist dein Langdock auf Englisch eingestellt, heißen sie
+anders.
 
 ## Schritt 1: Datei herunterladen
-1. Klick auf diesen Link: **[einrichtung-langdock.zip](https://github.com/AI-FIRST-GMBH/ki-betriebssystem-ai-first/raw/main/0-start-hier/einrichtung-langdock.zip)**.
+1. Klick auf diesen Link: **[einrichtung-langdock.zip](https://github.com/AI-FIRST-GMBH/ki-betriebssystem-ai-first/releases/latest/download/einrichtung-langdock.zip)**.
+   Das ist der Skill „betriebssystem-einrichten“ als fertige Datei für Langdock, mit allen Vorlagen, die er braucht.
 2. Öffne deinen Ordner „Downloads“. Dort liegt jetzt die Datei „einrichtung-langdock.zip“.
 3. **Mach die Datei nicht auf.** Langdock braucht sie genau so, wie sie ist.
 
@@ -29,8 +19,6 @@ Liegt in „Downloads“ statt der Datei ein Ordner „einrichtung-langdock“? 
 4. Lade die Datei noch einmal herunter.
 
 ## Schritt 2: Datei in Langdock hochladen
-Die Datei ist ein „Skill“. Ein Skill ist eine Anleitung, die der Assistent befolgt. Diese hier führt durch die Einrichtung.
-
 1. Öffne Langdock im Browser.
 2. Klick links in der Leiste auf **Plugins**.
 3. Klick rechts oben auf den schwarzen Knopf **Erstellen**.
@@ -46,8 +34,8 @@ Rechts oben steht dann kurz „Skill erfolgreich importiert.“ Der Skill heißt
 
 Klappt das Hochladen nicht, hast du die falsche Datei erwischt:
 - Die richtige Datei heißt genau „einrichtung-langdock.zip“ und ist etwa 90 KB groß.
-- Erscheint oben kurz eine englische Meldung mit „Blocked file type“, hast du das ganze Paket genommen statt der einen Datei
-  (eine größere Datei, deren Name auf „main“ endet). Lade die richtige Datei über den Link in Schritt 1.
+- Hast du auf GitHub das ganze Paket heruntergeladen (eine größere Datei, deren Name auf „main“ endet), ist es die falsche.
+  Lade die richtige Datei über den Link in Schritt 1.
 - Hast du die Datei aus Versehen geöffnet, lade sie noch einmal herunter (Schritt 1).
 
 **Lade die Datei nur einmal hoch.** Langdock zeigt jede hochgeladene Fassung unter demselben Namen, und man erwischt später
@@ -81,15 +69,15 @@ In Langdock heißt ein Assistent „Agent“. Er bekommt eine feste Anweisung un
 8. Weiter unten steht die Zeile **Skills**. Klick dort auf **Skill hinzufügen**.
 9. Tipp „betriebssystem“ in das Suchfeld.
 10. Klick auf „betriebssystem-einrichten“. Der Skill steht jetzt in der Zeile „Skills“.
-
-Steht „betriebssystem-einrichten“ in der Liste mehrmals, hast du mehrere Fassungen hochgeladen, und du siehst nicht, welche
-die neueste ist. Dann lösch alle Fassungen (so wie in Schritt 2 unter „Lade die Datei nur einmal hoch“ beschrieben), lade
-die Datei einmal neu hoch und mach hier mit Punkt 8 weiter.
 11. In der Zeile **Integrationen** klickst du nichts an. Integrationen sind Verbindungen zu Mail, Kalender oder Ablage. Für
     die Einrichtung braucht der Assistent sie nicht.
 12. Klick rechts oben auf den schwarzen Knopf **Erstellen**. Danach steht dort „Agent verwenden“.
 
 Alles andere auf der Seite lässt du, wie es ist. Klick nicht auf „Teilen“: Der Agent ist erst einmal nur für dich.
+
+Steht „betriebssystem-einrichten“ bei Punkt 10 mehrmals in der Liste, hast du mehrere Fassungen hochgeladen, und du siehst
+nicht, welche die neueste ist. Dann lösch alle Fassungen (so wie in Schritt 2 unter „Lade die Datei nur einmal hoch“
+beschrieben), lade die Datei einmal neu hoch und mach hier mit Punkt 8 weiter.
 
 ## Schritt 4: Mit dem Assistenten sprechen
 1. Klick rechts oben auf **Agent verwenden**. Der Chat öffnet sich in einem neuen Tab (oben im Browser erscheint ein
@@ -107,39 +95,7 @@ einmal und klick danach rechts oben auf **Aktualisieren**.
 **Deinen Agenten wiederfinden:** Klick links in der Leiste auf **Agenten**, dann oben auf den Reiter **Von mir erstellt**.
 Klick auf „KI-Betriebssystem einrichten“. Es öffnet sich ein kleines Fenster. Klick dort auf **Chat starten**.
 
-Gut zu wissen:
-- **Er fragt eine Sache nach der anderen.** Weißt du etwas nicht, schreib „weiß ich nicht“. Er merkt sich den Punkt als
-  offen und macht weiter.
-- **Er schlägt Texte vor.** Passt einer, schreib „passt“. Sonst sag ihm, was anders sein soll.
-- **Eine Antwort kann bis zu einer Minute dauern.** Das ist normal.
-- **Siehst du einen Vorschlag nicht,** schreib: „Zeig mir das bitte als normale Nachricht.“
-- **Zeigt er Antwort-Knöpfe** statt einer Frage im Text, klick einen davon an. So lange steht über seiner Antwort
-  „Arbeitet seit …“. Das ist normal, er wartet nur auf deinen Klick.
+**Antwort-Knöpfe:** Zeigt er Knöpfe statt einer Frage im Text, klick einen davon an. So lange steht über seiner Antwort
+„Arbeitet seit …“. Das ist normal, er wartet nur auf deinen Klick.
 
-## Unterwegs: Schalter und Pausen
-**Schalter umlegen.** Bei Schritt 4 von 10 gibt dir der Assistent eine Liste, was in Langdock abgeschaltet werden muss.
-Damit kann die KI später nie selbst Mails verschicken oder Dateien löschen. Die meisten Schalter darf nur umlegen, wer
-Langdock in eurer Firma verwaltet (der Admin). Bist du das nicht, schick ihm die Liste und lass dir danach ein
-Bildschirmfoto der Einstellungen schicken. Getestet werden die Schalter nur mit den harmlosen Proben, die der Assistent
-nennt, nie mit echtem Senden oder Löschen. Füg das Bild in den Chat ein und schreib: „Die Schalter sind umgelegt.“ Erst dann
-geht es weiter. Der Assistent wartet an dieser Stelle auf dich. Macht er trotzdem gleich mit der nächsten Frage weiter,
-schreib: „Halt, erst die Schalter.“ Braucht der Admin länger, mach hier eine Pause (siehe unten).
-
-**Pause.** Zweimal bietet dir der Assistent eine Pause an. Du kannst aber jederzeit aufhören:
-1. Schreib: „Gib mir eine Übersicht zum Weitermachen.“
-2. Kopier diese Übersicht und alle Texte, die er dir bisher gegeben hat, in ein Dokument.
-3. Später öffnest du einen neuen Chat mit demselben Agenten (siehe „Deinen Agenten wiederfinden“ oben).
-4. Schreib „Weiter mit der Einrichtung“.
-5. Füg darunter die Übersicht und die schon fertigen Texte ein, mindestens die Kern-Anweisung (den Grundtext für die KI,
-   den er dir früh im Gespräch gibt). Ein neuer Chat kennt das alte Gespräch nicht. Er macht dann dort weiter, wo du
-   aufgehört hast.
-
-## Am Ende
-Der Assistent zeigt dir eine Übersicht:
-- was erledigt ist (✅),
-- was noch offen ist und wer es klärt (❌),
-- welcher Text wohin gehört.
-
-Kopier dir die Übersicht und alle Texte in ein Dokument. Die Texte sind Vorschläge. Eure Geschäftsführung gibt sie frei,
-bevor das Team damit arbeitet. Wie es danach weitergeht, steht in der
-[Beschreibung des ganzen Wegs](../VORGEHEN.md) ab Schritt 5.
+Wie es im Gespräch weitergeht, mit Schaltern, Pausen und der Übersicht am Ende: [Startseite zum Einrichten](README.md).

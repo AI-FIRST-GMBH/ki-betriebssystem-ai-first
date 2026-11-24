@@ -7,6 +7,8 @@ import zipfile
 sys.path.insert(0, os.path.dirname(__file__))
 import baue_zip  # noqa: E402
 
+REPOSITORY = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+
 
 def schreibe(pfad, text):
     os.makedirs(os.path.dirname(pfad), exist_ok=True)
@@ -45,7 +47,6 @@ class BaueZipTest(unittest.TestCase):
         self.assertIn("betriebssystem-einrichten/2-werkzeuge/langdock.md", n)
         self.assertNotIn("betriebssystem-einrichten/2-werkzeuge/claude.md", n)
         self.assertFalse(any("_pruef-faelle" in x for x in n))
-        self.assertEqual(baue_zip.unterschiede(self.w, self.ziel), [])
 
     def test_gleicher_inhalt_gleiche_bytes(self):
         baue_zip.bauen(self.w, self.ziel)
@@ -55,21 +56,27 @@ class BaueZipTest(unittest.TestCase):
         with open(self.ziel, "rb") as f:
             self.assertEqual(erst, f.read())
 
-    def test_geaenderte_datei_wird_rot(self):
-        baue_zip.bauen(self.w, self.ziel)
-        schreibe(os.path.join(self.w, "4-vorlagen", "AGENTS.md"), "kern neu")
-        self.assertEqual(baue_zip.unterschiede(self.w, self.ziel), ["veraltet in der ZIP: betriebssystem-einrichten/4-vorlagen/AGENTS.md"])
+    def test_zip_im_repository_wird_gefunden(self):
+        schreibe(os.path.join(self.w, "0-start-hier", "alt.zip"), "x")
+        schreibe(os.path.join(self.w, "dist", "neu.zip"), "x")
+        self.assertEqual(baue_zip.zips_im_repository(self.w), [os.path.join("0-start-hier", "alt.zip")])
 
-    def test_neue_und_geloeschte_datei_werden_rot(self):
-        baue_zip.bauen(self.w, self.ziel)
-        schreibe(os.path.join(self.w, "1-konzept", "neu.md"), "neu")
-        os.remove(os.path.join(self.w, "4-vorlagen", "AGENTS.md"))
-        funde = baue_zip.unterschiede(self.w, self.ziel)
-        self.assertIn("fehlt in der ZIP: betriebssystem-einrichten/1-konzept/neu.md", funde)
-        self.assertIn("in der ZIP, aber nicht mehr im Repository: betriebssystem-einrichten/4-vorlagen/AGENTS.md", funde)
+    def test_echter_bau_passt_zu_langdock(self):
+        # Grenzen laut 2-werkzeuge/langdock.md (Langdock-Doku „ZIP bundle“): 200 Dateien, ZIP 25 MB, entpackt 20 MB, je Datei 5 MB.
+        baue_zip.bauen(REPOSITORY, self.ziel)
+        with zipfile.ZipFile(self.ziel) as z:
+            infos = z.infolist()
+        namen = [i.filename for i in infos]
+        self.assertEqual(namen[0], "betriebssystem-einrichten/SKILL.md")
+        self.assertEqual({x.split("/")[0] for x in namen}, {"betriebssystem-einrichten"})
+        self.assertLessEqual(len(infos), 200)
+        self.assertLessEqual(os.path.getsize(self.ziel), 25 * 1024 * 1024)
+        self.assertLessEqual(sum(i.file_size for i in infos), 20 * 1024 * 1024)
+        self.assertLessEqual(max(i.file_size for i in infos), 5 * 1024 * 1024)
 
-    def test_fehlende_zip_wird_rot(self):
-        self.assertEqual(len(baue_zip.unterschiede(self.w, self.ziel)), 1)
+    def test_keine_zip_im_echten_repository(self):
+        # Gebaute Dateien gehören in den Release, nicht ins Repository (Entscheidung 24.11.2026).
+        self.assertEqual(baue_zip.zips_im_repository(REPOSITORY), [])
 
 
 if __name__ == "__main__":
