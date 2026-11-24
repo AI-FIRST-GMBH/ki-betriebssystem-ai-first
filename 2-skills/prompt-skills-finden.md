@@ -1,4 +1,7 @@
-# Prompt: Skill-Discovery
+# Prompt: Skills finden
+
+Leitet aus dem Profil 8 bis 12 Kandidaten für Skills ab und bewertet sie. In einen normalen Chat kopieren und das
+ausgefüllte Profil anhängen.
 
 ```txt
 Hilf mir, den nächsten Skill für unseren Abteilungs-Agenten zu finden. Ein Skill ist eine Aufgabe, die bei uns immer wieder gleich abläuft: Ein Mensch stößt sie an, es gibt feste Schritte und ein festes Ergebnis.

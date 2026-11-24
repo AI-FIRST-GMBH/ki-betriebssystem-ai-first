@@ -147,7 +147,7 @@ nicht geht“). Nimm Copilot Studio, wenn der Agent Feedback-Log, kontext-log un
      ([Werkzeuge](https://learn.microsoft.com/en-us/microsoft-copilot-studio/add-tools-custom-agent)). Senden ist laut
      Ampel nie ohne Freigabe; sperr es nach Governance.
 5. **Skills anlegen und anhängen.**
-   - Agent Builder: Skills im Format `SKILL.md` gehen. Skill-Ordner aus der [Skill-Vorlage](../2-skills/skill-vorlage.md)
+   - Agent Builder: Skills im Format `SKILL.md` gehen. Skill-Ordner aus der [Skill-Vorlage](../2-skills/vorlage-skill.md)
      als `.zip` packen (`SKILL.md` mit `name` und `description` im YAML-Kopf, Anleitung unter 20.000 Zeichen), dann
      **Configure** › **Skills** › **Add** › `.zip` hochladen › Name, Beschreibung und Dateien prüfen › im Reiter **Try
      it** testen
@@ -167,7 +167,7 @@ nicht geht“). Nimm Copilot Studio, wenn der Agent Feedback-Log, kontext-log un
 7. **Testen.** Agent Builder: Reiter **Try it**, mit **New chat** neu beginnen (siehe Skills). Copilot Studio
    (Microsoft Copilot): Reiter **Preview** zum Ausprobieren, Reiter **Evaluate** für Testsätze
    ([Vergleich](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview)). Dann den
-   [Technik-Test](../anleitung/technik-test-und-testfaelle.md); im Agent Builder gilt bei allen Schreib-Zeilen gleich
+   [Technik-Test](../ANLEITUNG.md) (Schritt 4); im Agent Builder gilt bei allen Schreib-Zeilen gleich
    die Rückfallebene. Zum Schluss den Copilot-Studio-Agenten freigeben: **Channels** › Kachel **Microsoft 365 and
    Microsoft Teams** › **Make agent available in Microsoft Copilot** › **Add channel**, dann **Availability options** ›
    **Show to my teammates and shared users**
@@ -175,7 +175,7 @@ nicht geht“). Nimm Copilot Studio, wenn der Agent Feedback-Log, kontext-log un
 
 ## Kürzen auf 8.000 Zeichen
 
-Die [Anweisungen des Agenten](../1-agent/anweisungen-des-agenten.md) haben leer 8.001 Zeichen, das Feld nimmt höchstens
+Die [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md) haben leer 8.001 Zeichen, das Feld nimmt höchstens
 8.000 ([Agent bauen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents)).
 Kürze in dieser Reihenfolge:
 
@@ -195,9 +195,9 @@ Kürzen, was weggefallen ist.
 - **Der Agent Builder schreibt nichts:** keine Aktionen, also kein Eintrag in Tabellen und kein Ersetzen von Dateien
   ([Agent bauen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents)).
   Stattdessen gibt der Skill aus, was geschrieben werden soll, und der Besitzer trägt es selbst ein:
-  - **Feedback-Log:** Der [Feedback-Skill](../5-lernschleife/feedback-skill.md) gibt die fertige Zeile mit den Spalten
-    aus [feedback-log.csv](../5-lernschleife/feedback-log.csv) aus. Der Besitzer fügt sie in die Tabelle ein.
-  - **kontext-einpflegen:** Der Skill [kontext-einpflegen](../3-wissensbasis/kontext-einpflegen.md) gibt die neue Fassung
+  - **Feedback-Log:** Der [Feedback-Skill](../5-lernschleife/skill-feedback.md) gibt die fertige Zeile mit den Spalten
+    aus [feedback-log.csv](../5-lernschleife/vorlage-feedback-log.csv) aus. Der Besitzer fügt sie in die Tabelle ein.
+  - **kontext-einpflegen:** Der Skill [kontext-einpflegen](../3-wissensbasis/skill-kontext-einpflegen.md) gibt die neue Fassung
     der Datei aus. Der Besitzer ersetzt den Inhalt der Datei in SharePoint, ohne sie umzubenennen, damit der Link
     bleibt.
   - **kontext-log und kontext-index:** Der Skill gibt die Zeile aus, der Besitzer trägt sie ein.
@@ -216,15 +216,15 @@ Kürzen, was weggefallen ist.
 ## Agent
 
 - **Anlegen:** ein geteilter Agent aus dem Agent Builder: Copilot › **Agents & Skills** › **New agent** › **Skip to
-  configure**. Die [Anweisungen des Agenten](../1-agent/anweisungen-des-agenten.md) kommen ins Feld **Instructions**,
+  configure**. Die [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md) kommen ins Feld **Instructions**,
   höchstens 8.000 Zeichen. Danach **Create** › **Share** mit dem Team (Rolle **Can chat**; Besitzer bekommen **Can edit**)
   ([Agent bauen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents),
   [Agent teilen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents)).
 - **Anweisungen nie in Wissensdateien auslagern:** Microsoft behandelt Wissen nicht als Anweisung. Ein Schutzfilter kann
   anweisungsartige Sätze darin blockieren, kürzen oder bereinigen, und jeder mit Schreibrecht an der Datei könnte den
   Agenten umsteuern ([Anweisungen schreiben](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-instructions)).
-- **Profil und Governance:** Das [Profil](../1-agent/abteilungsprofil.md) und das
-  [Governance-Handbuch](../4-governance/governance-handbuch.md) hängst du als Wissen an den Agenten (**Configure** ›
+- **Profil und Governance:** Das [Profil](../1-agent/vorlage-profil.md) und das
+  [Governance-Handbuch](../4-governance/vorlage-governance-handbuch.md) hängst du als Wissen an den Agenten (**Configure** ›
   **Knowledge**). Markdown steht nicht in der Liste der Datei-Typen für hochgeladene Dateien, deshalb als `.docx`
   speichern. Hochgeladene Dateien sieht jeder, der den Agenten nutzen darf (siehe Governance). Grenzen und Ampel gehören
   zusätzlich kurz in die Anweisungen, weil der Schutzfilter sie in einer Wissensdatei kürzen könnte.
@@ -247,7 +247,7 @@ Kürzen, was weggefallen ist.
 
 ## Skills
 
-- **Anlegen im Agent Builder:** Skill-Ordner aus der [Skill-Vorlage](../2-skills/skill-vorlage.md) als `.zip` packen,
+- **Anlegen im Agent Builder:** Skill-Ordner aus der [Skill-Vorlage](../2-skills/vorlage-skill.md) als `.zip` packen,
   dann Agent › **Configure** › **Skills** › **Add** › `.zip` hochladen. Nie als Wissensdatei
   ([Skills in Agenten](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/declarative-agent-skills),
   [Skill hinzufügen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-skills)).
@@ -257,8 +257,8 @@ Kürzen, was weggefallen ist.
 - **Copilot Studio:** Agent › Reiter **Build** › **Skills** › **Add skill** › **Upload a skill**. Welche Skill-Arten
   gehen, hängt von der Laufumgebung (harness) des Agenten ab
   ([Skills in Copilot Studio](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/skills-overview)).
-- **Feedback-Log:** eine Tabelle für den [Feedback-Skill](../5-lernschleife/feedback-skill.md) (Kopfzeile in
-  [feedback-log.csv](../5-lernschleife/feedback-log.csv)), z. B. Excel auf SharePoint oder eine SharePoint-Liste. Ein Agent aus
+- **Feedback-Log:** eine Tabelle für den [Feedback-Skill](../5-lernschleife/skill-feedback.md) (Kopfzeile in
+  [feedback-log.csv](../5-lernschleife/vorlage-feedback-log.csv)), z. B. Excel auf SharePoint oder eine SharePoint-Liste. Ein Agent aus
   dem Agent Builder kann nicht hineinschreiben. Schreiben geht über die Aktion **Create item** des SharePoint-Connectors in
   einem Copilot-Studio-Agenten oder Flow; **Delete item** verbietest du über die Aktionssperre (siehe Governance). Der
   Eintrag läuft mit der Anmeldung der Verbindung (siehe Automatisierungen). Lesen kann ein Agent die Liste als Wissen
@@ -281,7 +281,7 @@ Kürzen, was weggefallen ist.
 
 - **Wissensordner:** eigene SharePoint-Bibliothek, eine Word-Datei je Thema. Markdown steht nicht in der Liste der
   Datei-Typen für hochgeladene Dateien, deshalb die Textdateien aus der
-  [Vorlage](../3-wissensbasis/vorlagen/vorlage-kontextdatei.md) als `.docx` speichern. [OFFEN: welche Datei-Typen SharePoint-Wissen genau liest]
+  [Vorlage](../3-wissensbasis/vorlage-kontextdatei.md) als `.docx` speichern. [OFFEN: welche Datei-Typen SharePoint-Wissen genau liest]
 - **Verbinden:** im Agenten **Configure** › **Knowledge** › **Browse** (Attach cloud files) › Bibliothek oder Ordner
   wählen. Höchstens 100 SharePoint-Dateien je Agent. Neue Dateien sind erst nach einigen Minuten nutzbar („Preparing“)
   ([Wissen hinzufügen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-add-knowledge)).
@@ -301,7 +301,7 @@ Kürzen, was weggefallen ist.
 
 Das stellt die IT ein, nicht die einzelne Person: im Microsoft 365 Admin Center und, sobald Copilot Studio oder Power
 Automate im Spiel sind, im Power Platform Admin Center. Die Ampel aus dem
-[Governance-Handbuch](../4-governance/governance-handbuch.md) steht kurz in den Anweisungen des Agenten; das Handbuch liegt
+[Governance-Handbuch](../4-governance/vorlage-governance-handbuch.md) steht kurz in den Anweisungen des Agenten; das Handbuch liegt
 für Menschen zusätzlich in der Bibliothek.
 
 - **Rot (nie) in Copilot Studio und Power Automate:** Power Platform Admin Center › **Security** › **Data and privacy** ›
@@ -349,7 +349,7 @@ für Menschen zusätzlich in der Bibliothek.
   SharePoint“). Oder ein Power-Automate-Flow. Für einfache Berichte reicht ein geplanter Prompt: unter einer Nachricht in
   Copilot Chat **Schedule this** ([Auslöser](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about),
   [Geplante Prompts](https://support.microsoft.com/en-us/topic/schedule-your-most-used-copilot-prompts-29dfd5fb-211a-4515-88a6-730b8074e489)).
-  Den Auftrag beschreibst du wie in [Automatisierungen](../docs/automatisierungen.md).
+  Den Auftrag beschreibst du wie in [Automatisierungen](../6-automatisierungen/README.md).
 - **Mit wessen Rechten:** Auslöser in Copilot Studio nutzen nur die Anmeldung des Erstellers; wer den Agenten nutzt, kommt
   so an dessen Daten. Ein geteilter Flow nutzt die eingebauten Verbindungen seines Erstellers, außer eine Verbindung ist
   auf „Provided by run-only user“ gestellt ([Flow teilen](https://learn.microsoft.com/en-us/power-automate/create-team-flows)).
@@ -368,7 +368,7 @@ and files**; mehrere Dateien auf einmal gehen
 Für Arbeitskonten nimmt der Chat unter anderem `.md`, `.docx`, `.xlsx` und `.csv` an; `.zip` steht nicht in der Liste
 der Datei-Typen
 ([Datei-Upload](https://support.microsoft.com/en-us/topic/file-upload-in-microsoft-copilot-8b7bf432-9576-4b16-9dee-6c19a4169e62)).
-Entpack das ZIP deshalb vorher und lade zuerst die Dateien aus dem Ordner `anleitung` und diese Seite hoch, die Vorlagen
+Entpack das ZIP deshalb vorher und lade zuerst die [Anleitung](../ANLEITUNG.md) und diese Seite hoch, die Vorlagen
 dann, wenn die KI sie braucht. Dann füg den [Start-Prompt](../START-PROMPT.md) ein.
 [OFFEN: ob der Chat eine `.zip` trotzdem annimmt] [OFFEN: wie viele Dateien ein Chat höchstens annimmt]
 

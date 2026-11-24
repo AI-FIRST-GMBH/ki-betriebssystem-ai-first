@@ -1,0 +1,88 @@
+"""Tor für den Aufbau des Repositorys (Entscheidung 24.11.2026).
+
+Vier Regeln, damit die Ordnung nicht wieder zerfällt:
+1. Jeder Baustein-Ordner (1- bis 6-) hat eine README.md mit denselben vier Abschnitten.
+2. Jede andere Datei im Baustein beginnt mit vorlage-, prompt- oder skill-. Der Name sagt, was man mit ihr macht.
+3. Jede Datei im Baustein ist in seiner README verlinkt. Nichts liegt unerklärt herum.
+4. Ein Prompt, der eine Vorlage ausfüllt, enthält diese Vorlage wortgleich. So laufen die zwei Fassungen nie auseinander.
+"""
+import os
+import re
+import unittest
+
+REPOSITORY = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+ABSCHNITTE = ["## Das Prinzip", "## Die Vorlage", "## Auf deiner Plattform", "## Was du anders machen kannst"]
+ROLLEN = ("vorlage-", "prompt-", "skill-")
+# Prompt -> Vorlage, die er wortgleich enthalten muss.
+PAARE = {
+    "1-agent/prompt-anweisungen-ausfuellen.md": "1-agent/vorlage-anweisungen.md",
+    "1-agent/prompt-profil-interview.md": "1-agent/vorlage-profil.md",
+    "2-skills/prompt-skill-bauen.md": "2-skills/vorlage-skill.md",
+    "4-governance/prompt-governance-ausfuellen.md": "4-governance/vorlage-governance-handbuch.md",
+}
+BLOCK = re.compile(r"```(?:txt)?\n(.*?)```", re.S)
+
+
+def lies(wurzel, pfad):
+    with open(os.path.join(wurzel, pfad), encoding="utf-8") as f:
+        return f.read()
+
+
+def bausteine(wurzel):
+    return sorted(o for o in os.listdir(wurzel) if re.match(r"^[1-9]-", o) and os.path.isdir(os.path.join(wurzel, o)))
+
+
+def befunde_aufbau(wurzel):
+    funde = []
+    for ordner in bausteine(wurzel):
+        dateien = sorted(os.listdir(os.path.join(wurzel, ordner)))
+        if "README.md" not in dateien:
+            funde.append(f"{ordner}: README.md fehlt")
+            continue
+        readme = lies(wurzel, os.path.join(ordner, "README.md"))
+        if not readme.startswith(f"# {ordner[0]} · "):
+            funde.append(f"{ordner}/README.md: Titel beginnt nicht mit „# {ordner[0]} · “")
+        ueberschriften = [z for z in readme.splitlines() if z.startswith("## ")]
+        if ueberschriften != ABSCHNITTE:
+            funde.append(f"{ordner}/README.md: Abschnitte sind {ueberschriften}, erwartet {ABSCHNITTE}")
+        for datei in dateien:
+            if datei == "README.md":
+                continue
+            if os.path.isdir(os.path.join(wurzel, ordner, datei)):
+                funde.append(f"{ordner}/{datei}: Unterordner sind nicht vorgesehen")
+            elif not datei.startswith(ROLLEN):
+                funde.append(f"{ordner}/{datei}: Name beginnt nicht mit vorlage-, prompt- oder skill-")
+            elif f"]({datei})" not in readme:
+                funde.append(f"{ordner}/{datei}: in der README des Bausteins nicht verlinkt")
+    return funde
+
+
+def befunde_paare(wurzel, paare=PAARE):
+    funde = []
+    for prompt, vorlage in paare.items():
+        prompt_text = lies(wurzel, prompt)
+        for nummer, block in enumerate(BLOCK.findall(lies(wurzel, vorlage)), 1):
+            if block.strip() not in prompt_text:
+                funde.append(f"{prompt}: enthält Block {nummer} aus {vorlage} nicht wortgleich")
+    return funde
+
+
+class StrukturTest(unittest.TestCase):
+    def test_bausteine_haben_denselben_aufbau(self):
+        self.assertEqual(len(bausteine(REPOSITORY)), 6)
+        self.assertEqual(befunde_aufbau(REPOSITORY), [])
+
+    def test_prompts_enthalten_ihre_vorlage(self):
+        self.assertEqual(befunde_paare(REPOSITORY), [])
+
+    def test_keine_bilddateien(self):
+        # Schaubilder stehen als Mermaid im Text. Folien-Screenshots veralten und tragen fremde Titel.
+        bilder = []
+        for ordner, unter, dateien in os.walk(REPOSITORY):
+            unter[:] = [u for u in unter if u != ".git"]
+            bilder += [os.path.join(ordner, d) for d in dateien if d.lower().endswith((".png", ".jpg", ".jpeg", ".gif"))]
+        self.assertEqual(bilder, [])
+
+
+if __name__ == "__main__":
+    unittest.main()

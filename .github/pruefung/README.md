@@ -30,6 +30,11 @@ Personen, die neue Stände veröffentlichen.
 ## Ausnahmen
 Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaubt` tragen. Sparsam nutzen.
 
+## Aufbau des Repositorys
+`test_struktur.py` hält die Ordnung fest: Jeder Baustein-Ordner hat eine README mit denselben vier Abschnitten, jede
+weitere Datei beginnt mit `vorlage-`, `prompt-` oder `skill-` und ist in der README verlinkt, und ein Prompt enthält seine
+Vorlage wortgleich. Änderst du eine Vorlage, ändere denselben Text im zugehörigen Prompt.
+
 ## Tests
 ```
 python3 -m unittest discover -s .github/pruefung

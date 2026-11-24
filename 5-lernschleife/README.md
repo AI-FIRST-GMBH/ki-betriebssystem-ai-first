@@ -1,65 +1,49 @@
-# Baustein: Lernschleife
+# 5 · Lernschleife: Wie wird er besser?
 
-Mit jedem Feedback wird der Agent besser. Die Lernschleife sorgt dafür, dass Korrekturen nicht im Chat verloren gehen,
-sondern in Skills und Wissen zurückfließen. Dabei gilt eine Regel: **Der Agent ändert Wissen nur nach Freigabe, und
-Skills ändert er nie selbst.** Das macht ein Mensch.
+Mit jedem Feedback wird der Agent besser. Die Lernschleife sorgt dafür, dass eine Korrektur nicht im Chat verschwindet,
+sondern dauerhaft im System landet.
 
-Richte sie gleich beim Setup ein, damit sie ab dem ersten Skill mitläuft.
+## Das Prinzip
 
-![Mit jedem Feedback wird der Agent besser](../docs/bilder/lernschleife.png)
+- **Feedback geht direkt an den Agenten.** Wer mit einem Ergebnis unzufrieden ist, sagt es im Chat. Der Agent bessert
+  sofort nach.
+- **Dauerhaft wird es erst durch einen Menschen.** Der Agent hält fest, was sich ändern soll. Einen Skill ändert er nie
+  selbst, und er behauptet nie, dass etwas „künftig gilt“, bevor ein Mensch es übernommen hat.
+- **Ein fester Termin.** Jemand geht die Einträge durch und übernimmt sie. Ohne Termin bleibt alles liegen.
 
-## Der Kreislauf
+```mermaid
+flowchart LR
+    N["Nutzen<br/>echte Aufgaben"] --> F["Feedback geben<br/>der Agent bessert nach"] --> L["Festhalten<br/>eine Zeile im Feedback-Log"] --> R["Review<br/>ein Mensch übernimmt"] --> N
+```
 
-1. **Nutzen:** Das Team nutzt den Agenten für echte Aufgaben.
-2. **Feedback geben:** Wer mit einem Ergebnis nicht zufrieden ist, sagt es einfach dem Agenten. Der bessert das Ergebnis
-   sofort nach.
-3. **Feedback-Log:** Soll die Korrektur dauerhaft gelten, schreibt der Feedback-Skill nach Freigabe genau eine Zeile in
-   das Feedback-Log: was schiefging, welche Stelle sich ändern soll, der Text vorher und nachher und ein fertiger Prompt,
-   der die Änderung umsetzt.
-4. **Review:** Der KI-Enabler und die Besitzer der Skills gehen das Log an einem festen Termin durch und übernehmen die
-   Einträge in die Skills. Unser Vorschlag: in den ersten Wochen wöchentlich 30 Minuten, danach monatlich.
+Am Ende ändert sich entweder ein Skill, weil der Ablauf nicht passte, oder eine Wissensdatei, weil ein Fakt falsch war
+oder fehlte. Für Wissen nimmt der Agent denselben Weg mit dem Skill „kontext-einpflegen“ aus der
+[Wissensbasis](../3-wissensbasis/README.md).
 
-Für alles, was nicht in den Chat passt, gibt es einen zweiten Kanal, zum Beispiel fünf Minuten im Team-Meeting.
-
-## Zwei Spuren
-
-| Worum geht es? | Was passiert | Womit |
-| --- | --- | --- |
-| Ein Skill oder das Verhalten des Agenten soll sich ändern | Der Feedback-Skill legt eine Zeile im Feedback-Log an; der Besitzer übernimmt sie in den Skill | [feedback-skill.md](feedback-skill.md), [feedback-log.csv](feedback-log.csv) |
-| Wissen ist veraltet, fehlt oder widerspricht sich | Der Agent schlägt vor, es einzupflegen; kontext-einpflegen schreibt nach Freigabe des Besitzers. kontext-pflege prüft einmal im Monat im Log-Termin, was überfällig ist, und ändert nichts | [kontext-einpflegen](../3-wissensbasis/kontext-einpflegen.md), [kontext-pflege](../3-wissensbasis/kontext-pflege.md) |
-
-## Wenn ein Skill nicht liefert
-
-Geh diese sechs Hebel der Reihe nach durch:
-
-| Hebel | Frage |
-| --- | --- |
-| Input | Was muss der Nutzer beim Start liefern? |
-| Ablauf | Ist der Ablauf klar und vollständig? |
-| Kontext | Welche Informationen fehlen dem Skill? |
-| Output | Ist klar, wie das Ergebnis aussehen soll? |
-| Qualität | Woran erkennt der Skill ein gutes Ergebnis? |
-| Modell | Braucht der Skill ein stärkeres KI-Modell? |
-
-## Vorlagen
+## Die Vorlage
 
 | Datei | Wofür |
 | --- | --- |
-| [feedback-skill.md](feedback-skill.md) | der Skill, der Feedback aufnimmt, das Ergebnis nachbessert und die Zeile ins Log schreibt. Du trägst Kürzel, Link zum Feedback-Log und Besitzer ein |
-| [feedback-log.csv](feedback-log.csv) | die Kopfzeile des Feedback-Logs mit 18 Spalten; als Tabelle anlegen (Google Sheets, Excel auf SharePoint, Notion) |
+| [skill-feedback.md](skill-feedback.md) | nimmt Feedback auf, bessert das Ergebnis nach und schreibt nach deiner Freigabe genau eine Zeile ins Log: was schiefging, welche Stelle sich ändern soll, der Text vorher und nachher und ein fertiger Prompt für die Änderung. Du trägst drei Werte ein: Kürzel, Link zum Log, Besitzer |
+| [vorlage-feedback-log.csv](vorlage-feedback-log.csv) | die Kopfzeile des Feedback-Logs mit 18 Spalten. Leg sie als Tabelle an |
 
-## So richtest du sie ein
+Einrichten: [Anleitung](../ANLEITUNG.md), Abschnitt 1.4. Liefert ein Skill trotz Feedback nicht, hilft die Liste „Wenn
+ein Skill nicht liefert“ in Schritt 2 der Anleitung.
 
-1. Leg das Feedback-Log als Tabelle an und verbinde es beim Agenten mit Schreibrecht nur auf die Tabellen, die der Agent
-   pflegen soll.
-2. Leg den Feedback-Skill an, trag Kürzel, Link zum Log und Besitzer ein und häng ihn an den Agenten.
-3. Leg fest, wer das Log wann durchgeht.
+## Auf deiner Plattform
 
-Ausführlich: [Schritt 1](../anleitung/schritt-1-agent-einrichten.md), Abschnitt 2.4. Kann der Agent auf deiner Plattform
-nicht in Tabellen schreiben, gibt der Skill die Zeile aus, und du trägst sie selbst ein. Wie das auf deiner Plattform
-geht: [tools/](../tools/README.md).
+| | Langdock | Microsoft Copilot |
+| --- | --- | --- |
+| Wo das Log liegt | als Tabelle in Excel auf SharePoint oder in Google Sheets | als Excel-Tabelle auf SharePoint oder als SharePoint-Liste |
+| Schreibt der Agent selbst? | ja, über die Tabellen-Integration am Agenten, mit Bestätigung | Agent Builder: nein. Der Skill gibt die fertige Zeile aus, und der Besitzer fügt sie ein. Copilot Studio: ja, über den Excel-Connector |
 
-## Später automatisieren
+Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../plattformen/copilot.md).
 
-Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Die Lernschleife ist Stufe 2: Der Agent
-arbeitet freigegebene Einträge aus dem Feedback-Log selbst ein ([Automatisierungen](../docs/automatisierungen.md)).
+## Was du anders machen kannst
+
+- **Kleinste Fassung:** eine geteilte Liste „Was soll der Agent anders machen?“ und ein fester Termin. Der
+  Feedback-Skill nimmt dir nur das Aufschreiben ab.
+- **Ort und Rhythmus:** Das Log kann auch in Notion liegen. Unser Vorschlag für den Termin: in den ersten Wochen
+  wöchentlich 30 Minuten, danach monatlich.
+- **Zweiter Kanal:** Für alles, was nicht in den Chat passt, reichen fünf Minuten im Team-Meeting.
+- **Bleiben muss:** Ein Mensch gibt frei, und ein Mensch übernimmt. Der Agent ändert Skills nie selbst.

@@ -2,6 +2,17 @@
 
 Je Stand: Datum und was neu ist.
 
+## 24.11.2026 · Ein roter Faden
+- Sechs Bausteine, sechs Fragen: Jede Baustein-Seite hat denselben Aufbau (Prinzip, Vorlage, Plattform, was du anders
+  machen kannst). Das Prinzip ist fest, die Vorlage ein Vorschlag
+- Dateinamen zeigen die Rolle: `vorlage-`, `prompt-`, `skill-`. Die Sammeldatei der Anpass-Prompts ist auf die Bausteine
+  verteilt
+- Eine Anleitung (`ANLEITUNG.md`) statt vier Dateien; zum Start lädt man nur sie und die Seite der Plattform hoch
+- Schaubilder als Mermaid im Text statt Folien-Bilder
+- Nur noch Langdock und Microsoft Copilot; Beispiel-Wissensordner, Nachrüsten und Konzept-Seite entfernt
+- Neues Tor `test_struktur.py`: gleicher Aufbau je Baustein, Rollen-Namen, jede Datei verlinkt, Prompt enthält seine
+  Vorlage wortgleich
+
 ## 24.11.2026 · Aus Sicht von Einsteigern überarbeitet
 - README beginnt mit „Los geht's“: entpacken, fünf Dateien in einen normalen Chat laden, Start-Prompt einfügen (ZIP im
   Chat ist nur bei ChatGPT belegt)

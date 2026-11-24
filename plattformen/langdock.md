@@ -14,9 +14,7 @@ für wen an sind, legt der Admin fest ([Abo](https://docs.langdock.com/en/admin/
 
 ## Einrichten Schritt für Schritt
 
-Die Reihenfolge folgt der Anleitung: [Schritt 1](../anleitung/schritt-1-agent-einrichten.md),
-[Schritt 2](../anleitung/schritt-2-erste-skills.md), [Schritt 3](../anleitung/schritt-3-wissen-eintragen.md) und der
-[Technik-Test](../anleitung/technik-test-und-testfaelle.md). Details stehen in den Abschnitten weiter unten.
+Die Reihenfolge folgt der [Anleitung](../ANLEITUNG.md). Details stehen in den Abschnitten weiter unten.
 
 1. **Vorher einschalten (Workspace-Admin).**
    - Agenten: Unter Product Access Control legt der Admin je Produkt (Chat, Agenten, Workflows) fest, wer es nutzen darf.
@@ -35,7 +33,7 @@ Die Reihenfolge folgt der Anleitung: [Schritt 1](../anleitung/schritt-1-agent-ei
      ([Ordner-Abgleich](https://docs.langdock.com/en/using-langdock/guides/integrations/folder-sync),
      [Rechte](https://docs.langdock.com/en/admin/workspace/permissions)).
 2. **Agent anlegen.** Seitenleiste Agents › „Create agent“ (Agenten erstellen). Es öffnet sich der Agent Builder; mit
-   „Go to editor“ (Zum Editor) kommst du in den Editor. Die [Anweisungen des Agenten](../1-agent/anweisungen-des-agenten.md)
+   „Go to editor“ (Zum Editor) kommst du in den Editor. Die [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md)
    kommen ins Feld „Instructions“ (Anweisungen), höchstens 50.000 Zeichen; die Vorlage passt ohne Kürzen. Änderungen sind
    erst ein Entwurf: Oben „Create“ (Erstellen) macht die erste Fassung aktiv, danach „Update“ (Aktualisieren)
    ([Integrationen nutzen](https://docs.langdock.com/en/using-langdock/guides/integrations/using-integrations),
@@ -86,15 +84,15 @@ Die Reihenfolge folgt der Anleitung: [Schritt 1](../anleitung/schritt-1-agent-ei
    „Add skill“ (Skill hinzufügen) und „Update“ (Aktualisieren)
    ([Skills](https://docs.langdock.com/en/using-langdock/skills/introduction)).
 7. **Aktionen abschalten.** Sendende, teilende und löschende Aktionen schaltet der Admin für alle aus, siehe Governance.
-8. **Testen.** Erst den [Technik-Test](../anleitung/technik-test-und-testfaelle.md) mit einer Test-.md in einem echten
+8. **Testen.** Erst den [Technik-Test](../ANLEITUNG.md) (Schritt 4) mit einer Test-.md in einem echten
    Agenten-Chat, dann die Testfälle. Der Tab „Evals“ zeichnet Aktionen im „Dry run“ nur auf und führt sie nicht aus;
    Schreiben prüfst du also im echten Chat ([Evals](https://docs.langdock.com/en/using-langdock/agents/agent-evals)).
 
 ## Agent
 
-- **Anlegen:** Agenten › „Create agent“ (Agenten erstellen) › Editor. Die [Anweisungen des Agenten](../1-agent/anweisungen-des-agenten.md)
-  kommen ins Feld „Instructions“ (Anweisungen), höchstens 50.000 Zeichen. Das [Profil](../1-agent/abteilungsprofil.md) und
-  das [Governance-Handbuch](../4-governance/governance-handbuch.md) hängst du als Dateien direkt an den Agenten, nicht über
+- **Anlegen:** Agenten › „Create agent“ (Agenten erstellen) › Editor. Die [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md)
+  kommen ins Feld „Instructions“ (Anweisungen), höchstens 50.000 Zeichen. Das [Profil](../1-agent/vorlage-profil.md) und
+  das [Governance-Handbuch](../4-governance/vorlage-governance-handbuch.md) hängst du als Dateien direkt an den Agenten, nicht über
   den Wissensordner ([Agent](https://docs.langdock.com/en/using-langdock/agents/configuration)).
 - **Teilen:** mit dem ganzen Workspace oder mit Gruppen und Personen, je mit Nutz- oder Bearbeitungsrecht. Die Anweisungen
   ändern kann nur, wer Bearbeitungsrecht hat.
@@ -191,14 +189,14 @@ Alles im Workspace stellt ein Workspace-Admin ein. Die Bestätigung je Aktion st
 
 ## Setup mit dem Start-Prompt
 
-Entpack die ZIP dieses Repositorys und lade in einem **normalen Chat** (nicht im Agenten) die vier Dateien aus dem Ordner
-`anleitung` und diese Seite hoch. Dann füg den [Start-Prompt](../START-PROMPT.md) ein. Die KI führt dich durch Agent, erste Skills und Wissen; alles Weitere kommt in den
+Entpack die ZIP dieses Repositorys und lade in einem **normalen Chat** (nicht im Agenten) die [Anleitung](../ANLEITUNG.md)
+und diese Seite hoch. Dann füg den [Start-Prompt](../START-PROMPT.md) ein. Die KI führt dich durch Agent, erste Skills und Wissen; alles Weitere kommt in den
 Agenten oder den Wissensordner.
 
 - **ZIP im Chat:** Die Doku nennt ZIP-, TAR-, 7Z- und RAR-Uploads nur für Agenten
   ([Dateitypen](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/supported-file-types)). [OFFEN: ob ein
-  normaler Chat eine ZIP annimmt] Lässt der Chat sie nicht zu, entpack sie und lade die Dateien einzeln hoch: zuerst den
-  Ordner anleitung und diese Seite. Im Web gehen bis zu 50 Dateien je Nachricht, am Handy 5
+  normaler Chat eine ZIP annimmt] Lässt der Chat sie nicht zu, entpack sie und lade die Dateien einzeln hoch: zuerst die
+  Anleitung und diese Seite. Im Web gehen bis zu 50 Dateien je Nachricht, am Handy 5
   ([Dateilimits](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/file-limit)).
 - **Klickwege nachfragen:** Fehlt hier ein Klickweg oder wirkt er veraltet, fragt die KI den eingebauten Skill „Platform
   Help“. Er beantwortet Fragen zur Nutzung von Langdock, ist in normalen Chats ohne Installation aktiv und zählt nicht

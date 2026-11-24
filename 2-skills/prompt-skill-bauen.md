@@ -1,4 +1,7 @@
-# Prompt: Skill erstellen
+# Prompt: Skill bauen
+
+Interviewt dich zu einer Aufgabe und gibt den fertigen Skill in der [Skill-Vorlage](vorlage-skill.md) aus. In einen
+normalen Chat kopieren.
 
 ```txt
 Hilf mir, einen Skill für unseren Agenten zu erstellen. Am Ende steht der Skill genau in der Vorlage unten.

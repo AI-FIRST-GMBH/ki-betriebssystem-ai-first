@@ -1,6 +1,7 @@
-# Start-Prompt Wissensbasis
+# Prompt: Index einrichten
 
-Führst du in einem neuen Chat im Agenten aus. Für Neustarter in 2.6, sobald erste Skills und Wissensdateien stehen, für bestehende Agenten im Update, Schritt 3.
+Füllt mit dir den kontext-index. Führst du in einem neuen Chat **im Agenten** aus, sobald die ersten Skills und
+Wissensdateien stehen ([Anleitung](../ANLEITUNG.md), Abschnitt 1.6 und Schritt 3).
 
 ```txt
 Richte mit mir den Kontext-Index unserer Wissensbasis ein. Der Index ist noch leer, und du änderst in diesem Chat nichts selbst. Du erstellst nur, was ich einfüge.

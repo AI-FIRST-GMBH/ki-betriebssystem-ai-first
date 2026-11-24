@@ -2,7 +2,7 @@
 
 ## Kontext-Index
 
-Kopier die ausgefüllte Tabelle aus dem Muster-Ordner oder leg die fünf Tabs mit diesen Kopfzeilen selbst an.
+Nimm die leere Tabelle `vorlage-kontext-index.xlsx` aus diesem Ordner oder leg die fünf Tabs mit diesen Kopfzeilen selbst an.
 
 ```txt
 Tab Aufgaben
