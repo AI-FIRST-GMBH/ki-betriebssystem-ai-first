@@ -30,19 +30,17 @@ Personen, die neue Stände veröffentlichen.
 ## Ausnahmen
 Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaubt` tragen. Sparsam nutzen.
 
-## Datei für Langdock und neue Stände
-Die Datei zum Hochladen in Langdock (`einrichtung-langdock.zip`) liegt nicht im Repository, damit es dort nur Originale
-gibt. `baue_zip.py` baut sie nach `dist/` (von git ausgenommen), und `.github/workflows/release.yml` hängt sie an jeden
-veröffentlichten Release. Der Link in `0-start-hier/langdock.md` zeigt immer auf den neuesten Release. Ein Test schlägt an,
-sobald wieder eine ZIP im Repository liegt.
-
-So veröffentlichst du einen neuen Stand:
-1. `scan.py` mit der privaten Liste laufen lassen (siehe oben), Ergebnis 0 Funde.
-2. Auf GitHub: „Releases“ › „Draft a new release“ › neuen Tag anlegen (z. B. `stand-2`) › „Publish release“.
-3. Unter „Actions“ warten, bis der Ablauf „Datei zum Hochladen an den Release hängen“ grün ist (etwa eine Minute; so lange
-   fehlt die Datei am neuesten Release).
-4. Den Download-Link aus `0-start-hier/langdock.md` öffnen: Er muss `einrichtung-langdock.zip` herunterladen. Für Leute ohne
-   Zugang zum Repository geht das erst, wenn das Repository öffentlich ist.
+## Datei für Langdock
+Die Datei zum Hochladen in Langdock liegt im Repository: `0-start-hier/einrichtung-langdock.zip`. Der Link in
+`0-start-hier/langdock.md` (und auf der Notion-Seite „KI-Betriebssystem einrichten“) zeigt direkt auf sie
+(`.../raw/main/0-start-hier/einrichtung-langdock.zip`). Nach jeder Änderung an Skills, Konzept, Vorlagen oder
+`2-werkzeuge/langdock.md` neu bauen:
+```
+python3 .github/pruefung/baue_zip.py
+```
+Die Tests werden rot, wenn die ZIP fehlt, nicht zum Stand passt oder ein Link auf die ZIP woandershin zeigt (zum Beispiel
+auf einen Release, den es nicht gibt; so am 24.11.2026 passiert). Für Leute ohne Zugang zum Repository geht der Link erst,
+wenn das Repository öffentlich ist.
 
 ## Tests
 ```

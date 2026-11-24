@@ -17,5 +17,5 @@ jobs:
         run: python3 -m unittest discover -s .github/pruefung
       - name: Repository prüfen
         run: python3 .github/pruefung/scan.py
-      - name: Datei zum Hochladen lässt sich bauen
-        run: python3 .github/pruefung/baue_zip.py
+      - name: Datei zum Hochladen passt zum Stand
+        run: python3 .github/pruefung/baue_zip.py --pruefen

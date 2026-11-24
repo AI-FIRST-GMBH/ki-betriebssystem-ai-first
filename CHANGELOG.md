@@ -4,7 +4,7 @@ Je Stand: Datum und was neu ist. Neue Stände kündigen wir an; deine Kopie pfle
 
 ## [OFFEN: Datum der Veröffentlichung] · Stand 1
 - Einrichtung für Einsteiger (`0-start-hier/`): Startseite für alle Tools und Schritt für Schritt für Langdock; die fertige
-  Datei zum Hochladen in Langdock gibt es unter „Releases“
+  Datei zum Hochladen in Langdock liegt in `0-start-hier/einrichtung-langdock.zip`
 - Vorgehen in sieben Schritten vom Download bis zum Pilot im Team (`VORGEHEN.md`)
 - Konzept mit acht Prinzipien und sieben Bausteinen, je Baustein ein Kapitel
 - Vorlagen: Kern-Anweisung, persönliche Anweisung, Wissensbasis (Index, Landkarte, Themen-Datei), Regeln

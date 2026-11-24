@@ -7,7 +7,7 @@ Die Knöpfe unten heißen so in der deutschen Oberfläche von Langdock. Ist dein
 anders.
 
 ## Schritt 1: Datei herunterladen
-1. Klick auf diesen Link: **[einrichtung-langdock.zip](https://github.com/AI-FIRST-GMBH/ki-betriebssystem-ai-first/releases/latest/download/einrichtung-langdock.zip)**.
+1. Klick auf diesen Link: **[einrichtung-langdock.zip](https://github.com/AI-FIRST-GMBH/ki-betriebssystem-ai-first/raw/main/0-start-hier/einrichtung-langdock.zip)**.
    Das ist der Skill „betriebssystem-einrichten“ als fertige Datei für Langdock, mit allen Vorlagen, die er braucht.
 2. Öffne deinen Ordner „Downloads“. Dort liegt jetzt die Datei „einrichtung-langdock.zip“.
 3. **Mach die Datei nicht auf.** Langdock braucht sie genau so, wie sie ist.
