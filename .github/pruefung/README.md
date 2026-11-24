@@ -35,6 +35,10 @@ Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaub
 weitere Datei beginnt mit `vorlage-`, `prompt-` oder `skill-` und ist in der README verlinkt, und ein Prompt enthält seine
 Vorlage wortgleich. Änderst du eine Vorlage, ändere denselben Text im zugehörigen Prompt.
 
+## Nicht im Download
+Dieser Ordner und die Git-Dateien bleiben beim Herunterladen als ZIP weg (`.gitattributes`, `export-ignore`). Auf GitHub
+läuft die Prüfung unverändert. Ein Test baut den Download nach und wird rot, wenn dort Pflege-Dateien auftauchen.
+
 ## Tests
 ```
 python3 -m unittest discover -s .github/pruefung

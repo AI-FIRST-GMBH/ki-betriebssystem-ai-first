@@ -114,5 +114,22 @@ class EinstiegTest(unittest.TestCase):
             self.assertIn("](../0-START-HIER.md)", lies(REPOSITORY, seite))
 
 
+class DownloadTest(unittest.TestCase):
+    """Im ZIP-Download liegt nur, was jemand zum Einrichten braucht: kein Prüfprogramm, keine Git-Dateien."""
+
+    def test_download_enthaelt_keine_pflege_dateien(self):
+        import io
+        import subprocess
+        import zipfile
+
+        daten = subprocess.run(
+            ["git", "archive", "--format=zip", "--worktree-attributes", "HEAD"],
+            cwd=REPOSITORY, capture_output=True, check=True,
+        ).stdout
+        namen = zipfile.ZipFile(io.BytesIO(daten)).namelist()
+        self.assertIn("0-START-HIER.md", namen)
+        self.assertEqual([n for n in namen if n.startswith(".git")], [])
+
+
 if __name__ == "__main__":
     unittest.main()
