@@ -17,5 +17,3 @@ jobs:
         run: python3 -m unittest discover -s .github/pruefung
       - name: Repository prüfen
         run: python3 .github/pruefung/scan.py
-      - name: Download-ZIP taugt als Skill zum Hochladen
-        run: python3 .github/pruefung/pruefe_download.py

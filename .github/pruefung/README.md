@@ -1,6 +1,6 @@
 # Prüftor vor jeder Veröffentlichung
 
-Dieses Repository ist öffentlich. Bevor ein neuer Stand veröffentlicht wird, prüft `scan.py`, ob sensible Daten oder
+Bevor ein neuer Stand veröffentlicht wird, prüft `scan.py`, ob sensible Daten oder
 kaputte Verweise darin stehen. Dieselbe Prüfung läuft bei jedem Push automatisch (`.github/workflows/pruefen.yml`).
 
 ## So lässt du es laufen
@@ -29,19 +29,6 @@ Personen, die neue Stände veröffentlichen.
 
 ## Ausnahmen
 Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaubt` tragen. Sparsam nutzen.
-
-## Das Repository ist der Einrichtungs-Skill
-Die Datei zum Hochladen ist das Repository selbst als ZIP, so wie GitHub es baut („Code“ › „Download ZIP“, Link in
-`0-start-hier/langdock.md`). Die `SKILL.md` im Hauptordner macht sie zum Skill, und alle Dateien, die er liest, liegen
-daneben. Was nicht hineingehört (dieser Ordner, Git-Dateien, die Prüffälle), nimmt `.gitattributes` aus. Eine eigens gebaute
-Kopie gibt es nicht. `pruefe_download.py` baut die ZIP wie GitHub und prüft sie gegen die Regeln von Langdock:
-```
-python3 .github/pruefung/pruefe_download.py
-python3 .github/pruefung/pruefe_download.py --zip <von GitHub heruntergeladene ZIP>
-```
-Gibt jemand die ZIP außerhalb von GitHub weiter (etwa als Anhang an einer Anleitung), ist das eine Kopie: Nach jeder
-Änderung neu herunterladen und ersetzen. Das prüft kein Test. Für Leute ohne Zugang zum Repository geht der Link in der
-Anleitung erst, wenn das Repository öffentlich ist.
 
 ## Tests
 ```
