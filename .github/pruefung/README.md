@@ -35,6 +35,11 @@ Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaub
 weitere Datei beginnt mit `vorlage-`, `prompt-` oder `skill-` und ist in der README verlinkt, und ein Prompt enthält seine
 Vorlage wortgleich. Änderst du eine Vorlage, ändere denselben Text im zugehörigen Prompt.
 
+## Befunde aus dem Testlauf in Langdock
+`LangdockTest` in `test_struktur.py` hält drei Berichtigungen vom 24.11.2026 fest: Der Weg zum neuen Skill heißt überall
+„Plugins“ › „Erstellen“ › „Skill“, Schritt 0 und die Langdock-Seite nennen die Modellwahl, und im Kopf einer Vorlage steht
+kein festes Datum.
+
 ## Nicht im Download
 Dieser Ordner und die Git-Dateien bleiben beim Herunterladen als ZIP weg (`.gitattributes`, `export-ignore`). Auf GitHub
 läuft die Prüfung unverändert. Ein Test baut den Download nach und wird rot, wenn dort Pflege-Dateien auftauchen.

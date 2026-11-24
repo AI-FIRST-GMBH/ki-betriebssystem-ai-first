@@ -15,7 +15,12 @@ Wissen, hält eure Regeln ein und lernt aus Feedback. Eine KI führt dich durch 
 
 ## 1 · Zwei Dateien hochladen
 
-Öffne auf deiner Plattform einen **normalen Chat**, keinen Agenten. Lade dort zwei Dateien aus dem entpackten Ordner hoch:
+Öffne auf deiner Plattform einen **normalen Chat**, keinen Agenten. Wähl dort das stärkste Modell, das bei euch
+freigeschaltet ist. In Langdock ist das der Knopf „Auto“ neben dem Eingabefeld. In unserem Test am 24.11.2026 führte ein
+starkes Modell deutlich besser durch den Aufbau als die Voreinstellung: Es nannte die Knöpfe auf Deutsch, fragte
+gezielter und antwortete schneller.
+
+Lade dann zwei Dateien aus dem entpackten Ordner hoch:
 
 | Datei | Was sie ist |
 | --- | --- |

@@ -114,6 +114,38 @@ class EinstiegTest(unittest.TestCase):
             self.assertIn("](../0-START-HIER.md)", lies(REPOSITORY, seite))
 
 
+class LangdockTest(unittest.TestCase):
+    """Befunde aus dem Testlauf in Langdock am 24.11.2026, damit sie nicht zurückkommen."""
+
+    # Jede Stelle, die den Weg zum neuen Skill beschreibt, nennt denselben Weg.
+    SKILL_WEG = re.compile(r"„Plugins“.{0,40}„Erstellen“.{0,10}„Skill“")
+    SKILL_STELLEN = ("ablauf-fuer-die-ki.md", "plattformen/langdock.md", "2-skills/README.md")
+    # So stand es falsch im Repo: In der Seitenleiste gibt es keinen Punkt „Skills“.
+    FALSCHER_WEG = re.compile(r"Seitenleiste Skills|„Skills“ in der Seitenleiste|Skills › „Add Skill“")
+
+    def test_skill_weg_ist_ueberall_derselbe(self):
+        for pfad in self.SKILL_STELLEN:
+            text = lies(REPOSITORY, pfad)
+            self.assertRegex(text, self.SKILL_WEG, pfad)
+            self.assertNotRegex(text, self.FALSCHER_WEG, pfad)
+
+    def test_modellwahl_steht_im_einstieg_und_auf_der_plattform_seite(self):
+        self.assertIn("stärkste Modell", lies(REPOSITORY, "0-START-HIER.md"))
+        self.assertIn("Knopf „Auto“", lies(REPOSITORY, "0-START-HIER.md"))
+        self.assertIn("Knopf „Auto“", lies(REPOSITORY, "plattformen/langdock.md"))
+
+    def test_kein_festes_datum_im_kopf_einer_vorlage(self):
+        # „Stand“ im Kopf eines Skills trägt die Person ein, die ihn anlegt.
+        funde = []
+        for ordner in bausteine(REPOSITORY):
+            for datei in sorted(os.listdir(os.path.join(REPOSITORY, ordner))):
+                if datei.startswith(ROLLEN) and datei.endswith(".md"):
+                    for nummer, zeile in enumerate(lies(REPOSITORY, os.path.join(ordner, datei)).splitlines(), 1):
+                        if re.search(r"\*\*Stand:\*\* *\d", zeile):
+                            funde.append(f"{ordner}/{datei}:{nummer}")
+        self.assertEqual(funde, [])
+
+
 class DownloadTest(unittest.TestCase):
     """Im ZIP-Download liegt nur, was jemand zum Einrichten braucht: kein Prüfprogramm, keine Git-Dateien."""
 

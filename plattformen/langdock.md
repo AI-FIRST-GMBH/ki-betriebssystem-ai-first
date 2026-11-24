@@ -78,10 +78,11 @@ Die Reihenfolge folgt dem [Ablauf](../ablauf-fuer-die-ki.md). Details stehen in 
    suchen oder einen SharePoint-Link einfügen, dann „Attach folder“. Dafür brauchst du Bearbeitungsrecht am Agenten
    ([Ordner-Abgleich](https://docs.langdock.com/en/using-langdock/guides/integrations/folder-sync)). Mehr unter
    Wissensbasis.
-6. **Skills anlegen und anhängen.** Seitenleiste Skills › „Add Skill“ (Skill hinzufügen) › „Write skill instructions“
-   (Skill-Anweisungen schreiben) oder „Upload a skill“ (Skill hochladen)
-   ([Anlegen](https://docs.langdock.com/en/using-langdock/skills/creating-skills)). Dann im Agenten Zeile „Skills“ ›
-   „Add skill“ (Skill hinzufügen) und „Update“ (Aktualisieren)
+6. **Skills anlegen und anhängen.** Seitenleiste „Plugins“ › „Erstellen“ › „Skill“. Im Fenster „Neuer Skill“ wählst du
+   „skill-Anweisungen schreiben“ oder „skill hochladen“. Einen eigenen Punkt „Skills“ gibt es in der Seitenleiste nicht
+   (geprüft in der deutschen Oberfläche am 24.11.2026; die Doku beschreibt den Weg anders:
+   [Anlegen](https://docs.langdock.com/en/using-langdock/skills/creating-skills)). Dann im Agenten Abschnitt „Skills“ ›
+   „Skill hinzufügen“ und „Update“ (Aktualisieren)
    ([Skills](https://docs.langdock.com/en/using-langdock/skills/introduction)).
 7. **Aktionen abschalten.** Sendende, teilende und löschende Aktionen schaltet der Admin für alle aus, siehe Governance.
 8. **Testen.** Erst den [Technik-Test](../ablauf-fuer-die-ki.md) (Schritt 4) mit einer Test-.md in einem echten
@@ -100,18 +101,21 @@ Die Reihenfolge folgt dem [Ablauf](../ablauf-fuer-die-ki.md). Details stehen in 
   Person, die gerade schreibt, ihr eigenes Konto; hat sie keins, wird sie aufgefordert, sich zu verbinden. Ausnahme: Am
   Agenten ist eine „preselected connection“ gesetzt, dann handeln alle mit diesem Konto
   ([Verbindungen](https://docs.langdock.com/en/using-langdock/integrations/connections)).
-- **Modell:** Für Aufbau und lange Abläufe ein starkes Modell wählen. Standardmäßig sind nur Modelle an, die in der EU
-  laufen; neue Modelle kommen dort oft erst Wochen später an ([Modelle](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/model-availability)).
+- **Modell:** Für Aufbau und lange Abläufe ein starkes Modell wählen. Du stellst es am Knopf „Auto“ um: im Chat neben
+  dem Eingabefeld, im Agenten-Editor im Feld „Anweisungen“. „Auto“ heißt, Langdock wählt selbst. Modelle, die euer Tarif
+  nicht enthält, stehen in der Liste, lassen sich aber nicht wählen (geprüft am 24.11.2026). Standardmäßig sind nur
+  Modelle an, die in der EU laufen; neue Modelle kommen dort oft erst Wochen später an ([Modelle](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/model-availability)).
 - **Was im Agenten nicht wirkt:** die Anweisung für alle („Company description“), die persönliche Anweisung und das
   Gedächtnis. Sie gelten nur in normalen Chats ([Workspace](https://docs.langdock.com/en/admin/workspace/workspace),
   [Persönlich](https://docs.langdock.com/en/using-langdock/account/custom-instructions)).
 
 ## Skills
 
-- **Anlegen:** Seitenleiste Skills › „Add Skill“ (Skill hinzufügen) › „Write skill instructions“ (Skill-Anweisungen
-  schreiben): Name, Beschreibung und Anweisungen in die Felder. Oder „Upload a skill“ (Skill hochladen) mit einer
-  `.md`-Datei oder einer ZIP mit `SKILL.md` ([Anlegen](https://docs.langdock.com/en/using-langdock/skills/creating-skills)).
-- **Anhängen:** Agent › „Skills“ › „Add skill“. Ein neuer Skill hängt nicht von selbst am Agenten. Lädst du eine neue
+- **Anlegen:** Seitenleiste „Plugins“ › „Erstellen“ › „Skill“ › „skill-Anweisungen schreiben“: Name, Beschreibung und
+  Anweisungen in die Felder. Oder „skill hochladen“ mit einer `SKILL.md` oder einer ZIP mit `SKILL.md`. Die Doku nennt
+  den Weg noch anders; so steht er am 24.11.2026 in der deutschen Oberfläche
+  ([Anlegen](https://docs.langdock.com/en/using-langdock/skills/creating-skills)).
+- **Anhängen:** Agent › Abschnitt „Skills“ › „Skill hinzufügen“. Ein neuer Skill hängt nicht von selbst am Agenten. Lädst du eine neue
   Fassung hoch, lösch vorher die alte, sonst stehen beide unter demselben Namen in der Auswahl.
 - **Grenzen:** Name 64, Beschreibung 1.024, Anweisungen 50.000 Zeichen; je Person höchstens 30 aktive Skills. Hängt an einem
   Skill eine Integration, sind deren Aktionen aktiv, sobald der Skill greift, auch sendende

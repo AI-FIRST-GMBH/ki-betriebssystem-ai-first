@@ -21,7 +21,7 @@ Nimmt Feedback zu einem Ergebnis oder zum Verhalten des Agenten der Abteilung au
 **Status:** Entwurf (wird "Aktiv", wenn 3 Testfragen bestanden sind)
 **Trigger / Keywords:** Feedback, künftig, dauerhaft, merk dir, Learning, Korrektur, Verbesserungsvorschlag
 **Governance-Ampel:** 🟡 GELB, Agent bereitet vor, Mensch reviewed (Freigabe: der meldende Nutzer vor dem Log-Eintrag; Agent ändert nie selbst einen Skill) · ⏸️ Touchpoints: SOP-Schritt 7
-**Besitzer:** [✏️ Name, Rolle] · **Stand:** 2026-10-08
+**Besitzer:** [✏️ Name, Rolle] · **Stand:** [✏️ Datum]
 
 ## Eingabe
 - Pflicht: das Feedback des Nutzers (was stört, was soll künftig anders sein)

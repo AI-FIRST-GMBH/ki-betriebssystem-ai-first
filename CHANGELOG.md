@@ -2,6 +2,14 @@
 
 Je Stand: Datum und was neu ist.
 
+## 24.11.2026 · Nach dem Testlauf in Langdock
+- Klickweg für Skills in Langdock berichtigt: „Plugins“ › „Erstellen“ › „Skill“, angehängt wird im Agenten unter
+  „Skills“ › „Skill hinzufügen“. Vorher stand ein Weg über die Seitenleiste „Skills“, den es dort nicht gibt
+- Schritt 0 empfiehlt für den Aufbau das stärkste freigeschaltete Modell; die Langdock-Seite sagt, wo man es umstellt
+  (Knopf „Auto“)
+- Feedback-Skill: festes Datum im Kopf durch die Stelle `[✏️ Datum]` ersetzt
+- Drei neue Tests halten das fest (`LangdockTest`)
+
 ## 24.11.2026 · Schritt 0
 - `0-START-HIER.md` ist der einzige Einstieg: was du brauchst, zwei Dateien hochladen, Start-Prompt abschicken, der KI
   folgen, ins Team bringen. Der Start-Prompt steht direkt dort; `START-PROMPT.md` entfällt

@@ -34,8 +34,8 @@ Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.5 und Schritt 2.
 
 | | Langdock | Microsoft Copilot |
 | --- | --- | --- |
-| Skill anlegen | Skills › „Add Skill“ › „Write skill instructions“ oder „Upload a skill“ | Agent Builder: Configure › Skills › Add, als `.zip` mit `SKILL.md`. Copilot Studio: nur in der Laufumgebung „Microsoft Copilot“ |
-| An den Agenten hängen | am Agenten Zeile „Skills“ › „Add skill“. Ein neuer Skill hängt nicht von selbst am Agenten | Agent Builder: bis 8 Skills je Agent |
+| Skill anlegen | „Plugins“ › „Erstellen“ › „Skill“ › „skill-Anweisungen schreiben“ oder „skill hochladen“ | Agent Builder: Configure › Skills › Add, als `.zip` mit `SKILL.md`. Copilot Studio: nur in der Laufumgebung „Microsoft Copilot“ |
+| An den Agenten hängen | am Agenten Abschnitt „Skills“ › „Skill hinzufügen“. Ein neuer Skill hängt nicht von selbst am Agenten | Agent Builder: bis 8 Skills je Agent |
 | Grenzen | Name 64, Beschreibung 1.024, Anweisungen 50.000 Zeichen | 50 MB je ZIP |
 
 Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../plattformen/copilot.md).
