@@ -16,6 +16,10 @@ Je Stand: Datum und was neu ist.
   kopierte Antwort reichen als Prüfung, und wie man eine Datei als `.md` speichert, steht bei den Regeln statt erst in
   Schritt 3
 - Neuer Test `AblaufTest`
+- Kurzlauf in Langdock mit Sonnet 5.5 nach dem Umbau: Start mit dem kurzen Prompt, Admin-Punkte, Wiedereinstieg bei
+  1.4 und Anlegen des Feedback-Skills. Die KI stellte die Startfragen als Klartext, forderte Vorlagen mit Ordner und
+  Dateiname an, nannte den Weg „Plugins“ › „Erstellen“ › „Skill“ und setzte `[OFFEN: Name]` statt zu erfinden. Nicht
+  gelaufen: 1.1 bis 1.3 mit dem neuen Ablauf, 1.6, Schritt 2 bis 4, das Modell „Auto“, Copilot
 
 ## 24.11.2026 · Schlanker nach dem Audit
 Drei unabhängige Prüfer haben das Repository gelesen (Laie, Redakteur, Architekt). Umgesetzt sind Fehler, Arbeitsspuren
