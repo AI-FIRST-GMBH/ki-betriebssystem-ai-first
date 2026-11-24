@@ -2,6 +2,12 @@
 
 Je Stand: Datum und was neu ist.
 
+## 24.11.2026 · Schritt 0
+- `0-START-HIER.md` ist der einzige Einstieg: was du brauchst, zwei Dateien hochladen, Start-Prompt abschicken, der KI
+  folgen, ins Team bringen. Der Start-Prompt steht direkt dort; `START-PROMPT.md` entfällt
+- `ANLEITUNG.md` heißt jetzt `ablauf-fuer-die-ki.md`, damit der Name sagt, für wen die Datei ist
+- README und Plattform-Seiten beschreiben den Start nicht mehr selbst, sondern verweisen auf Schritt 0. Ein Test hält das fest
+
 ## 24.11.2026 · Ein roter Faden
 - Sechs Bausteine, sechs Fragen: Jede Baustein-Seite hat denselben Aufbau (Prinzip, Vorlage, Plattform, was du anders
   machen kannst). Das Prinzip ist fest, die Vorlage ein Vorschlag

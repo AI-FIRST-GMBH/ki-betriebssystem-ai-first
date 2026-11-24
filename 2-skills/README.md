@@ -28,7 +28,7 @@ flowchart LR
 | [prompt-skill-bauen.md](prompt-skill-bauen.md) | interviewt dich zu einer Aufgabe und gibt den fertigen Skill aus |
 | [vorlage-skill.md](vorlage-skill.md) | die Gliederung zum Nachlesen, oder wenn du einen Skill von Hand schreibst |
 
-Einrichten: [Anleitung](../ANLEITUNG.md), Abschnitt 1.5 und Schritt 2.
+Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.5 und Schritt 2.
 
 ## Auf deiner Plattform
 

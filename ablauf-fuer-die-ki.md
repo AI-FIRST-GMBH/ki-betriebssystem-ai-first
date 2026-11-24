@@ -1,8 +1,8 @@
-# Anleitung: das KI-Betriebssystem einrichten
+# Ablauf für die KI: das KI-Betriebssystem einrichten
 
-Diese Anleitung führt in vier Schritten vom leeren Agenten zum getesteten System: Grundgerüst, erste Skills, Wissen
-eintragen, testen. Sie ist für dich und für die KI, die dich mit dem [Start-Prompt](START-PROMPT.md) durch das Setup
-führt. Warum es jeden Baustein gibt und was du anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
+Diese Datei ist das Drehbuch für die KI, die dich durch das Setup führt. Wie du startest, steht in
+[Schritt 0](0-START-HIER.md). Der Ablauf führt in vier Schritten vom leeren Agenten zum getesteten System: Grundgerüst,
+erste Skills, Wissen eintragen, testen. Du kannst ihn auch selbst lesen. Warum es jeden Baustein gibt und was du anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
 Die Klickwege für deine Plattform stehen in [plattformen/](plattformen/README.md).
 
 In den Vorlagen heißt die Person, die den Agenten baut und pflegt, KI-Enabler. Process Owner ist die Person, die einen Ablauf am besten kennt. Oft bist das du selbst. Die Vorlagen sprechen von „Abteilung“. Baust du für ein Team, eine Firma oder nur für dich, setz das ein.

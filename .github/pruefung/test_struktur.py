@@ -84,5 +84,35 @@ class StrukturTest(unittest.TestCase):
         self.assertEqual(bilder, [])
 
 
+class EinstiegTest(unittest.TestCase):
+    """Der Start steht an genau einer Stelle: 0-START-HIER.md. Alle anderen Seiten verweisen dorthin."""
+
+    ANFANG = "Ich baue einen Agenten für meine Abteilung."
+
+    def md_dateien(self):
+        for ordner, unter, dateien in os.walk(REPOSITORY):
+            unter[:] = [u for u in unter if u != ".git"]
+            for datei in dateien:
+                if datei.endswith(".md"):
+                    yield os.path.relpath(os.path.join(ordner, datei), REPOSITORY)
+
+    def test_start_prompt_steht_nur_in_schritt_0(self):
+        fundorte = sorted(p for p in self.md_dateien() if self.ANFANG in lies(REPOSITORY, p))
+        self.assertEqual(fundorte, ["0-START-HIER.md"])
+
+    def test_schritt_0_nennt_die_zwei_dateien_die_es_gibt(self):
+        text = lies(REPOSITORY, "0-START-HIER.md")
+        for ziel in ("ablauf-fuer-die-ki.md", "plattformen/langdock.md", "plattformen/copilot.md", "VORGEHEN.md"):
+            self.assertIn(f"]({ziel})", text)
+            self.assertTrue(os.path.exists(os.path.join(REPOSITORY, ziel)), ziel)
+        # Der Start-Prompt nennt den Ablauf beim Dateinamen; der muss zur Datei passen.
+        self.assertIn("ablauf-fuer-die-ki.md ist der Ablauf", text)
+
+    def test_readme_und_plattformen_verweisen_auf_schritt_0(self):
+        self.assertIn("](0-START-HIER.md)", lies(REPOSITORY, "README.md"))
+        for seite in ("plattformen/langdock.md", "plattformen/copilot.md"):
+            self.assertIn("](../0-START-HIER.md)", lies(REPOSITORY, seite))
+
+
 if __name__ == "__main__":
     unittest.main()

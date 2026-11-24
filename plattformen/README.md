@@ -13,7 +13,7 @@ einzeln und „Was hier nicht geht und was du stattdessen tust“.
 ## Was geht wo
 
 Stand 24.11.2026. Kurzfassung; jede Angabe steht mit Doku-Link auf der Seite der Plattform. „offen“ heißt: Die Doku sagt
-es nicht. Das klärt der Technik-Test in Schritt 4 der [Anleitung](../ANLEITUNG.md).
+es nicht. Das klärt der Technik-Test in Schritt 4 im [Ablauf](../ablauf-fuer-die-ki.md).
 
 | | Langdock | Copilot Agent Builder | Copilot Studio |
 | --- | --- | --- | --- |
@@ -31,5 +31,5 @@ es nicht. Das klärt der Technik-Test in Schritt 4 der [Anleitung](../ANLEITUNG.
 kontext-einpflegen gibt die neue Fassung der Datei aus. Du trägst beides selbst ein. Sind die Anweisungen zu lang, streich
 zuerst den Abschnitt „Dateien und konkurrierende Skills“ (893 Zeichen). Die Ampel und „Wichtige Regeln“ bleiben immer.
 
-Nutzt ihr eine andere Plattform, nimm eine der Seiten als Muster. Was die Plattform können muss, steht am Anfang der
-[Anleitung](../ANLEITUNG.md).
+Nutzt ihr eine andere Plattform, nimm eine der Seiten als Muster. Was die Plattform können muss, steht am Anfang im
+[Ablauf](../ablauf-fuer-die-ki.md).

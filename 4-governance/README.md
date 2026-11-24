@@ -19,7 +19,7 @@ direkt beim Agenten, nicht im Wissensordner.
 | [vorlage-governance-handbuch.md](vorlage-governance-handbuch.md) | Teil 1 gilt firmenweit: Grundsätze, absolute Verbote, Datenklassen, Ampel und Haltepunkte (in Skills mit ⏸️ markiert). Teil 2 gilt für eure Abteilung: was der Agent darf, was er nie darf, an wen er eskaliert |
 | [prompt-governance-ausfuellen.md](prompt-governance-ausfuellen.md) | füllt Teil 2 im Gespräch mit dir aus |
 
-Einrichten: [Anleitung](../ANLEITUNG.md), Abschnitt 1.3.
+Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.3.
 
 ## Auf deiner Plattform
 

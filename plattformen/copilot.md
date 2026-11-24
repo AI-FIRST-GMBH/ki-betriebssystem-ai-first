@@ -167,7 +167,7 @@ nicht geht“). Nimm Copilot Studio, wenn der Agent Feedback-Log, kontext-log un
 7. **Testen.** Agent Builder: Reiter **Try it**, mit **New chat** neu beginnen (siehe Skills). Copilot Studio
    (Microsoft Copilot): Reiter **Preview** zum Ausprobieren, Reiter **Evaluate** für Testsätze
    ([Vergleich](https://learn.microsoft.com/en-us/microsoft-copilot-studio/agents-experience/overview)). Dann den
-   [Technik-Test](../ANLEITUNG.md) (Schritt 4); im Agent Builder gilt bei allen Schreib-Zeilen gleich
+   [Technik-Test](../ablauf-fuer-die-ki.md) (Schritt 4); im Agent Builder gilt bei allen Schreib-Zeilen gleich
    die Rückfallebene. Zum Schluss den Copilot-Studio-Agenten freigeben: **Channels** › Kachel **Microsoft 365 and
    Microsoft Teams** › **Make agent available in Microsoft Copilot** › **Add channel**, dann **Availability options** ›
    **Show to my teammates and shared users**
@@ -360,16 +360,17 @@ für Menschen zusätzlich in der Bibliothek.
 - **Klein anfangen:** Eine wiederkehrende Prüfung erst von Hand im Agenten laufen lassen, später als Copilot-Studio-Agent
   mit Auslöser „Recurrence“ oder als geplanten Prompt.
 
-## Setup mit dem Start-Prompt
+## Der Start in Copilot
 
-Öffne einen **normalen Chat** in Copilot Chat (nicht den Agenten). Hochladen: im Eingabefeld auf **+** › **Upload images
+Wie du startest, steht in [Schritt 0](../0-START-HIER.md). Für Copilot gilt dabei: Öffne einen **normalen Chat** in
+Copilot Chat (nicht den Agenten). Hochladen: im Eingabefeld auf **+** › **Upload images
 and files**; mehrere Dateien auf einmal gehen
 ([Inhalte hinzufügen](https://support.microsoft.com/en-us/microsoft-365-copilot/add-content-to-microsoft-365-copilot-chat-prompts)).
 Für Arbeitskonten nimmt der Chat unter anderem `.md`, `.docx`, `.xlsx` und `.csv` an; `.zip` steht nicht in der Liste
 der Datei-Typen
 ([Datei-Upload](https://support.microsoft.com/en-us/topic/file-upload-in-microsoft-copilot-8b7bf432-9576-4b16-9dee-6c19a4169e62)).
-Entpack das ZIP deshalb vorher und lade zuerst die [Anleitung](../ANLEITUNG.md) und diese Seite hoch, die Vorlagen
-dann, wenn die KI sie braucht. Dann füg den [Start-Prompt](../START-PROMPT.md) ein.
+Entpack das ZIP deshalb vorher und lade zuerst den [Ablauf](../ablauf-fuer-die-ki.md) und diese Seite hoch, die Vorlagen
+dann, wenn die KI sie braucht.
 [OFFEN: ob der Chat eine `.zip` trotzdem annimmt] [OFFEN: wie viele Dateien ein Chat höchstens annimmt]
 
 **Doku nachschlagen:** Copilot Chat kann Antworten mit einer Websuche über Bing ergänzen, solange die IT das nicht

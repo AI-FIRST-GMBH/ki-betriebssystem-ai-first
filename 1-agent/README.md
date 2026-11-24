@@ -21,7 +21,7 @@ alle mit demselben Wissen und denselben Abläufen, statt jeder für sich zu chat
 | [vorlage-profil.md](vorlage-profil.md) | das Profil auf einer Seite, in acht Abschnitten |
 | [prompt-profil-interview.md](prompt-profil-interview.md) | fragt dich Abschnitt für Abschnitt und füllt das Profil aus. Mach das mit jemandem, der die Abläufe gut kennt |
 
-Einrichten: [Anleitung](../ANLEITUNG.md), Abschnitte 1.1 und 1.2.
+Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitte 1.1 und 1.2.
 
 ## Auf deiner Plattform
 

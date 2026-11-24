@@ -65,24 +65,8 @@ herauskommt.
 
 ## Los geht's
 
-Eine KI führt dich durch das Setup. Du brauchst einen Zugang zu Langdock oder Microsoft Copilot und das Recht, dort einen
-Agenten anzulegen.
-
-1. **Herunterladen und entpacken:** oben auf dieser Seite „Code“ › „Download ZIP“, dann doppelt auf die ZIP klicken.
-2. **Zwei Dateien hochladen:** Öffne auf deiner Plattform einen normalen Chat (keinen Agenten) und lade
-   [ANLEITUNG.md](ANLEITUNG.md) und die Seite deiner Plattform hoch: [plattformen/langdock.md](plattformen/langdock.md)
-   oder [plattformen/copilot.md](plattformen/copilot.md).
-3. **Start-Prompt einfügen:** Kopier den [Start-Prompt](START-PROMPT.md) in denselben Chat und schick ihn ab.
-
-Die KI fragt dich nach eurer Abteilung und wo eure Dateien liegen. Dann führt sie dich Schritt für Schritt: Grundgerüst,
-erste Skills, Wissen eintragen, testen. Braucht sie eine Vorlage, nennt sie dir Ordner und Dateinamen, und du lädst sie
-nach.
-
-Du musst nicht alles auf einmal bauen. Der kleinste sinnvolle Stand ist ein Agent mit Anweisungen, Profil,
-Governance-Handbuch, einem getesteten Skill und dem Feedback-Log. Die Wissensbasis mit Index ziehst du nach, wenn das
-Team damit arbeitet.
-
-Lieber selbst lesen? Die [Anleitung](ANLEITUNG.md) ist dieselbe, der die KI folgt.
+**Öffne [Schritt 0: Start hier](0-START-HIER.md).** Dort steht, was du in welcher Reihenfolge tust: zwei Dateien in einen
+Chat laden, den Start-Prompt abschicken, der KI folgen. Du brauchst einen Zugang zu Langdock oder Microsoft Copilot.
 
 ## Danach: ins Team bringen
 

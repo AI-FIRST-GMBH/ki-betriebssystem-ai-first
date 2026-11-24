@@ -14,7 +14,7 @@ für wen an sind, legt der Admin fest ([Abo](https://docs.langdock.com/en/admin/
 
 ## Einrichten Schritt für Schritt
 
-Die Reihenfolge folgt der [Anleitung](../ANLEITUNG.md). Details stehen in den Abschnitten weiter unten.
+Die Reihenfolge folgt dem [Ablauf](../ablauf-fuer-die-ki.md). Details stehen in den Abschnitten weiter unten.
 
 1. **Vorher einschalten (Workspace-Admin).**
    - Agenten: Unter Product Access Control legt der Admin je Produkt (Chat, Agenten, Workflows) fest, wer es nutzen darf.
@@ -84,7 +84,7 @@ Die Reihenfolge folgt der [Anleitung](../ANLEITUNG.md). Details stehen in den Ab
    „Add skill“ (Skill hinzufügen) und „Update“ (Aktualisieren)
    ([Skills](https://docs.langdock.com/en/using-langdock/skills/introduction)).
 7. **Aktionen abschalten.** Sendende, teilende und löschende Aktionen schaltet der Admin für alle aus, siehe Governance.
-8. **Testen.** Erst den [Technik-Test](../ANLEITUNG.md) (Schritt 4) mit einer Test-.md in einem echten
+8. **Testen.** Erst den [Technik-Test](../ablauf-fuer-die-ki.md) (Schritt 4) mit einer Test-.md in einem echten
    Agenten-Chat, dann die Testfälle. Der Tab „Evals“ zeichnet Aktionen im „Dry run“ nur auf und führt sie nicht aus;
    Schreiben prüfst du also im echten Chat ([Evals](https://docs.langdock.com/en/using-langdock/agents/agent-evals)).
 
@@ -187,16 +187,15 @@ Alles im Workspace stellt ein Workspace-Admin ein. Die Bestätigung je Aktion st
   ([Dateitypen](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/supported-file-types)).
 - **Gespräche in Evals:** nur einzelne Nachrichten. Gespräche und echtes Schreiben testest du im Agenten-Chat.
 
-## Setup mit dem Start-Prompt
+## Der Start in Langdock
 
-Entpack die ZIP dieses Repositorys und lade in einem **normalen Chat** (nicht im Agenten) die [Anleitung](../ANLEITUNG.md)
-und diese Seite hoch. Dann füg den [Start-Prompt](../START-PROMPT.md) ein. Die KI führt dich durch Agent, erste Skills und Wissen; alles Weitere kommt in den
-Agenten oder den Wissensordner.
+Wie du startest, steht in [Schritt 0](../0-START-HIER.md): den [Ablauf](../ablauf-fuer-die-ki.md) und diese Seite in
+einem **normalen Chat** hochladen (nicht im Agenten), dann den Start-Prompt abschicken. Für Langdock gilt dabei:
 
 - **ZIP im Chat:** Die Doku nennt ZIP-, TAR-, 7Z- und RAR-Uploads nur für Agenten
   ([Dateitypen](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/supported-file-types)). [OFFEN: ob ein
-  normaler Chat eine ZIP annimmt] Lässt der Chat sie nicht zu, entpack sie und lade die Dateien einzeln hoch: zuerst die
-  Anleitung und diese Seite. Im Web gehen bis zu 50 Dateien je Nachricht, am Handy 5
+  normaler Chat eine ZIP annimmt] Lässt der Chat sie nicht zu, entpack sie und lade die Dateien einzeln hoch: zuerst den
+  Ablauf und diese Seite. Im Web gehen bis zu 50 Dateien je Nachricht, am Handy 5
   ([Dateilimits](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/file-limit)).
 - **Klickwege nachfragen:** Fehlt hier ein Klickweg oder wirkt er veraltet, fragt die KI den eingebauten Skill „Platform
   Help“. Er beantwortet Fragen zur Nutzung von Langdock, ist in normalen Chats ohne Installation aktiv und zählt nicht

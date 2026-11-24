@@ -1,7 +1,7 @@
 # Vorgehen: vom Test in den Alltag
 
 So bringst du das KI-Betriebssystem in eine echte Abteilung oder Firma. Wie du die einzelnen Bausteine aufsetzt, steht in
-der [Anleitung](ANLEITUNG.md) und in den Ordnern der Bausteine. Hier geht es um den Weg drumherum: wer mitmacht, in welcher
+[Schritt 0](0-START-HIER.md) und in den Ordnern der Bausteine. Hier geht es um den Weg drumherum: wer mitmacht, in welcher
 Reihenfolge und wie es danach weiterläuft.
 
 Bisher hast du den Agenten gebaut und getestet. Jetzt bringst du ihn in den Alltag der Abteilung: mit Führung und Team an Bord, einer schlanken Wissensbasis, ersten Skills und einer Lernschleife. Der Weg dahin hat drei Phasen mit acht Schritten.
@@ -94,7 +94,7 @@ Das Team nutzt den Agenten für echte Aufgaben. Was nicht passt, sagt es dem Age
 
 ### Schritt 7 · Wissen und Skills ausbauen
 
-Neue Skills findest du mit dem Prompt „Skills finden“, etwa einmal im Quartal oder immer dann, wenn jemand sagt: „Das mache ich jede Woche.“ Jede Wissensdatei hat einen Besitzer und wird regelmäßig geprüft: Der Skill kontext-pflege zeigt, was überfällig ist oder sich widerspricht, und der Skill kontext-einpflegen trägt neues Wissen nach Freigabe ein. Unser Vorschlag: Die Pflege läuft einmal im Monat im Log-Termin mit. Liefert ein Skill nicht, gehst du die sechs Hebel aus Schritt 2 der [Anleitung](ANLEITUNG.md) durch.
+Neue Skills findest du mit dem Prompt „Skills finden“, etwa einmal im Quartal oder immer dann, wenn jemand sagt: „Das mache ich jede Woche.“ Jede Wissensdatei hat einen Besitzer und wird regelmäßig geprüft: Der Skill kontext-pflege zeigt, was überfällig ist oder sich widerspricht, und der Skill kontext-einpflegen trägt neues Wissen nach Freigabe ein. Unser Vorschlag: Die Pflege läuft einmal im Monat im Log-Termin mit. Liefert ein Skill nicht, gehst du die sechs Hebel aus Schritt 2 im [Ablauf](ablauf-fuer-die-ki.md) durch.
 
 ### Schritt 8 · Schrittweise automatisieren
 
