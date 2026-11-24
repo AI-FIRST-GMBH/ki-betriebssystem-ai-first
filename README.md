@@ -1,93 +1,60 @@
 # KI-Betriebssystem
 
-Oft wird KI heute als Werkzeug genutzt: Einzelne Menschen chatten mit einer KI. Die größere Wirkung entsteht, wenn die KI
-das Wissen, die Abläufe, die Werkzeuge und die Regeln einer Organisation kennt und aus Feedback lernt. Ein
-KI-Betriebssystem legt Wissen, Abläufe und Werkzeuge an einen gemeinsamen Ort. Der Mensch gibt das Ziel vor, ein Agent
-erledigt die Arbeit nach festen Anleitungen, und jedes Feedback macht ihn besser.
+Mit diesem Repository richtest du auf deiner KI-Plattform einen Agenten ein, der eure Abteilung oder Firma kennt: ihr
+Wissen, ihre Abläufe und ihre Regeln. Eine KI führt dich dabei Schritt für Schritt durch das Setup. Du brauchst keine
+Technik-Kenntnisse, nur einen Zugang zu eurer KI-Plattform (zum Beispiel Langdock, Microsoft Copilot, Claude oder ChatGPT).
 
-Dieses Repository beschreibt die Bausteine eines KI-Betriebssystems, liefert für jeden Baustein erprobte Vorlagen und
-zeigt je KI-Plattform, wie du ihn dort am besten anbindest. Es funktioniert für eine Abteilung genauso wie für eine ganze
-Firma.
+## Los geht's
 
-![Die Bausteine: Agent, Skills, Kontext, Tools, Regeln, Automatisierungen, Lernschleife](bilder/bausteine.png)
+1. **Herunterladen und entpacken:** oben auf dieser Seite „Code“ › „Download ZIP“, dann die ZIP mit einem Doppelklick
+   entpacken.
+2. **Öffne einen normalen Chat** auf deiner KI-Plattform (keinen Agenten) und lade dort fünf Dateien hoch: die vier
+   Dateien aus dem Ordner `anleitung` und die Seite deiner Plattform aus `tools` (zum Beispiel `tools/langdock.md`).
+3. **Kopier den [Start-Prompt](START-PROMPT.md)** in denselben Chat und schick ihn ab.
 
-## Die Bausteine
+Die KI fragt dich dann nach eurer Plattform, eurer Abteilung und wo eure Dateien liegen, und führt dich durch drei
+Schritte: Agent einrichten, erste Skills anlegen, erstes Wissen eintragen. Sie sagt dir bei jedem Schritt, was du wo
+klickst, und prüft mit dir, ob es geklappt hat.
+
+Die Vorlagen aus `1-agent`, `2-skills`, `3-wissensbasis`, `4-governance` und `5-lernschleife` lädst du nach, sobald die
+KI danach fragt; sie nennt dir den Dateinamen. Warum nicht gleich die ganze ZIP: Langdock, Copilot und Claude nennen ZIP
+in ihrer Doku nicht als erlaubten Upload im Chat. Nimmt dein Chat keine `.md`-Dateien an, öffne die Datei und kopier ihren
+Text in den Chat.
+
+**Vorher wissen:** Welche Plattform nutzt ihr, und darfst du dort einen Agenten anlegen? Ob das geht und was dafür
+eingeschaltet sein muss, steht auf der Seite deiner Plattform: [Langdock](tools/langdock.md),
+[Microsoft Copilot](tools/copilot.md), [Claude](tools/claude.md), [ChatGPT](tools/chatgpt.md). Was auf welcher
+Plattform geht, zeigt die Übersicht in [tools/](tools/README.md).
+
+## Was du am Ende hast
+
+Einen Agenten, den euer Team gemeinsam nutzt und der mit jedem Feedback besser wird. Er ist aus diesen Bausteinen gebaut:
 
 | Baustein | Was er ist | Vorlagen |
 | --- | --- | --- |
-| **Agent** | nimmt Aufgaben an, sucht den passenden Skill und führt ihn aus; kennt das Profil der Abteilung oder Firma | [1-agent/](1-agent/README.md) |
-| **Skills** | Anleitungen für wiederkehrende Aufgaben, zum Beispiel Angebote schreiben oder Anfragen beantworten; dazu die Lernschleife: Der Agent hält fest, was nicht gepasst hat, ein Mensch prüft und gibt frei | [2-skills/](2-skills/README.md) |
-| **Wissensbasis** | das Wissen, das eine Aufgabe braucht, als Textdateien und Tabellen mit einem Wegweiser (Kontext-Index) | [3-wissensbasis/](3-wissensbasis/README.md) |
-| **Governance** | was der Agent selbst darf, wo er eine Freigabe braucht und was er nie tut: Grundsätze, Verbote, Datenklassen, Ampel | [4-governance/](4-governance/README.md) |
-| **Automatisierungen** | Aufgaben, die zu einer festen Zeit oder bei einem Ereignis von selbst starten, erst wenn sie von Hand zuverlässig laufen | [5-automatisierungen/](5-automatisierungen/README.md) |
+| **Agent** | nimmt Aufgaben an, sucht den passenden Skill und führt ihn aus; kennt das Profil der Abteilung | [1-agent/](1-agent/README.md) |
+| **Skills** | Anleitungen für wiederkehrende Aufgaben, zum Beispiel Angebote schreiben oder Anfragen beantworten | [2-skills/](2-skills/README.md) |
+| **Wissensbasis** | euer Wissen als Textdateien und Tabellen in einem Ordner, mit einem Wegweiser (Kontext-Index) | [3-wissensbasis/](3-wissensbasis/README.md) |
+| **Governance** | was der Agent selbst darf, wo er eine Freigabe braucht und was er nie tut | [4-governance/](4-governance/README.md) |
+| **Lernschleife** | mit jedem Feedback wird der Agent besser: Korrekturen landen im Feedback-Log, veraltetes Wissen wird nach Freigabe eingepflegt, ein Mensch übernimmt an einem festen Termin | [5-lernschleife/](5-lernschleife/README.md) |
+| **Integrationen** | die Verbindungen zu euren Systemen (Ablage, Tabellen, Mail, CRM), je Plattform anders eingerichtet | [tools/](tools/README.md) |
 
-Die **Tools**, also die Systeme, mit denen auch Menschen arbeiten (Mail, Kalender, CRM, Ablage), bindest du über
-Integrationen an. Wie das auf deiner Plattform geht, steht in [tools/](tools/README.md).
+Automatisierungen, also Aufgaben, die von selbst starten, kommen erst später, wenn Skills von Hand zuverlässig laufen
+([mehr dazu](docs/automatisierungen.md)).
 
-Dahinter stehen fünf Prinzipien: Die KI kennt das Wissen, das auch Menschen haben, weil alles Wichtige aufgeschrieben ist.
-Sie kennt die Abläufe und führt sie über Skills aus. Sie arbeitet in denselben Tools wie die Menschen. Sie hält sich an
-klare Regeln für Rechte und Freigaben. Und neue Erkenntnisse fließen über die Lernschleife zurück ins System. Am Anfang
-prüft dabei ein Mensch jede Verbesserung, automatisch läuft das erst später.
-
-## So fängst du an
-
-1. **Mit deiner KI durch das Setup:** Lade dieses Repository als ZIP herunter (oben auf dieser Seite „Code“ › „Download
-   ZIP“), lade es in einem normalen Chat deiner KI hoch und füg den [Start-Prompt](START-PROMPT.md) ein. Die KI führt dich
-   Schritt für Schritt durch Agent, erste Skills und erstes Wissen. Der eigentliche Agent entsteht separat auf deiner
-   Plattform; das ZIP lädst du nie in den Agenten.
-2. **Selbst Schritt für Schritt:** [Schritt 1: Agent einrichten](anleitung/schritt-1-agent-einrichten.md),
-   [Schritt 2: Erste Skills](anleitung/schritt-2-erste-skills.md), [Schritt 3: Wissen eintragen](anleitung/schritt-3-wissen-eintragen.md).
-   Hast du schon einen Agenten: [Wissensbasis nachrüsten](anleitung/update-wissensbasis-nachruesten.md).
-3. **In die echte Abteilung bringen:** [Vorgehen](VORGEHEN.md) mit Rollen, Wissensbasis, Skills-Workshop und Lernschleife.
-
-**Was deine Plattform können muss:** einen Agenten mit eigenen Anweisungen, den das ganze Team nutzt; Wissensdateien, die
-du beim Agenten hochlädst oder über einen verbundenen Ordner bereitstellst; Skills, die der Agent bei Bedarf lädt; und
-Integrationen zu euren Systemen. Das können zum Beispiel [Langdock](tools/langdock.md), [Claude](tools/claude.md),
-[ChatGPT](tools/chatgpt.md) und [Microsoft Copilot](tools/copilot.md). Die Menüpunkte heißen je Plattform anders, das
-Prinzip bleibt gleich.
-
-## Wo du anfängst
-
-Ein junges, KI-natives Unternehmen kann sich schnell umbauen. Ein gewachsenes Unternehmen nicht. Deshalb baust du das
-Betriebssystem am besten nicht für die ganze Firma auf einmal, sondern Bereich für Bereich. In einer Abteilung kommen
-Wissen, Regeln und Verantwortung ganz natürlich zusammen. Jede Person behält daneben ihr eigenes Wissen und ihre eigenen
-Skills. Ein übergreifender Agent, der die Bereiche zusammen steuert, ist der Schritt danach.
-
-![Je Abteilung ein eigenes Betriebssystem, darunter die persönlichen Systeme der Mitarbeitenden](bilder/os-je-bereich.png)
-
-### Wann eine Abteilung bereit ist
-
-Eine Abteilung ist ein guter Start, wenn möglichst viele dieser Punkte zutreffen:
-
-- Das Team arbeitet schon selbstverständlich mit KI.
-- Die Leitung will den Pilot und unterstützt ihn.
-- Das Wissen der Abteilung ist aufgeschrieben und für KI erreichbar.
-- Die Abteilung arbeitet mit Cloud-Systemen, die sich anbinden lassen (über Schnittstellen wie APIs oder MCP-Server).
-- Die Abläufe sind klar, am besten aufgeschrieben.
-- Mehrere Personen haben dieselbe Rolle. Dann lohnt sich jeder Skill mehrfach.
-
-Nicht alles muss am Anfang stehen. Wie du prüfst und entscheidest, steht im [Vorgehen](VORGEHEN.md), Schritt 1.
-
-### Die acht Stufen der KI-Nutzung
-
-Je höher die Stufe, desto mehr Arbeit übernimmt die KI selbst. Auf den unteren Stufen fragst du und die KI antwortet.
-Weiter oben arbeitet sie mit deinem Wissen, nach deinen Anleitungen und in deinen Werkzeugen. Ganz oben starten Aufgaben von
-selbst, ganze Abläufe laufen durch, und das System lernt dazu.
-
-![Die acht Stufen der KI-Nutzung](bilder/stufen-der-ki-nutzung.png)
+![Die Bausteine: Agent, Skills, Kontext, Tools, Regeln, Automatisierungen, Lernschleife](docs/bilder/bausteine.png)
 
 ## Was hier liegt
 
-| Ordner | Inhalt |
-| --- | --- |
-| [START-PROMPT.md](START-PROMPT.md) | der Prompt, mit dem dich deine KI durch das Setup führt |
-| [anleitung/](anleitung/) | die drei Schritte des Setups, das Nachrüsten der Wissensbasis, Technik-Test und Testfälle |
-| [1-agent/](1-agent/README.md) bis [5-automatisierungen/](5-automatisierungen/README.md) | je Baustein: was er ist und seine Vorlagen |
-| [tools/](tools/README.md) | je Plattform: so bindest du jeden Baustein dort an, mit Klickwegen und Grenzen |
-| [VORGEHEN.md](VORGEHEN.md) | der Weg in die echte Abteilung, in drei Phasen |
-| [bilder/](bilder/) | die Grafiken |
+| Ordner | Wofür | Wer liest es |
+| --- | --- | --- |
+| [START-PROMPT.md](START-PROMPT.md) | der Prompt, mit dem die KI dich durch das Setup führt | du, dann die KI |
+| [anleitung/](anleitung/) | die drei Schritte des Setups und der Technik-Test | die KI im Setup (und du, wenn du nachlesen willst) |
+| [1-agent/](1-agent/README.md), [2-skills/](2-skills/README.md), [3-wissensbasis/](3-wissensbasis/README.md), [4-governance/](4-governance/README.md), [5-lernschleife/](5-lernschleife/README.md) | die Vorlagen, die die KI mit dir ausfüllt | die KI im Setup, danach dein Agent |
+| [tools/](tools/README.md) | je Plattform: einrichten, Integrationen verbinden, abschalten, Grenzen | die KI im Setup und du |
+| [docs/](docs/README.md) | für Menschen: Weg in die Abteilung mit Rollen und Workshop, Grafiken, ein Beispiel-Wissensordner, Nachrüsten | du, wenn du es brauchst |
 
-Die Vorlagen stammen aus dem DepartmentOS-Kurs von AI FIRST. Stellen mit ✏️ füllst du
-selbst aus, Lücken stehen als [OFFEN].
+Die Vorlagen stammen aus dem DepartmentOS-Kurs von AI FIRST. Stellen mit ✏️ füllst du selbst aus (oder die KI mit dir),
+Lücken stehen als [OFFEN].
 
 Lizenz: siehe [LICENSE.md](LICENSE.md).

@@ -53,7 +53,7 @@ So richtest du es ein: Leg das Feedback-Log als Tabelle an, zum Beispiel in Goog
 
 Die Lernschleife richtest du schon jetzt ein, damit sie ab dem ersten Skill mitläuft. Wie du einen Skill anlegst und anhängst, zeigt das Langdock-Beispiel in 2.5.
 
-**Vorlagen:** [„Feedback-Skill“](../2-skills/feedback-skill.md) und [„Feedback-Log“](../2-skills/feedback-log.csv).
+**Vorlagen:** [„Feedback-Skill“](../5-lernschleife/feedback-skill.md) und [„Feedback-Log“](../5-lernschleife/feedback-log.csv).
 
 ### 2.5 · Skills anlegen
 
@@ -70,13 +70,13 @@ Jede wiederkehrende Aufgabe der Abteilung wird ein Skill. Alle Skills haben dies
 
 Welche Skills sich lohnen und wie du sie baust und testest, steht in schritt-2-erste-skills.
 
-Beispiel Langdock: „Plugins“ → „Skill erstellen“ → Name, Beschreibung und Anweisungen in die drei Felder. Dann beim Agenten unter „Skills“ anhängen. Ein neuer Skill hängt nicht von selbst am Agenten.
+Beispiel Langdock: „Skills“ in der Seitenleiste → „Skill hinzufügen“ → „Skill-Anweisungen schreiben“ → Name, Beschreibung und Anweisungen in die drei Felder (Stand 24.11.2026, siehe [tools/langdock.md](../tools/langdock.md)). Dann beim Agenten unter „Skills“ anhängen. Ein neuer Skill hängt nicht von selbst am Agenten.
 
 **Vorlage:** [„Skill-Vorlage“](../2-skills/skill-vorlage.md).
 
 ### 2.6 · Wissensbasis einrichten (Kontext-Layer)
 
-Die Wissensbasis ist alles, was der Agent wissen soll. Sie liegt im Wissensordner: Textdateien und Tabellen, dazu eine Tabelle, die dem Agenten den Weg zeigt. Das nennen wir Kontext-Layer. So sieht das aus: [Muster-Ordner](../3-wissensbasis/muster/) (dasselbe als [Ordner in Google Drive](https://drive.google.com/drive/folders/1f30kvVALCgdoMthwvVHAHBUzWxogTQ_f)). Der Ordner zeigt nur die Struktur am Beispiel Vertrieb. Firmen, Gespräche und Inhalte sind erfunden, Preise sind Platzhalter. Anleitung, Vorlagen und Skills stehen in diesem Repository. Google Drive ist nur das Beispiel. Der Aufbau gilt genauso für SharePoint, OneDrive oder einen anderen Ablageort. Entscheidend ist, dass dein Agent dort lesen und schreiben kann. Das prüfst du im Technik-Test.
+Die Wissensbasis ist alles, was der Agent wissen soll. Sie liegt im Wissensordner: Textdateien und Tabellen, dazu eine Tabelle, die dem Agenten den Weg zeigt. Das nennen wir Kontext-Layer. So sieht das aus: [Muster-Ordner](../docs/beispiel-wissensordner/) (dasselbe als [Ordner in Google Drive](https://drive.google.com/drive/folders/1f30kvVALCgdoMthwvVHAHBUzWxogTQ_f)). Der Ordner zeigt nur die Struktur am Beispiel Vertrieb. Firmen, Gespräche und Inhalte sind erfunden, Preise sind Platzhalter. Anleitung, Vorlagen und Skills stehen in diesem Repository. Google Drive ist nur das Beispiel. Der Aufbau gilt genauso für SharePoint, OneDrive oder einen anderen Ablageort. Entscheidend ist, dass dein Agent dort lesen und schreiben kann. Das prüfst du im Technik-Test.
 
 | Ordner oder Datei | Was es ist |
 | --- | --- |
@@ -113,5 +113,5 @@ Auf anderen Plattformen und mit anderen Ablageorten ist das Prinzip gleich: Der 
 
 **Vorlagen:** [Vorlagen der Wissensbasis](../3-wissensbasis/wissensbasis-vorlagen.md) (Kontext-Index, Kontext-Log, Kontextdatei) und die beiden Kontext-Skills [kontext-einpflegen](../3-wissensbasis/kontext-einpflegen.md) und [kontext-pflege](../3-wissensbasis/kontext-pflege.md).
 
-> Hast du schon einen Agenten: siehe update-wissensbasis-nachruesten.md.
+> Hast du schon einen Agenten: siehe [Wissensbasis nachrüsten](../docs/nachruesten/wissensbasis-nachruesten.md).
 

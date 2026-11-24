@@ -13,9 +13,10 @@ Kontext-Layer. Vier Bausteine reichen:
 - **Zwei Skills:** kontext-einpflegen trägt neues Wissen nach Freigabe ein, kontext-pflege prüft, was veraltet ist.
 
 Zehn aktuelle Dokumente bringen mehr als zweihundert alte. In die Wissensbasis kommt nur, was eure Skills wirklich
-brauchen, meist 5 bis 12 Dateien.
+brauchen, meist 5 bis 12 Dateien. Wie ein fertiger Wissensordner aussieht, zeigt das
+[Beispiel](../docs/beispiel-wissensordner/) (nur zum Anschauen, nicht in den Agenten laden).
 
-![Der Agent findet Wissen über Index und Skill](../bilder/wissen-ueber-index-und-skill.png)
+![Der Agent findet Wissen über Index und Skill](../docs/bilder/wissen-ueber-index-und-skill.png)
 
 ## Vorlagen
 
@@ -25,13 +26,11 @@ brauchen, meist 5 bis 12 Dateien.
 | [wissensbasis-vorlagen.md](wissensbasis-vorlagen.md) | Kopfzeilen aller Tabellen und Aufbau einer Kontextdatei, falls du sie selbst anlegst |
 | [kontext-einpflegen.md](kontext-einpflegen.md), [kontext-pflege.md](kontext-pflege.md) | die beiden Kontext-Skills |
 | [start-prompt-wissensbasis.md](start-prompt-wissensbasis.md) | Prompt: richtet die Wissensbasis gemeinsam mit dem Agenten ein |
-| [update-prompt.md](update-prompt.md) | Prompt: rüstet bestehende Anweisungen auf den Kontext-Layer nach |
 | [prompts/](prompts/) | W1 bis W5: Themen festlegen, Bestand prüfen, Dokument aufbereiten, aus Mails und Tickets zusammenziehen, im Interview aufschreiben |
-| [muster/](muster/) | ein ausgefüllter Wissensordner am Beispiel Vertrieb. Firmen, Gespräche und Inhalte sind erfunden, Preise sind Platzhalter |
 
 ## So setzt du sie auf
 
 [Schritt 1](../anleitung/schritt-1-agent-einrichten.md), Abschnitt 2.6, dann
 [Schritt 3: Wissen eintragen](../anleitung/schritt-3-wissen-eintragen.md). Hast du schon einen Agenten:
-[Wissensbasis nachrüsten](../anleitung/update-wissensbasis-nachruesten.md). Wie das auf deiner Plattform heißt:
+[Wissensbasis nachrüsten](../docs/nachruesten/wissensbasis-nachruesten.md). Wie das auf deiner Plattform heißt:
 [tools/](../tools/README.md), Abschnitt „Wissensbasis“.

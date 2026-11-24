@@ -11,4 +11,4 @@ Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Dann
 
 Vorlagen für einzelne Automatisierungen gibt es hier noch nicht. Wie Zeitpläne, Auslöser und Freigabeschritte auf deiner
 Plattform heißen: [tools/](../tools/README.md), Abschnitt „Automatisierungen“. Wo das im Vorgehen kommt:
-[Vorgehen](../VORGEHEN.md), Schritt 8.
+[Vorgehen](vorgehen.md), Schritt 8.
