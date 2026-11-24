@@ -121,6 +121,14 @@ So im Test am 18.11.2026 durchgespielt (deutsche Oberfläche):
   ([Doku](https://docs.langdock.com/en/using-langdock/guides/integrations/using-integrations)). Im normalen Chat hast du nur
   Integrationen, die die Person mit „@“ hinzufügt oder die an einem aktiven Skill hängen
   ([Chat](https://docs.langdock.com/en/using-langdock/chat/tools/actions-in-chat), [Skills](https://docs.langdock.com/en/using-langdock/skills/skills-integrations)).
+- **Mit wessen Verbindung du arbeitest:** Verbindungen gehören der Person und lassen sich nicht teilen. Im Agenten nutzt
+  jede Person, die gerade schreibt, ihr eigenes Konto; hat sie keins, wird sie aufgefordert, sich zu verbinden. Ausnahme: Am
+  Agenten ist eine „preselected connection“ gesetzt, dann handeln alle mit diesem Konto
+  ([Verbindungen](https://docs.langdock.com/en/using-langdock/integrations/connections),
+  [Agent](https://docs.langdock.com/en/using-langdock/agents/configuration)). Ordner-Wissen prüft Langdock je Person mit
+  ihrer eigenen Verbindung; was sie im Quellsystem nicht lesen darf, findet der Agent für sie nicht. Der Abgleich läuft über
+  die Verbindung der Person, die den Ordner angehängt hat; verlässt sie den Workspace, hört er auf
+  ([Ordner-Abgleich](https://docs.langdock.com/en/using-langdock/guides/integrations/folder-sync)).
 - **Wo die Person nachschaut:** Ihre eigenen Verbindungen unter „Plugins“ ([Doku](https://docs.langdock.com/en/using-langdock/integrations/connections)),
   im Chat mit „@“ die Liste „Integrations“, am Agenten die Zeile „Integrations“. Was im Workspace an oder aus ist, sieht nur der
   Admin: Workspace settings › Integrations › Integration wählen › „Scopes and Action Access“ › „Action view“

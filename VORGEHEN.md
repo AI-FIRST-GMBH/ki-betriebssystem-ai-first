@@ -31,10 +31,10 @@ Fachwörter sind beim ersten Mal erklärt. Alle auf einen Blick: [Begriffe](1-ko
    mit Vertrag zur Auftragsverarbeitung (ein Datenschutz-Vertrag mit dem Anbieter), und eure Daten dürfen nicht zum
    Trainieren der KI genutzt werden.
 3. Füll den [Anbieter-Check](4-vorlagen/regeln/anbieter-check.md) aus. Das ist ein Fragebogen zum Anbieter, zum Beispiel
-   wo eure Daten liegen und wie lange sie gespeichert werden. Bei den ersten drei Fragen hilft dir der Assistent in
-   Schritt 3.
-4. Gib den Anbieter-Check eurem Datenschutz und dem Betriebsrat, sobald alle Fragen beantwortet sind (spätestens nach
-   Schritt 3).
+   wo eure Daten liegen und wie lange sie gespeichert werden. Der Assistent fragt im Gespräch nicht danach; das klärst du
+   hier.
+4. Gib den Anbieter-Check eurem Datenschutz und dem Betriebsrat, sobald alle Fragen beantwortet sind. Die Einrichtung muss
+   darauf nicht warten, sie läuft bis dahin mit erfundenen Beispielen.
 
 Arbeitet ihr nicht im Chat eines KI-Tools, sondern mit einer KI, die direkt mit Dateien arbeitet (zum Beispiel Claude Code),
 in einem Repository (ein Ordner, der jede Änderung festhält, zum Beispiel auf GitHub; nur für Technik-Teams)? Dann nimm als
@@ -60,19 +60,21 @@ Skill ist eine Anleitung, die die KI befolgt.
 4. Stell den Skill erst nur für dich bereit, wo dein Tool das kann. Gilt in deinem Tool alles sofort für alle (das ist bei
    Skills so, die der Owner in Claude bereitstellt), sag es dem Team vorher.
 
-**Fertig, wenn:** der Assistent auf den Satz „Richte unser KI-Betriebssystem ein“ dein Tool nennt, eine Liste eurer
-Programme zeigt und fragt, ob sie vollständig ist.
+**Fertig, wenn:** der Assistent auf den Satz „Richte unser KI-Betriebssystem ein“ dein Tool und den Arbeitsort nennt, die
+Programme zeigt, die er über dein Konto erreicht, und fragt, welche davon das Team mit ihm nutzen soll.
 
 ## Schritt 3: Das Einrichtungs-Gespräch führen
 **Wer:** du. In der Mitte kommt kurz der Admin dazu. Für deine Antworten musst du die Firma kennen, nicht die Technik.
 
 1. Schreib dem Assistenten: „Richte unser KI-Betriebssystem ein.“
-2. Beantworte seine Fragen. Er geht die Schritte 0 bis 10 durch: euer Tool und eure Programme, Datenschutz, den Grundtext
-   für die KI, euer Firmenwissen, Regeln, deine persönlichen Wünsche, den ersten Bereich, die erste Aufgabe für die KI,
-   das Lernen aus Korrekturen, auf Wunsch eine Aufgabe, die von selbst läuft, und eine Übersicht am Ende.
+2. Beantworte seine Fragen. Er geht zehn Schritte durch: wo ihr arbeitet und welche Programme der Agent nutzt, eure Firma,
+   euer Firmenwissen, den Grundtext für die KI, eine Liste der Schalter für den Admin, den ersten Bereich, die erste Aufgabe
+   für die KI, deine persönlichen Wünsche (nur wo sie in eurem Tool wirken), das Lernen aus Korrekturen und eine Übersicht
+   am Ende. Nach Verantwortlichen, Freigaben oder Datenschutz fragt er nicht; das klärt ihr in den Schritten 1, 4 und 5
+   auf dieser Seite.
 3. Kopier jeden Text, den er dir gibt, in ein Dokument.
-4. **Bei Punkt 4 von 10 im Gespräch hältst du an.** Jetzt schaltet der Admin die gefährlichen Funktionen ab (Schritt 4 auf
-   dieser Seite). Erst wenn die Bildschirmfotos davon im Chat sind, geht das Gespräch weiter.
+4. **Bei Punkt 5 von 10 gibt er dir die Liste der Schalter** für den Admin (Schritt 4 auf dieser Seite). Das Gespräch geht
+   weiter. Bis die Schalter stehen, verbindet ihr keine Programme, die schreiben oder senden können.
 5. Tipps fürs Gespräch, Pausen und das Weitermachen in einem neuen Chat stehen auf der Startseite
    [KI-Betriebssystem einrichten](0-start-hier/README.md), Abschnitte „Im Gespräch“ und „Unterwegs“.
 
@@ -89,7 +91,7 @@ Plan ein bis zwei Stunden ein (so im Test mit Langdock).
 Beleg aus dem Gespräch), was offen ist und wer es klärt (❌), und welcher Text wohin gehört.
 
 ## Schritt 4: Gefährliche Funktionen abschalten
-**Wer:** der Admin, während du im Gespräch bei Punkt 4 von 10 bist.
+**Wer:** der Admin, sobald du ihm die Liste aus dem Gespräch gegeben hast (Punkt 5 von 10).
 
 Die KI soll nie selbst Mails verschicken, Dateien löschen oder etwas veröffentlichen. Das regelt nicht nur ein Text,
 sondern ein Schalter im Tool. Bis diese Schalter stehen, darf die KI in euren Programmen nur lesen, und ihr hängt keine
@@ -102,7 +104,6 @@ weiteren Verbindungen und Skills an.
 3. Der Admin macht von den Einstellungen jedes verbundenen Programms ein Bildschirmfoto.
 4. Testet die Schalter nur mit den harmlosen Proben aus Teil 4 der Checkliste. **Nie mit echtem Senden, Löschen oder
    Teilen.**
-5. Füg die Bildschirmfotos in den Chat mit dem Assistenten ein und schreib: „Die Schalter sind umgelegt.“
 
 **Fertig, wenn:** es für jedes verbundene Programm ein Bildschirmfoto gibt und die harmlosen Proben bestanden sind.
 
@@ -135,9 +136,10 @@ Abschnitt „Wo kommt was hin?“. Geh in dieser Reihenfolge vor:
 5. Leg das Logbuch an: eine eigene Liste, in der die KI festhält, was sie getan hat. Es gehört nicht zum Firmenwissen. Die
    KI darf dort nur neue Einträge anlegen, nichts ändern und nichts löschen. Ob und wie das geht, steht auf deiner
    Tool-Seite in der Zeile „Logbuch“.
-6. Sobald eure ausgefüllten Texte liegen, nimm aus dem Wissen der KI alles heraus, was du für die Einrichtung
-   heruntergeladen hast: die Ordner „1-konzept“, „2-werkzeuge“, „3-skills“ und „4-vorlagen“. Sonst findet die KI die leere
-   Vorlage statt eures echten Texts. Die Skills, die du in Punkt 3 bereitgestellt hast, bleiben.
+6. Sobald eure ausgefüllten Texte liegen, nimm den Einrichtungs-Skill wieder vom Assistenten ab und aus dem Wissen der KI
+   alles heraus, was du für die Einrichtung heruntergeladen hast (die Ordner „1-konzept“, „2-werkzeuge“, „3-skills“ und
+   „4-vorlagen“). Sonst findet die KI die leere Vorlage statt eures echten Texts. Die Skills, die du in Punkt 3
+   bereitgestellt hast, bleiben.
 
 **Starten.**
 1. Öffne einen neuen Chat und stell eine der Testfragen zum ersten Bereich, die der Assistent dir in Schritt 3 gegeben
@@ -152,9 +154,9 @@ Abschnitt „Wo kommt was hin?“. Geh in dieser Reihenfolge vor:
    Fragen noch einmal und siehst, ob es besser geworden ist.
 5. Gib die KI mit ihren Skills zuerst nur zwei, drei Kollegen. Wirkt eine Einstellung in deinem Tool sofort für alle (das
    ist bei der Anweisung für alle in Claude so), sag es dem ganzen Team vorher.
-6. Jede dieser Personen richtet ihre persönliche Anweisung ein. Dafür schreibt sie dem Einrichtungs-Assistenten: „Richte
-   unser KI-Betriebssystem ein. Ich bin eine einzelne Person im Team, für die schon alles steht.“ Dann fragt er nur nach
-   ihren persönlichen Wünschen und wie Korrekturen eingeordnet werden, und zeigt am Ende eine Übersicht.
+6. Wo die persönliche Anweisung in eurem Tool wirkt, richtet jede dieser Personen ihre ein. Dafür schreibt sie dem
+   Einrichtungs-Assistenten: „Richte unser KI-Betriebssystem ein. Ich bin eine einzelne Person im Team, für die schon alles
+   steht.“ Dann fragt er nur nach ihren persönlichen Wünschen und zeigt am Ende eine Übersicht.
 7. Wirkt die persönliche Anweisung in eurem gemeinsamen Assistenten nicht, schau auf deiner Tool-Seite in die Zeile
    „Persönliche Anweisung“. Dort steht, was stattdessen gilt.
 
