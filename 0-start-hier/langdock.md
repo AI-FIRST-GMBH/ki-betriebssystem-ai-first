@@ -65,7 +65,7 @@ In Langdock heißt ein Assistent „Agent“. Er bekommt eine feste Anweisung un
    Rechtecke). Klick darauf. Damit kopierst du diesen Text:
    ```
    Rolle: Du hilfst einer KI-Verantwortlichen, in ihrer Firma ein KI-Betriebssystem aufzubauen.
-   Ziel: Ein Grundgerüst aus Kern-Anweisung, persönlicher Anweisung, Regeln, Wissensbasis, erstem Skill und Lernschleife.
+   Ziel: Ein Grundgerüst aus Wissensbasis, Kern-Anweisung, Sperren, erstem Bereich, erstem Skill und Lernschleife.
    Vorgehen: Nutze dafür den Skill „betriebssystem-einrichten“ und seine Dateien.
    Grenzen: Nichts senden, löschen oder teilen. Keine echten Kunden- oder Personendaten.
    Form: Deutsch, Du-Form, kurze Schritte.
@@ -88,10 +88,11 @@ beschrieben), lade die Datei einmal neu hoch und mach hier mit Punkt 8 weiter.
 1. Klick rechts oben auf **Agent verwenden**. Der Chat öffnet sich in einem neuen Tab (oben im Browser erscheint ein
    weiterer Reiter).
 2. Schreib: **Richte unser KI-Betriebssystem ein.**
-3. Nach höchstens einer Minute antwortet er. Er sagt, dass ihr Langdock nutzt, zeigt eine Liste eurer Programme und
-   fragt, ob sie vollständig ist. Dann hat alles geklappt.
-4. Fehlt in der Liste etwas oder ist sie leer, schreib ihm, welche Programme ihr nutzt. Zum Beispiel: „Wir nutzen Outlook,
-   Teams und SharePoint.“
+3. Nach höchstens einer Minute antwortet er. Er sagt, dass ihr Langdock in diesem Agenten nutzt und dass er mit deinem Konto
+   arbeitet. Er zeigt die Programme, die er darüber erreicht, und fragt, welche davon das Team mit ihm nutzen soll. Dann hat
+   alles geklappt.
+4. Fehlt in der Liste etwas oder ist sie leer, schreib ihm, welche Programme das Team nutzt. Zum Beispiel: „Wir nutzen
+   Outlook, Teams und SharePoint.“
 5. Beantworte danach seine Fragen in ganz normalen Sätzen.
 
 Antwortet er ganz allgemein und fragt nicht nach euren Programmen, fehlt der Skill. Mach dann Schritt 3 ab Punkt 8 noch

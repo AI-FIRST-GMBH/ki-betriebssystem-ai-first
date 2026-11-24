@@ -42,16 +42,14 @@ Bei Claude Code sind die Schritte 1 bis 3 anders, siehe dort.
 - **Nimm am Anfang nur erfundene Beispiele,** keine echten Namen von Kunden oder Kollegen. Der Assistent erinnert dich daran.
 
 ## Unterwegs: Schalter und Pausen
-**Schalter umlegen.** Mitten im Gespräch (bei Punkt 4 von 10 seiner Anleitung) gibt dir der Assistent eine Liste, was in
-eurem KI-Tool abgeschaltet werden muss. Damit kann die KI später nie selbst Mails verschicken oder Dateien löschen. Was der
-Admin dabei genau tut, steht in der [Beschreibung des ganzen Wegs](../VORGEHEN.md), Schritt 4.
+**Schalter umlegen.** Bei Punkt 5 von 10 seiner Anleitung gibt dir der Assistent eine Liste, was in eurem KI-Tool
+abgeschaltet werden muss. Damit kann die KI später nie selbst Mails verschicken oder Dateien löschen. Was der Admin dabei
+genau tut, steht in der [Beschreibung des ganzen Wegs](../VORGEHEN.md), Schritt 4.
 - Die meisten Schalter darf nur umlegen, wer das Tool in eurer Firma verwaltet (der Admin). Bist du das nicht, schick ihm
-  die Liste und lass dir danach ein Bildschirmfoto der Einstellungen schicken.
+  die Liste.
+- Das Gespräch geht danach einfach weiter. Bis die Schalter stehen, verbindet ihr keine Programme, die schreiben oder
+  senden können.
 - Getestet werden die Schalter nur mit den harmlosen Proben, die der Assistent nennt, nie mit echtem Senden, Löschen oder Teilen.
-- Füg das Bild in den Chat ein und schreib: „Die Schalter sind umgelegt.“ Erst dann geht es weiter.
-- Der Assistent wartet an dieser Stelle auf dich. Macht er trotzdem gleich mit der nächsten Frage weiter, schreib: „Halt,
-  erst die Schalter.“
-- Braucht der Admin länger, mach hier eine Pause (siehe unten).
 
 **Pause.** Zweimal bietet dir der Assistent eine Pause an. Du kannst aber jederzeit aufhören:
 1. Schreib: „Gib mir eine Übersicht zum Weitermachen.“
