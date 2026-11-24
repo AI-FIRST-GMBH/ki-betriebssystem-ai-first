@@ -41,7 +41,7 @@ Laufumgebung (harness): „Microsoft Copilot“ (neu, mit Skills) oder „Standa
 Nimm den Agent Builder, wenn das Team ohne Schreiben auskommt: Dann trägt der Besitzer alles selbst ein (siehe „Was
 hier nicht geht“). Nimm Copilot Studio, wenn der Agent Feedback-Log, kontext-log und kontext-index selbst pflegen soll.
 
-## Vorher klären (Admin und Lizenz)
+## Vorher klären (Admin)
 
 - **Agent Builder:** Die IT muss dir Agenten erlauben (siehe Governance). Für SharePoint-Wissen, Mails und Teams
   brauchst du eine Copilot-Lizenz. Skills gehen schon mit Copilot Chat ohne Zusatzlizenz
@@ -154,6 +154,45 @@ Kürzen, was weggefallen ist.
   Work IQ“ und nur lesend. In Copilot Studio gibt es dafür Connectoren, etwa Office 365 Outlook zum Senden von Mails.
   Senden ist laut Ampel nie ohne Freigabe; sperr es nach Governance.
 
+## Governance
+
+Das stellt die IT ein, nicht die einzelne Person: im Microsoft 365 Admin Center und, sobald Copilot Studio oder Power
+Automate im Spiel sind, im Power Platform Admin Center. Die Ampel aus dem
+[Governance-Handbuch](../4-governance/vorlage-governance-handbuch.md) steht kurz in den Anweisungen des Agenten; das Handbuch liegt
+für Menschen zusätzlich in der Bibliothek.
+
+- **Rot (nie) in Copilot Studio und Power Automate:** Power Platform Admin Center › **Security** › **Data and privacy** ›
+  **Data policy** › Richtlinie › **Edit policy** › Connector › **Configure connectors** › **Connector actions**. Dort je
+  Connector die Aktionen einzeln sperren, z. B. Mail senden, Element oder Datei löschen, Teilen. Für Aktionen, die der
+  Anbieter später ergänzt, die Standard-Einstellung auf „Block“ setzen. Das darf nur ein System Administrator der Power
+  Platform. Die Sperre gilt nicht für eigene Connectoren. Auslöser lassen sich bisher nur per PowerShell sperren
+  ([Aktionen sperren](https://learn.microsoft.com/en-us/power-platform/admin/connector-action-control)). Auch Auslöser für
+  selbst laufende Agenten kann die IT in der Data Policy verbieten
+  ([Auslöser](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about)).
+- **Agent Builder:** Diese Agenten haben keine Aktionen, also nichts zu sperren.
+- **Wer Agenten nutzt und teilt:** Microsoft 365 Admin Center › **Agents** › **Settings**: **User access** (wer Agenten
+  nutzen darf), **Sharing** (wer mit der ganzen Firma teilen darf; Teilen mit einzelnen Personen bleibt immer möglich),
+  **Agent and plugin access** (nur Agenten von Microsoft und aus der eigenen Firma)
+  ([Agenten-Einstellungen](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings)). Agenten bauen
+  lässt sich nicht getrennt abschalten, solange Agenten an sind.
+- **Hochgeladene Dateien:** Jeder, der einen Agenten nutzen darf, bekommt Antworten aus dessen hochgeladenen Dateien.
+  Vertrauliches deshalb nur in SharePoint mit Rechten, nie hochladen.
+- **Gedächtnis:** Es ist standardmäßig an. Die Teamregel (an oder aus) setzt der Tenant-Admin über den Schalter „Enhanced
+  personalization“ (per Microsoft Graph); ist er aus, kann die Person Gedächtnis und persönliche Anweisung nicht
+  einschalten. Sonst schaltet jede Person selbst unter **Settings** › **Personalization**. Der Admin kann nicht festlegen,
+  was ins Gedächtnis kommt, und Aufbewahrungs-Richtlinien aus Purview gelten dafür nicht
+  ([Personalisierung verwalten](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-personalization-memory)).
+  Zum Testen Gedächtnis aus.
+- **Websuche:** Abschalten über die Richtlinie „Allow web search in Copilot“ im Cloud Policy Service für Microsoft 365
+  ([Websuche](https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-public-web-access)).
+- **Datenschutz:** Copilot hält laut Microsoft die DSGVO und die EU-Datengrenze (EU Data Boundary) ein. Prompts, Antworten
+  und Daten aus Microsoft 365 trainieren keine Grundmodelle. Ausnahme: Modelle von Anthropic sind derzeit von der
+  EU-Datengrenze ausgenommen; ob sie genutzt werden, entscheidet der Admin
+  ([Datenschutz Copilot](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)). Bei der
+  Websuche schickt Copilot eine kurze Suchanfrage an Bing. Dafür gelten weder der Vertrag zur Auftragsverarbeitung (DPA)
+  noch die EU-Datengrenze; Microsoft ist dafür selbst Verantwortlicher. Hochgeladene Dateien eines Agenten liegen in der
+  Standard-Region des Tenants. Keine Rechtsberatung: Klärt Vertrag, Datenort und Modelle mit Datenschutz und IT.
+
 ## Skills
 
 - **Agent Builder:** Skill-Ordner aus der [Skill-Vorlage](../2-skills/vorlage-skill.md) als `.zip` packen (`SKILL.md`
@@ -194,46 +233,7 @@ Kürzen, was weggefallen ist.
   zusätzlich mit den genauen Dateinamen in die Anweisung des Agenten (Feld **Instructions**); er zählt zu den 8.000
   Zeichen. Microsoft rät ohnehin, Wissensquellen in der Anweisung beim Namen zu nennen.
 
-## Governance
-
-Das stellt die IT ein, nicht die einzelne Person: im Microsoft 365 Admin Center und, sobald Copilot Studio oder Power
-Automate im Spiel sind, im Power Platform Admin Center. Die Ampel aus dem
-[Governance-Handbuch](../4-governance/vorlage-governance-handbuch.md) steht kurz in den Anweisungen des Agenten; das Handbuch liegt
-für Menschen zusätzlich in der Bibliothek.
-
-- **Rot (nie) in Copilot Studio und Power Automate:** Power Platform Admin Center › **Security** › **Data and privacy** ›
-  **Data policy** › Richtlinie › **Edit policy** › Connector › **Configure connectors** › **Connector actions**. Dort je
-  Connector die Aktionen einzeln sperren, z. B. Mail senden, Element oder Datei löschen, Teilen. Für Aktionen, die der
-  Anbieter später ergänzt, die Standard-Einstellung auf „Block“ setzen. Das darf nur ein System Administrator der Power
-  Platform. Die Sperre gilt nicht für eigene Connectoren. Auslöser lassen sich bisher nur per PowerShell sperren
-  ([Aktionen sperren](https://learn.microsoft.com/en-us/power-platform/admin/connector-action-control)). Auch Auslöser für
-  selbst laufende Agenten kann die IT in der Data Policy verbieten
-  ([Auslöser](https://learn.microsoft.com/en-us/microsoft-copilot-studio/authoring-triggers-about)).
-- **Agent Builder:** Diese Agenten haben keine Aktionen, also nichts zu sperren.
-- **Wer Agenten nutzt und teilt:** Microsoft 365 Admin Center › **Agents** › **Settings**: **User access** (wer Agenten
-  nutzen darf), **Sharing** (wer mit der ganzen Firma teilen darf; Teilen mit einzelnen Personen bleibt immer möglich),
-  **Agent and plugin access** (nur Agenten von Microsoft und aus der eigenen Firma)
-  ([Agenten-Einstellungen](https://learn.microsoft.com/en-us/microsoft-365/admin/manage/agent-settings)). Agenten bauen
-  lässt sich nicht getrennt abschalten, solange Agenten an sind.
-- **Hochgeladene Dateien:** Jeder, der einen Agenten nutzen darf, bekommt Antworten aus dessen hochgeladenen Dateien.
-  Vertrauliches deshalb nur in SharePoint mit Rechten, nie hochladen.
-- **Gedächtnis:** Es ist standardmäßig an. Die Teamregel (an oder aus) setzt der Tenant-Admin über den Schalter „Enhanced
-  personalization“ (per Microsoft Graph); ist er aus, kann die Person Gedächtnis und persönliche Anweisung nicht
-  einschalten. Sonst schaltet jede Person selbst unter **Settings** › **Personalization**. Der Admin kann nicht festlegen,
-  was ins Gedächtnis kommt, und Aufbewahrungs-Richtlinien aus Purview gelten dafür nicht
-  ([Personalisierung verwalten](https://learn.microsoft.com/en-us/copilot/microsoft-365/copilot-personalization-memory)).
-  Zum Testen Gedächtnis aus.
-- **Websuche:** Abschalten über die Richtlinie „Allow web search in Copilot“ im Cloud Policy Service für Microsoft 365
-  ([Websuche](https://learn.microsoft.com/en-us/copilot/microsoft-365/manage-public-web-access)).
-- **Datenschutz:** Copilot hält laut Microsoft die DSGVO und die EU-Datengrenze (EU Data Boundary) ein. Prompts, Antworten
-  und Daten aus Microsoft 365 trainieren keine Grundmodelle. Ausnahme: Modelle von Anthropic sind derzeit von der
-  EU-Datengrenze ausgenommen; ob sie genutzt werden, entscheidet der Admin
-  ([Datenschutz Copilot](https://learn.microsoft.com/en-us/copilot/microsoft-365/microsoft-365-copilot-privacy)). Bei der
-  Websuche schickt Copilot eine kurze Suchanfrage an Bing. Dafür gelten weder der Vertrag zur Auftragsverarbeitung (DPA)
-  noch die EU-Datengrenze; Microsoft ist dafür selbst Verantwortlicher. Hochgeladene Dateien eines Agenten liegen in der
-  Standard-Region des Tenants. Keine Rechtsberatung: Klärt Vertrag, Datenort und Modelle mit Datenschutz und IT.
-
-## Testen und freigeben
+## Testen
 
 - **Agent Builder:** im Agenten der Reiter **Try it**, mit **New chat** neu beginnen. **Try it** folgt denselben
   Anweisungen wie der fertige Agent, kann aber nicht alles (z. B. keine anderen Agenten per @ erwähnen).

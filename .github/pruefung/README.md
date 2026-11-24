@@ -40,6 +40,12 @@ Vorlage wortgleich. Änderst du eine Vorlage, ändere denselben Text im zugehör
 „Plugins“ › „Erstellen“ › „Skill“, Schritt 0 und die Langdock-Seite nennen die Modellwahl, und im Kopf einer Vorlage steht
 kein festes Datum.
 
+## Der Ablauf gehört der KI
+`AblaufTest` hält fest: `ablauf-fuer-die-ki.md` spricht die KI an und trägt ihre Regeln („So führst du“), der
+Start-Prompt verweist nur darauf. Der Ablauf nennt keine Plattform beim Namen, sondern je Abschnitt den Abschnitt der
+Plattform-Seite. Deshalb haben beide Plattform-Seiten dieselben Abschnitte in derselben Reihenfolge, und jeder Abschnitt,
+den der Ablauf nennt, muss es auf beiden geben.
+
 ## Schnitt nach dem Audit
 `SchnittTest` hält drei Entscheidungen vom 24.11.2026 fest: Im Text für Nutzer stehen keine Arbeitsspuren (Prüfdaten,
 Testberichte, Commits), nummerierte Schritte hat nur `ablauf-fuer-die-ki.md`, und die Plattform-Seiten sammeln offene

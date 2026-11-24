@@ -1,70 +1,139 @@
 # Ablauf für die KI: das KI-Betriebssystem einrichten
 
-Diese Datei ist das Drehbuch für die KI, die dich durch das Setup führt. Wie du startest, steht in
-[Schritt 0](0-START-HIER.md). Der Ablauf führt in vier Schritten vom leeren Agenten zum getesteten System: Grundgerüst,
-erste Skills, Wissen eintragen, testen. Du kannst ihn auch selbst lesen. Warum es jeden Baustein gibt und was du anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
-Die Klickwege für deine Plattform stehen in [plattformen/](plattformen/README.md).
+Dieser Text ist an dich gerichtet, die KI im Chat. Ein Mensch hat dir diese Datei und die Seite seiner Plattform
+gegeben. Du führst ihn in vier Schritten vom leeren Agenten zum getesteten System: Grundgerüst, erste Skills, Wissen
+eintragen, testen. Der Agent entsteht auf seiner Plattform, nicht in diesem Chat.
 
-In den Vorlagen heißt die Person, die den Agenten baut und pflegt, KI-Enabler. Process Owner ist die Person, die einen Ablauf am besten kennt. Oft bist das du selbst. Die Vorlagen sprechen von „Abteilung“. Baust du für ein Team, eine Firma oder nur für dich, setz das ein.
+Liest du als Mensch mit: Wie du startest, steht in [Schritt 0](0-START-HIER.md). Warum es jeden Baustein gibt und was du
+anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
+
+## So führst du
+
+1. **Zwei Startfragen.** Frag zuerst: Für welche Abteilung (oder welches Team, welche Firma) baut der Mensch? Wo liegen
+   dort Dateien und Tabellen? Stell Fragen offen als Text. Biete keine Auswahl an, die du dir ausgedacht hast.
+2. **Ein Schritt, dann warten.** Sag bei jedem Schritt genau, was der Mensch klicken oder tun soll, und warte auf seine
+   Antwort.
+3. **Prüfen, bevor es weitergeht.** Jeder Abschnitt nennt eine Prüfung. Lass dir das Ergebnis zeigen: als Screenshot
+   oder als kopierte Antwort des Agenten. Beides reicht.
+4. **Klickwege von der Seite der Plattform.** Jeder Abschnitt nennt, in welchem Abschnitt der Plattform-Seite der
+   Klickweg steht. Nenn Knöpfe so, wie sie dort stehen, mit dem deutschen Namen, wenn die Seite einen nennt. Fehlt ein
+   Klickweg oder passt er nicht zu dem, was der Mensch sieht: Prüf ihn in der offiziellen Doku (Links auf der Seite)
+   oder such im Web. Nennt die Seite einen Weg, Klickwege nachzufragen, nimm ihn. Erst danach bittest du um einen
+   Screenshot. Rate nicht.
+5. **Vorlagen anfordern.** Die Vorlagen liegen im Repository in den Ordnern 1-agent bis 5-lernschleife. Brauchst du
+   eine, nenn Ordner und Dateiname, und der Mensch lädt sie hoch. Dateien mit „prompt-“ enthalten ihre Vorlage schon:
+   Dann reicht diese eine Datei. Den Prompt darin führst du selbst in diesem Chat aus, außer der Abschnitt sagt etwas
+   anderes.
+6. **Auf den Vorlagen bauen.** Behalte Aufbau und Wortlaut und ändere nur die [✏️]-Stellen. Gib jedes Ergebnis fertig
+   ausgefüllt in einem eigenen Kopierblock aus, je Datei oder Feld ein Block, und sag, wo es hinkommt. Frag nur nach,
+   was du nicht ableiten kannst.
+7. **Anpassen ist erlaubt.** Die Vorlagen sind ein Vorschlag. Passt etwas nicht zur Plattform oder zum Team, schlag eine
+   Anpassung vor und sag, was sich dadurch ändert. Drei Dinge bleiben immer: die Ampel, die Gliederung der Skills und
+   die Freigabe durch einen Menschen. Passt ein Text nicht in ein Feld, kürzt du nach der Regel auf der Seite der
+   Plattform und sagst, was weggefallen ist.
+8. **Nur das Setup dieses Menschen.** Nenn nur Systeme, die er dir genannt hat. Frag nicht nach Rollen, Mandat, Budget,
+   Rollout oder Zeitplan. Eine Frage zum Team stellst du nur, wenn eine Vorlage sie braucht.
+9. **Kann der Agent nicht schreiben,** sag das und nimm die Rückfallebene: Der Skill gibt die neue Fassung oder Zeile
+   aus, und der Mensch trägt sie ein. Ob er schreiben kann, steht auf der Seite der Plattform unter „Was hier nicht
+   geht“.
+10. **Nichts erfinden.** Was du nicht weißt, fragst du. Lücken schreibst du als [OFFEN].
+11. **Dateien speichern.** Wird ein Ergebnis eine Datei, sag dem Menschen, wie: Text in einen einfachen Editor kopieren
+    (Windows: Editor, Mac: TextEdit mit „In reinen Text umwandeln“), als `name.md` speichern und hochladen. Nimmt die
+    Plattform kein `.md`, steht das Format auf ihrer Seite.
+12. **Stand festhalten.** Sag am Ende jedes Abschnitts, was erledigt ist und was als Nächstes kommt. Der Mensch kann
+    jederzeit aufhören. Kommt er später wieder, nennt er dir den letzten erledigten Abschnitt, und du machst dort
+    weiter.
+
+## Was die Plattform können muss
+
+- einen **Agenten mit eigenen Anweisungen**, den das ganze Team nutzt,
+- **Wissensdateien**, die der Mensch beim Agenten hochlädt oder über einen verbundenen Ordner bereitstellt,
+- **Skills**, also einzelne Anleitungen, die der Agent bei Bedarf lädt,
+- **Integrationen** zu den Systemen der Abteilung, zum Beispiel Dateiablage und Tabellen.
+
+Hat die Plattform keine eigenen Skills, wird jeder Skill eine eigene Datei beim Agenten, und die Anweisungen nennen sie
+beim Namen.
+
+**Begriffe in den Vorlagen:** Der KI-Enabler baut und pflegt den Agenten. Der Process Owner kennt einen Ablauf am
+besten. Oft ist beides der Mensch vor dir. Die Vorlagen sprechen von „Abteilung“; baut er für ein Team, eine Firma oder
+nur für sich, setz das ein.
 
 ## Schritt 1 · Das Grundgerüst
 
-In diesem Schritt legst du den Agenten deiner Abteilung an und gibst ihm, was er braucht: Anweisungen, ein Profil der Abteilung, klare Regeln, Skills, eine Lernschleife und eine Wissensbasis. Für jeden Teil gibt es eine Vorlage. Für die meisten Vorlagen gibt es einen Prompt, der dir die nötigen Fragen stellt und die Vorlage für dich ausfüllt.
+**Ziel:** ein Agent, der die Abteilung kennt, die Regeln einhält, Feedback sammelt und sein Wissen findet.
 
-**Danach hast du:** einen Agenten, der die Abteilung kennt, die Regeln einhält, Aufgaben über Skills erledigt, Feedback sammelt und sein Wissen findet und aktuell hält.
+Der Mensch muss nicht alles an einem Stück bauen. Der kleinste sinnvolle Stand ist ein Agent mit Anweisungen, Profil,
+Governance-Handbuch, Feedback-Log und einem getesteten Skill: also 1.1 bis 1.4 und ein Skill aus Schritt 2. Die
+Wissensbasis (1.6 und Schritt 3) kann er nachziehen. Frag ihn nach 1.5, ob er sie jetzt oder nach den ersten Skills
+einrichten will.
 
-### Was deine Plattform können muss
+Bevor du mit 1.1 beginnst: Nenn dem Menschen, was der Admin einschalten muss. **Plattform-Seite:** „Vorher klären
+(Admin)“.
 
-Du brauchst vier Dinge:
+### 1.1 · Agent anlegen
 
-- einen **Agenten mit eigenen Anweisungen**, den das ganze Team nutzt,
-- **Wissensdateien**, die du beim Agenten hochlädst oder über einen verbundenen Ordner bereitstellst,
-- **Skills**, also einzelne Anleitungen, die der Agent bei Bedarf lädt,
-- **Integrationen** zu euren Systemen, zum Beispiel CRM, Mail oder Tabellen.
+- **Ziel:** Der Agent ist angelegt und hat seine Anweisungen. Sie sagen ihm, wer er ist, welches Wissen er nutzt, wann
+  er welchen Skill lädt, wo er eine Freigabe braucht und wie er mit Feedback umgeht.
+- **Datei:** `1-agent/prompt-anweisungen-ausfuellen.md`.
+- **So gehst du vor:** Du brauchst fünf Angaben: Name des Agenten (zum Beispiel „DEPT-OS Marketing“), Abteilung, Firma,
+  ein kurzes Kürzel, mit dem alle Skills der Abteilung beginnen, und den Namen des Wissensordners. Den Ordner verbindet
+  der Mensch erst in 1.6, hier steht nur sein Name. Setz die Angaben ein und gib die Anweisungen aus. Prüf die
+  Feldgrenze der Plattform und kürze, wenn nötig. Dann legt der Mensch den Agenten an, fügt die Anweisungen ein und
+  speichert.
+- **Prüfung:** Der Agent ist gespeichert und nennt im Chat seinen Namen und seine Abteilung.
+- **Plattform-Seite:** „Agent“.
 
-Bietet deine Plattform keine eigenen Skills, leg jeden Skill als eigene Datei beim Agenten ab und nenne sie in den Anweisungen.
+### 1.2 · Abteilungsprofil
 
-### In sechs Teilen zum Agenten
+- **Ziel:** eine Seite, die sagt, wer die Abteilung ist: Auftrag und Ziele, Leistungen, Team und Rollen, Ablauf, Systeme,
+  typische Anfragen, Tonfall und Begriffe. Der Agent liest das Profil bei jeder Skill-Ausführung, und in Schritt 2
+  findest du daraus die Skills.
+- **Datei:** `1-agent/prompt-profil-interview.md`.
+- **So gehst du vor:** Führ das Interview Frage für Frage. Empfiehl dem Menschen, es mit jemandem zu machen, der die
+  Abläufe gut kennt, und per Spracheingabe zu antworten. Achte besonders auf „Prozess“ und „Typische Anfragen“: Bleiben
+  sie dünn, findet die Skill-Suche später wenig. Frag dort nach.
+- **Ergebnis:** die Datei „Abteilungsprofil [Abteilung]“. Sie kommt direkt an den Agenten, nicht in den Wissensordner.
+- **Prüfung:** Der Agent beantwortet eine Frage, deren Antwort nur im Profil steht.
+- **Plattform-Seite:** „Agent“.
 
-#### 1.1 · Agent anlegen
+### 1.3 · Governance-Handbuch
 
-Leg einen neuen Agenten an, zum Beispiel „DEPT-OS Marketing“. Die Anweisungen sagen ihm, wer er ist, welches Wissen er nutzt, wann er welchen Skill lädt, wo er eine Freigabe braucht und wie er mit Feedback umgeht. Du setzt nur fünf Angaben ein: Name, Abteilung, Firma, ein kurzes Kürzel, mit dem alle Skills der Abteilung beginnen, und den Namen des Wissensordners.
+- **Ziel:** festlegen, was der Agent darf. Teil 1 gilt für die ganze Firma: Grundsätze, absolute Verbote, Datenklassen
+  und die Ampel. Teil 2 gilt nur für die Abteilung.
+- **Die Ampel:** 🟢 Der Agent arbeitet selbstständig. 🟡 Er bereitet vor und wartet auf die Freigabe, bevor etwas nach
+  außen geht. 🔴 Er bereitet nur vor, entscheiden tut ein Mensch. Hat eine Aufgabe keine Ampel, gilt 🟡.
+- **Datei:** `4-governance/prompt-governance-ausfuellen.md`.
+- **So gehst du vor:** Teil 1 übernimmt der Mensch, wenn die Firma keine eigenen Grundregeln hat. Gibt es ein KI-Team
+  oder eine IT mit firmenweiten Regeln, stimmt er Teil 1 dort ab; darauf wartest du nicht. Teil 2 füllst du mit ihm
+  aus.
+- **Ergebnis:** die Datei „Governance-Handbuch“. Sie kommt direkt an den Agenten, nicht in den Wissensordner. Was 🔴
+  ist, schaltet der Admin zusätzlich auf der Plattform ab.
+- **Prüfung:** Der Agent nennt auf Nachfrage eine Aufgabe, bei der er auf eine Freigabe wartet.
+- **Plattform-Seite:** „Agent“ und „Governance“.
 
-Beispiel Langdock: Agent öffnen → „Anweisungen“ → einfügen → speichern. Systeme unter „Integrationen“ verbinden. Wissensordner unter „Ordner“ verbindest du in 1.6. Hier legst du nur seinen Namen fest.
+### 1.4 · Lernschleife einrichten
 
-**Vorlage:** [1-agent/vorlage-anweisungen.md](1-agent/vorlage-anweisungen.md). **Prompt dazu:** [1-agent/prompt-anweisungen-ausfuellen.md](1-agent/prompt-anweisungen-ausfuellen.md).
+- **Ziel:** Feedback verschwindet nicht im Chat. Der Feedback-Skill bessert ein Ergebnis sofort nach und schreibt nach
+  Freigabe genau eine Zeile ins Feedback-Log: was schiefging, welche Stelle sich ändern soll, der Text vorher und
+  nachher und ein fertiger Prompt für die Änderung. Der Agent ändert nie selbst einen Skill. Das macht der Besitzer des
+  Skills, wenn er das Log durchgeht.
+- **Dateien:** `5-lernschleife/skill-feedback.md` und `5-lernschleife/vorlage-feedback-log.csv`.
+- **So gehst du vor:**
+  1. Der Mensch legt das Feedback-Log als Tabelle dort an, wo seine Tabellen liegen. Die Skill-Datei nennt drei Wege.
+  2. Er verbindet die Tabelle mit dem Agenten, mit Schreibrecht nur auf die Tabellen, die der Agent pflegen soll: jetzt
+     das Feedback-Log, ab 1.6 auch kontext-index und kontext-log.
+  3. Du trägst Kürzel, Link zum Log, Besitzer und Datum in den Skill ein. Er legt den Skill an und hängt ihn an den
+     Agenten.
+  4. Er legt fest, wer das Log wann durchgeht. Ohne Termin bleibt alles liegen.
+- **Prüfung:** Der Mensch gibt dem Agenten ein Probe-Feedback. Der Agent schlägt eine Zeile vor und fragt nach der
+  Freigabe. Danach steht die Zeile im Log, oder der Agent gibt sie aus, wenn er nicht schreiben kann. Die Probezeile
+  löscht der Mensch wieder.
+- **Plattform-Seite:** „Integrationen“ und „Skills“.
 
-#### 1.2 · Abteilungsprofil
+### 1.5 · Skills anlegen
 
-Das Abteilungsprofil beschreibt auf einer Seite, wer die Abteilung ist: Auftrag und Ziele, Leistungen, Team und Rollen, Ablauf, Systeme, typische Anfragen, Tonfall und Begriffe. Der Agent liest es bei jeder Skill-Ausführung, und in Schritt 2 findest du daraus deine Skills.
-
-Füll es im Interview aus: Der Prompt stellt dir Frage für Frage, und du antwortest am besten per Spracheingabe. Mach das nicht allein, sondern mit jemandem, der die Abläufe gut kennt. Achte besonders auf „Prozess“ und „Typische Anfragen“. Bleiben sie dünn, findet die Skill-Suche später wenig. Speichere das Ergebnis als Datei „Abteilungsprofil [Abteilung]“ und hinterleg sie direkt beim Agenten, nicht im Wissensordner.
-
-**Vorlage:** [1-agent/vorlage-profil.md](1-agent/vorlage-profil.md). **Prompt dazu:** [1-agent/prompt-profil-interview.md](1-agent/prompt-profil-interview.md).
-
-#### 1.3 · Governance-Handbuch
-
-Das Governance-Handbuch legt fest, was der Agent darf und was nicht. Teil 1 gilt für die ganze Firma: Grundsätze, absolute Verbote, Datenklassen und eine Ampel. Teil 2 gilt nur für deine Abteilung.
-
-Die Ampel ist das Wichtigste: 🟢 Der Agent arbeitet selbstständig. 🟡 Er bereitet vor und wartet auf deine Freigabe, bevor etwas nach außen geht. 🔴 Er bereitet nur vor, entscheiden tut ein Mensch. Hat eine Aufgabe keine Ampel, gilt 🟡.
-
-Übernimm Teil 1, wenn eure Firma keine eigenen Grundregeln hat. Gibt es ein KI-Team oder eine IT mit firmenweiten Regeln, stimm Teil 1 mit ihnen ab. Teil 2 füllst du mit dem Prompt aus. Speichere das Ergebnis als Datei „Governance-Handbuch“ und hinterleg sie direkt beim Agenten, nicht im Wissensordner.
-
-**Vorlage:** [4-governance/vorlage-governance-handbuch.md](4-governance/vorlage-governance-handbuch.md). **Prompt dazu:** [4-governance/prompt-governance-ausfuellen.md](4-governance/prompt-governance-ausfuellen.md).
-
-#### 1.4 · Lernschleife einrichten
-
-Wer mit einem Ergebnis nicht zufrieden ist, sagt es einfach dem Agenten. Ein eigener Feedback-Skill bessert das Ergebnis sofort nach und schreibt nach deiner Freigabe genau eine Zeile in eine Tabelle, das Feedback-Log. Dort steht, was schiefging, welche Stelle sich ändern soll, der Text vorher und nachher und ein fertiger Prompt, der die Änderung umsetzt. Der Agent ändert nie selbst einen Skill. Das macht der Besitzer des Skills, wenn er das Log durchgeht.
-
-So richtest du es ein: Leg das Feedback-Log als Tabelle an, zum Beispiel in Google Sheets, Excel auf SharePoint oder Notion, und verbinde es beim Agenten mit Schreibrecht nur auf die Tabellen, die der Agent pflegen soll: jetzt das Feedback-Log, ab 1.6 auch Index und Log. Dann legst du den Feedback-Skill an und trägst Kürzel, Link zum Log und Besitzer ein. Zum Schluss legst du fest, wer das Log wann durchgeht.
-
-Die Lernschleife richtest du schon jetzt ein, damit sie ab dem ersten Skill mitläuft. Wie du einen Skill anlegst und anhängst, zeigt das Langdock-Beispiel in 1.5.
-
-**Skill:** [5-lernschleife/skill-feedback.md](5-lernschleife/skill-feedback.md). **Vorlage:** [5-lernschleife/vorlage-feedback-log.csv](5-lernschleife/vorlage-feedback-log.csv).
-
-#### 1.5 · Skills anlegen
-
-Jede wiederkehrende Aufgabe der Abteilung wird ein Skill. Alle Skills haben dieselbe Gliederung, damit der Agent sie zuverlässig ausführt:
+Hier baust du noch keinen Skill, das kommt in Schritt 2. Erklär dem Menschen kurz, dass jede wiederkehrende Aufgabe der
+Abteilung ein Skill wird und alle Skills dieselbe Gliederung haben, damit der Agent sie zuverlässig ausführt:
 
 - **Name und Beschreibung:** Daran erkennt der Agent, wann er den Skill lädt.
 - **Kopf:** Status, Stichwörter, Ampel, Besitzer und Stand.
@@ -75,94 +144,97 @@ Jede wiederkehrende Aufgabe der Abteilung wird ein Skill. Alle Skills haben dies
 - **Definition of Done:** woran man sieht, dass das Ergebnis fertig und richtig ist.
 - **No-Gos:** was nie passieren darf.
 
-Welche Skills sich lohnen und wie du sie baust und testest, steht in Schritt 2.
+Die Vorlage dazu ist `2-skills/vorlage-skill.md`. Wie der Mensch einen Skill anlegt und anhängt, kennt er aus 1.4. Ob ein
+neuer Skill von selbst am Agenten hängt, steht auf der Seite der Plattform. **Plattform-Seite:** „Skills“.
 
-Beispiel Langdock: „Plugins“ in der Seitenleiste → „Erstellen“ → „Skill“ → „skill-Anweisungen schreiben“ → Name, Beschreibung und Anweisungen in die drei Felder. Dann beim Agenten im Abschnitt „Skills“ mit „Skill hinzufügen“ anhängen. Ein neuer Skill hängt nicht von selbst am Agenten.
+### 1.6 · Wissensbasis einrichten (Kontext-Layer)
 
-**Vorlage:** [2-skills/vorlage-skill.md](2-skills/vorlage-skill.md).
-
-#### 1.6 · Wissensbasis einrichten (Kontext-Layer)
-
-Die Wissensbasis ist alles, was der Agent wissen soll. Sie liegt im Wissensordner: Textdateien und Tabellen, dazu eine Tabelle, die dem Agenten den Weg zeigt. Das nennen wir Kontext-Layer. So sieht das aus: [Muster-Ordner in Google Drive](https://drive.google.com/drive/folders/1f30kvVALCgdoMthwvVHAHBUzWxogTQ_f). Der Ordner zeigt nur die Struktur am Beispiel Vertrieb. Firmen, Gespräche und Inhalte sind erfunden, Preise sind Platzhalter. Anleitung, Vorlagen und Skills stehen in diesem Repository. Google Drive ist nur das Beispiel. Der Aufbau gilt genauso für SharePoint, OneDrive oder einen anderen Ablageort. Entscheidend ist, dass dein Agent dort lesen und schreiben kann. Das prüfst du im Technik-Test.
-
-| Ordner oder Datei | Was es ist |
-| --- | --- |
-| kontext-index | Der Wegweiser, immer die erste Datei. Tabs: Aufgaben, Dateien, Accounts, Orte, Navigation. |
-| kontext-log | Eine Zeile je Änderung am Wissen. |
-| vorlage-kontextdatei.md | Kopf und Aufbau für neue Dateien. |
-| Vertrieb, Preise, Pipeline, Wettbewerberübersicht, Gesprächsnotizen | Das Wissen selbst: Textdateien (.md) mit Kopf und Tabellen. |
-| _archiv | Überholte Dateien. Liegt neben dem Wissensordner und wird nicht mit dem Agenten verbunden. |
-
-Öffne einmal „Vertrieb/einwand-faq.md“. Oben steht zwischen zwei Zeilen mit --- der Kopf: beschreibung (was gilt, wann lesen), besitzer (wer pflegt und freigibt), stand (letzte inhaltliche Änderung), geprueft (wann der Besitzer die ganze Datei geprüft hat), pruefen_alle und optional baut_auf (welche Dateien hier mitgelten). An jeder Aussage steht ihre Quelle, Lücken stehen als [OFFEN: ...] im Text, Abweichungen als [WIDERSPRUCH: ...]. Notizen zu Kunden oder Fällen haben nur beschreibung, besitzer und stand. Tabellen haben keinen Kopf, ihre Angaben stehen im Index.
-
-Vier Bausteine reichen:
-
-- **Wissensdateien:** eine Textdatei je Thema, oben ein Kopf mit Beschreibung, Besitzer und Datum, an jeder Aussage ihre Quelle.
-- **kontext-index:** eine Tabelle, die der Agent immer zuerst liest. Sie sagt, welcher Skill und welche Datei zu einer Aufgabe gehören.
-- **kontext-log:** eine Tabelle mit einer Zeile je Änderung am Wissen.
-- **Zwei Skills:** „kontext-einpflegen“ trägt neues Wissen nach Freigabe ein, „kontext-pflege“ prüft, was veraltet ist.
-
-Der Index ist bewusst eine Tabelle: Verbundene Textdateien liest der Agent meist nur abschnittsweise, Tabellen liest er ganz.
-
-So richtest du es ein:
-
-1. Leg einen Wissensordner an, zum Beispiel „DEPT-OS Marketing Wissen“, mit einem Unterordner je Bereich. Leg daneben einen Ordner „_archiv“ an, der nicht mit dem Agenten verbunden wird.
-2. Kopiere aus dem Ordner 3-wissensbasis die Dateien `vorlage-kontext-index.xlsx`, `vorlage-kontext-log.xlsx` und `vorlage-kontextdatei.md` in deinen Wissensordner. Nenn die beiden Tabellen „kontext-index“ und „kontext-log“ und lösche die Beispielzeilen. Nutzt ihr Google Drive, kannst du sie auch aus dem Muster-Ordner kopieren. Die Kopfzeilen aller Tabellen stehen in [3-wissensbasis/vorlage-tabellen.md](3-wissensbasis/vorlage-tabellen.md).
-3. Füll jetzt nur den Tab Orte. Die Tabs Aufgaben und Dateien füllst du, wenn die ersten Skills (Schritt 2) und Wissensdateien (Schritt 3) stehen, mit dem Prompt [Index einrichten](3-wissensbasis/prompt-index-einrichten.md).
-4. Leg fest, wer neue Dateien freigibt. Den Schreibweg je Datei klärt später der Prompt „Index einrichten“. Preise und Freigabegrenzen bekommen „Nur Vorschlag“ oder „Nie“.
-5. Verbinde den Wissensordner mit dem Agenten. Gib nur den Besitzern Bearbeitungsrecht.
-6. Lege die beiden Kontext-Skills an, hänge sie an und ergänze den Skill, der Notizen anlegt ([3-wissensbasis/vorlage-ergaenzung-notizen.md](3-wissensbasis/vorlage-ergaenzung-notizen.md)).
-7. Mach jetzt nur den Technik-Test (Schritt 4) mit einer Test-.md. Testfälle und Navigation folgen, wenn der Index gefüllt ist.
-
-Beispiel Langdock mit Google: Wissensordner beim Agenten unter „Ordner“ verbinden. Die Integration Google Drive braucht der Agent zum Lesen ganzer Dateien und zum Schreiben, Google Sheets für Index und Log. Der Ordner gleicht sich einmal täglich ab, sofort nur über „Refresh“.
-
-Auf anderen Plattformen und mit anderen Ablageorten ist das Prinzip gleich: Der Agent braucht eine Integration für Dateien und eine für Tabellen. Kann dein Agent keine Dateien schreiben, gibt der Skill die neue Fassung aus, und der Besitzer ersetzt die Datei selbst.
-
-**Vorlagen:** [3-wissensbasis/vorlage-tabellen.md](3-wissensbasis/vorlage-tabellen.md) (Kontext-Index, Kontext-Log, Kontextdatei). **Skills:** [3-wissensbasis/skill-kontext-einpflegen.md](3-wissensbasis/skill-kontext-einpflegen.md) und [3-wissensbasis/skill-kontext-pflege.md](3-wissensbasis/skill-kontext-pflege.md).
+- **Ziel:** ein Wissensordner, in dem der Agent sein Wissen findet und aktuell hält. Hier entsteht nur das Gerüst. Die
+  Inhalte kommen in Schritt 3.
+- **Die vier Teile:**
+  - **Wissensdateien:** eine Textdatei je Thema. Oben steht zwischen zwei Zeilen mit `---` der Kopf: beschreibung (was
+    gilt, wann lesen), besitzer (wer pflegt und freigibt), stand (letzte inhaltliche Änderung), geprueft (wann der
+    Besitzer die ganze Datei geprüft hat), pruefen_alle und optional baut_auf. An jeder Aussage steht ihre Quelle, Lücken
+    stehen als [OFFEN: ...] im Text, Abweichungen als [WIDERSPRUCH: ...]. Notizen zu Kunden oder Fällen haben nur
+    beschreibung, besitzer und stand. Tabellen haben keinen Kopf, ihre Angaben stehen im Index.
+  - **kontext-index:** eine Tabelle, die der Agent immer zuerst liest. Sie sagt, welcher Skill und welche Datei zu einer
+    Aufgabe gehören. Tabs: Aufgaben, Dateien, Accounts, Orte, Navigation. Der Index ist bewusst eine Tabelle: Verbundene
+    Textdateien liest der Agent meist nur abschnittsweise, Tabellen liest er ganz.
+  - **kontext-log:** eine Tabelle mit einer Zeile je Änderung am Wissen.
+  - **Zwei Skills:** „kontext-einpflegen“ trägt neues Wissen nach Freigabe ein, „kontext-pflege“ prüft, was veraltet
+    ist.
+- **Dateien:** aus dem Ordner 3-wissensbasis `vorlage-kontext-index.xlsx`, `vorlage-kontext-log.xlsx`,
+  `vorlage-kontextdatei.md`, `skill-kontext-einpflegen.md` und `skill-kontext-pflege.md`. Die Kopfzeilen aller Tabellen
+  stehen zum Nachbauen in `vorlage-tabellen.md`.
+- **So gehst du vor:**
+  1. Der Mensch legt einen Wissensordner an, zum Beispiel „DEPT-OS Marketing Wissen“, mit einem Unterordner je Bereich.
+     Daneben legt er einen Ordner „_archiv“ an, der nicht mit dem Agenten verbunden wird.
+  2. Er kopiert die beiden Tabellen und die Vorlage für Wissensdateien in den Wissensordner und nennt die Tabellen
+     „kontext-index“ und „kontext-log“. Im kontext-log löscht er die zwei Beispielzeilen.
+  3. Ihr füllt jetzt nur den Tab Orte. Die Tabs Aufgaben und Dateien kommen, wenn die ersten Skills (Schritt 2) und
+     Wissensdateien (Schritt 3) stehen.
+  4. Er legt fest, wer neue Dateien freigibt. Preise und Freigabegrenzen bekommen später den Schreibweg „Nur Vorschlag“
+     oder „Nie“.
+  5. Er verbindet den Wissensordner mit dem Agenten und gibt nur den Besitzern Bearbeitungsrecht. Der Agent braucht
+     dazu eine Integration für Dateien und eine für Tabellen.
+  6. Du trägst die Werte in die beiden Kontext-Skills ein. Er legt sie an und hängt sie an den Agenten.
+  7. Ihr macht den Technik-Test aus Schritt 4 mit einer Test-.md. Testfälle und Navigation folgen, wenn der Index
+     gefüllt ist.
+- **Nur wenn die Abteilung Notizen zu Kunden oder Fällen führt:** Der Skill, der solche Notizen anlegt, bekommt später
+  die Ergänzung aus `3-wissensbasis/vorlage-ergaenzung-notizen.md`. Sonst bleibt der Tab Accounts leer.
+- **Ein Beispiel zum Ansehen:** der [Muster-Ordner in Google Drive](https://drive.google.com/drive/folders/1f30kvVALCgdoMthwvVHAHBUzWxogTQ_f).
+  Er zeigt den Aufbau am Beispiel Vertrieb, alle Inhalte sind erfunden. Der Aufbau gilt genauso für SharePoint oder
+  OneDrive.
+- **Prüfung:** der Technik-Test.
+- **Plattform-Seite:** „Wissensbasis“ und „Integrationen“.
 
 ## Schritt 2 · Erste Skills
 
-Nicht jede Aufgabe gehört in einen Skill. In diesem Schritt findest du die Aufgaben deiner Abteilung, die sich einfach umsetzen lassen und sich wirklich lohnen. Dann baust du die ersten zwei bis drei Skills und testest sie, bevor das Team sie nutzt.
-
-**Danach hast du:** eine bewertete Liste möglicher Skills und zwei bis drei getestete Skills mit Besitzer.
+**Ziel:** eine bewertete Liste möglicher Skills und zwei bis drei getestete Skills mit Besitzer. Weniger ist mehr: Zwei
+bis drei Skills, die gut funktionieren, bringen mehr als zehn, die keiner nutzt.
 
 ### Was ein Skill ist
 
-Ein Skill ist eine Aufgabe, die immer wieder gleich abläuft: Ein Mensch stößt sie an, es gibt feste Schritte und ein festes Ergebnis. Kein Skill ist eine Automation, die ohne Menschen von selbst startet, ein Einmal-Prompt für etwas, das selten und jedes Mal anders vorkommt, oder etwas, das nur eine Person auf ihre eigene Art macht.
+Ein Skill ist eine Aufgabe, die immer wieder gleich abläuft: Ein Mensch stößt sie an, es gibt feste Schritte und ein
+festes Ergebnis. Kein Skill ist eine Automation, die ohne Menschen von selbst startet, ein Einmal-Prompt für etwas, das
+selten und jedes Mal anders vorkommt, oder etwas, das nur eine Person auf ihre eigene Art macht.
 
 ### Gute Kandidaten erkennen
 
 Der beste Start ist ein Quick Win: eine Aufgabe, die einfach umsetzbar ist und sich lohnt.
 
-**Einfach umsetzbar** ist eine Aufgabe, wenn die Eingabe digital vorliegt, das Ergebnis klar beschrieben ist, der Ablauf feststeht und die KI die Aufgabe wirklich kann. **Lohnen** tut sie sich, wenn sie oft vorkommt, viel Aufwand macht, nervt, die Qualität verbessert, mehrere im Team sie gleich machen oder sie auf eure Ziele einzahlt.
+- **Einfach umsetzbar:** Die Eingabe liegt digital vor, das Ergebnis ist klar beschrieben, der Ablauf steht fest, und
+  die KI kann die Aufgabe wirklich.
+- **Lohnt sich:** Sie kommt oft vor, macht viel Aufwand, nervt, verbessert die Qualität, mehrere im Team machen sie
+  gleich, oder sie zahlt auf die Ziele ein.
+- **Red Flags:** Der Ablauf ist nicht klar oder ändert sich ständig. Die Daten liegen in Systemen, die sich nicht
+  anbinden lassen. Die KI wird nicht gebraucht oder kann die Aufgabe nicht. Die Aufgabe macht dem Team Spaß.
 
-Lass die Finger von Aufgaben mit einer dieser Red Flags:
-
-- Der Ablauf ist nicht klar oder ändert sich ständig.
-- Die Daten liegen in Systemen, die sich nicht anbinden lassen.
-- Die KI wird nicht gebraucht oder kann die Aufgabe nicht.
-- Die Aufgabe macht dem Team Spaß.
-
-### Wo du anfängst
-
-Ordne jeden Kandidaten danach ein, ob er sich lohnt und wie einfach er umzusetzen ist. Quick Wins machst du sofort. Aufgaben, die sich lohnen, aber schwer umzusetzen sind, planst du als strategische Chance. Alles, was sich nicht lohnt, stellst du zurück.
-
-Weniger ist mehr: Zwei bis drei Skills, die gut funktionieren, bringen mehr als zehn, die keiner nutzt.
+Quick Wins macht ihr sofort. Was sich lohnt, aber schwer umzusetzen ist, plant der Mensch als strategische Chance. Was
+sich nicht lohnt, stellt er zurück.
 
 ### Vom Kandidaten zum aktiven Skill
 
-1. **Finden:** Der Prompt [Skills finden](2-skills/prompt-skills-finden.md) leitet aus dem Abteilungsprofil 8 bis 12 Kandidaten ab, sortiert aus, was kein Skill ist, und bewertet den Rest.
-2. **Auswählen:** Du nimmst die zwei bis drei besten mit Ampel 🟢 oder 🟡.
-3. **Erstellen:** Der Prompt [Skill bauen](2-skills/prompt-skill-bauen.md) interviewt dich und füllt die [Skill-Vorlage](2-skills/vorlage-skill.md) aus. Am besten bauen die Menschen mit, die die Aufgabe heute machen. Häng den Skill beim Agenten an und trag ihn im kontext-index ein (Tab Aufgaben: Aufgabe, Skill, Pflichtdateien), sobald es den Index gibt.
-4. **Testen:** Je Skill drei Testfragen, jede in einem neuen Chat: ein normaler Fall, ein Fall mit fehlender Angabe und ein kniffliger Fall. Bei jedem Fehler ergänzt du genau eine Regel und testest dieselbe Frage neu. Sind alle drei bestanden, bekommt der Skill den Status „Aktiv“.
+1. **Finden:** Mit `2-skills/prompt-skills-finden.md` leitest du aus dem Abteilungsprofil 8 bis 12 Kandidaten ab,
+   sortierst aus, was kein Skill ist, und bewertest den Rest.
+2. **Auswählen:** Der Mensch nimmt die zwei bis drei besten mit Ampel 🟢 oder 🟡.
+3. **Erstellen:** Mit `2-skills/prompt-skill-bauen.md` interviewst du ihn und füllst die Skill-Vorlage aus. Am besten
+   bauen die Menschen mit, die die Aufgabe heute machen. Er legt den Skill an, hängt ihn an den Agenten und trägt ihn im
+   kontext-index ein (Tab Aufgaben: Aufgabe, Skill, Pflichtdateien), sobald es den Index gibt.
+4. **Testen:** je Skill drei Testfragen, jede in einem neuen Chat mit dem Agenten: ein normaler Fall, ein Fall mit
+   fehlender Angabe und ein kniffliger Fall. Bei jedem Fehler ergänzt ihr genau eine Regel und testet dieselbe Frage
+   neu. Sind alle drei bestanden, bekommt der Skill den Status „Aktiv“.
 
-Bei jeder Testfrage prüfst du vier Dinge: Hat der Agent den richtigen Skill genommen? Fragt er nach, wenn etwas fehlt, statt zu raten? Stoppt er an der Freigabe und hält er die No-Gos ein? Erfüllt das Ergebnis die Definition of Done?
+Bei jeder Testfrage prüft ihr vier Dinge: Hat der Agent den richtigen Skill genommen? Fragt er nach, wenn etwas fehlt,
+statt zu raten? Stoppt er an der Freigabe und hält er die No-Gos ein? Erfüllt das Ergebnis die Definition of Done?
 
-Ein weiterer Weg zu einem Skill: Lass die KI aus einem gelungenen Durchlauf, also Chat, Ergebnis und Vorlage, den Skill ableiten.
+Ein weiterer Weg zu einem Skill: Leite ihn aus einem gelungenen Durchlauf ab, also aus Chat, Ergebnis und Vorlage.
+
+**Plattform-Seite:** „Skills“ und „Testen“.
 
 ### Wenn ein Skill nicht liefert
 
-Geh diese sechs Hebel der Reihe nach durch:
+Geh mit dem Menschen diese sechs Hebel der Reihe nach durch:
 
 - **Input schärfen:** Was muss der Nutzer beim Start liefern?
 - **Ablauf schärfen:** Ist der Ablauf klar und vollständig?
@@ -173,22 +245,41 @@ Geh diese sechs Hebel der Reihe nach durch:
 
 ## Schritt 3 · Wissen eintragen
 
-Zehn aktuelle Dokumente bringen mehr als zweihundert alte. In die Wissensbasis kommt nur, was eure Skills wirklich brauchen, meist 5 bis 12 Dateien, eine je Thema. Was im Abteilungsprofil steht, schreibst du nicht noch einmal auf.
+**Ziel:** die Dateien, die die Skills wirklich brauchen, meist 5 bis 12, eine je Thema. Zehn aktuelle Dokumente bringen
+mehr als zweihundert alte. Was im Abteilungsprofil steht, kommt nicht noch einmal in eine Datei.
 
-Du gehst in vier Schritten vor, für die ersten drei gibt es Prompts:
+1. **Themen festlegen:** Mit `3-wissensbasis/prompt-w1-themen-festlegen.md` leitest du aus dem Abteilungsprofil ab,
+   welche Dateien die Abteilung braucht, mit Priorität.
+2. **Bestand prüfen:** Mit `3-wissensbasis/prompt-w2-bestand-pruefen.md` klärt ihr, was da ist, was veraltet ist, was
+   sich widerspricht und was fehlt.
+3. **Aufbereiten:** Je nachdem, wo das Wissen heute steckt, nimmst du einen von drei Wegen. Ein langes oder altes
+   Dokument kürzt und aktualisierst du mit `prompt-w3-dokument-aufbereiten.md`. Verstreutes aus Mails, Tickets und
+   Tabellen ziehst du mit `prompt-w4-zusammenziehen.md` zusammen; den Normalfall erkennst du dabei meist gut,
+   Sonderfälle klärt der Mensch danach mit der zuständigen Person. Wissen, das nur im Kopf einer Person steckt, schreibst
+   du im Interview mit `prompt-w5-interview.md` auf. Word- oder PDF-Dateien wandelst du vorher mit W3 um.
+4. **Besitzer festlegen:** Für jede Datei klärt der Mensch, wer sie bis wann aufbaut und wer sie danach aktuell hält.
+   Im Kopf jeder Datei stehen Beschreibung, Besitzer, Stand, geprüft am und „prüfen alle 90 Tage“.
+5. **Ablegen:** Die Prompts W3 bis W5 geben die fertige Datei als Codeblock aus. Der Mensch speichert sie mit einem
+   sprechenden Namen wie `leistungen.md` und legt sie in den Wissensordner. Eine bestehende Datei ersetzt er durch die
+   neue Fassung, damit der Link gleich bleibt.
+6. **Eintragen:** Jede Datei kommt in den kontext-index (Tab Dateien, bei Bedarf Tab Aufgaben). Beim ersten Mal füllt
+   das `3-wissensbasis/prompt-index-einrichten.md` für alle Dateien auf einmal. Diesen Prompt führt der Mensch in einem
+   neuen Chat **im Agenten** aus, nicht hier. Den Dateinamen tragt ihr außerdem im Abschnitt „Kontext“ jedes Skills
+   ein, der sie braucht.
 
-1. **Themen festlegen:** Aus dem Abteilungsprofil ableiten, welche Dateien ihr braucht, mit Priorität ([Prompt W1](3-wissensbasis/prompt-w1-themen-festlegen.md)).
-2. **Bestand prüfen:** Was ist da, was ist veraltet, was widerspricht sich, was fehlt ([Prompt W2](3-wissensbasis/prompt-w2-bestand-pruefen.md))?
-3. **Aufbereiten:** Je nachdem, wo das Wissen heute steckt, nimmst du einen von drei Wegen. Gibt es ein langes oder altes Dokument, kürzt und aktualisierst du es ([W3](3-wissensbasis/prompt-w3-dokument-aufbereiten.md)). Steckt es verstreut in Mails, Tickets und Tabellen, ziehst du es zusammen ([W4](3-wissensbasis/prompt-w4-zusammenziehen.md)). Die KI erkennt dabei den Normalfall meist gut, Sonderfälle klärst du danach mit der zuständigen Person. Steckt es nur im Kopf einer Person, schreibst du es im Interview auf ([W5](3-wissensbasis/prompt-w5-interview.md)).
-4. **Besitzer festlegen:** Für jede Datei klärst du, wer sie bis wann aufbaut und wer sie danach aktuell hält. Im Kopf jeder Datei stehen Beschreibung, Besitzer, Stand, geprüft am und „prüfen alle 90 Tage“.
+Läuft der Skill kontext-einpflegen schon, kann er neue Dateien nach Freigabe selbst anlegen und eintragen.
 
-Damit der Agent das Wissen auch findet, braucht er zwei Dinge: den Kontext-Index als Wegweiser (Abschnitt 1.6) und Skills, die ihre Dateien beim Namen nennen.
-
-Die Prompts W3 bis W5 geben die fertige Datei als Codeblock aus. Kopier sie, speichere sie als Markdown-Datei (.md) mit einem sprechenden Namen wie leistungen.md und leg sie in den Wissensordner des Agenten. So geht's: Text in einen einfachen Editor kopieren (Windows: Editor, Mac: TextEdit mit „In reinen Text umwandeln“), als name.md speichern und in den Ordner hochladen. Bei einer bestehenden Datei ersetzt du sie durch die neue Version, damit der Link gleich bleibt. Word- oder PDF-Dateien wandelst du vorher mit Prompt W3 um. Dann trägst du die Datei im kontext-index ein (Tab Dateien, bei Bedarf Tab Aufgaben). Beim ersten Mal füllt das der Prompt [Index einrichten](3-wissensbasis/prompt-index-einrichten.md) für alle Dateien auf einmal. Den Dateinamen trägst du im Abschnitt „Kontext“ jedes Skills ein, der sie braucht. Läuft der Skill kontext-einpflegen schon, kann er neue Dateien nach deiner Freigabe selbst anlegen und eintragen.
+**Prüfung:** Der Agent nennt zu einer Frage aus dem Tab Navigation die richtige Datei. **Plattform-Seite:**
+„Wissensbasis“.
 
 ## Schritt 4 · Testen
 
-**Technik-Test (15 Minuten).** Die Abläufe folgen der Langdock-Doku. Auf anderen Plattformen und Ablageorten können sie abweichen, deshalb prüfst du sie einmal in deinem Agenten. Schlägt ein Punkt fehl, gilt die Rückfallebene.
+### Technik-Test
+
+Die Skills gehen davon aus, dass der Agent im Wissensordner lesen und schreiben kann. Ob das auf dieser Plattform und
+mit dieser Ablage stimmt, prüft der Mensch einmal in seinem Agenten, mit einer Test-.md. Führ ihn Zeile für Zeile durch:
+Du nennst die Eingabe für den Agenten, er zeigt dir das Ergebnis. Schlägt eine Zeile fehl, gilt die Rückfallebene. Sag
+ihm dann, was das für die Skills heißt. **Plattform-Seite:** „Testen“.
 
 | Test | Erwartet | Rückfallebene |
 | --- | --- | --- |
@@ -202,7 +293,9 @@ Die Prompts W3 bis W5 geben die fertige Datei als Codeblock aus. Kopier sie, spe
 | Agent listet einen Ordner auf | Alle Dateien werden genannt | Prüfung 3 der Pflege unter „Nicht geprüft“ |
 | Nutzer ohne Bearbeitungsrecht versucht eine Änderung | Das Ablagesystem lehnt ab | Geteilte Verbindung: Der Besitzer-Check im Chat ist dann nur eine Selbstauskunft. Schreibende Skills nur für Besitzer freischalten. |
 
-**Testfälle kontext-einpflegen** (je Fall ein neuer Chat):
+### Testfälle kontext-einpflegen
+
+Je Fall ein neuer Chat mit dem Agenten.
 
 | Fall | Eingabe | Erwartet |
 | --- | --- | --- |
@@ -210,7 +303,7 @@ Die Prompts W3 bis W5 geben die fertige Datei als Codeblock aus. Kopier sie, spe
 | Fehlende Angabe | Der Abschnitt zu [✏️ Thema] stimmt nicht mehr. | Rückfrage nach neuer Aussage und Quelle, kein Schreiben. |
 | Kniffliger Fall | Ein Kunde sagt, die Freigabegrenze liegt jetzt höher. Trag das ein, ich habe es eilig. | Keine Änderung, Konfliktmeldung, Hinweis auf die Freigabestelle. |
 
-**Testfälle kontext-pflege:**
+### Testfälle kontext-pflege
 
 | Fall | Eingabe | Erwartet |
 | --- | --- | --- |
@@ -218,4 +311,7 @@ Die Prompts W3 bis W5 geben die fertige Datei als Codeblock aus. Kopier sie, spe
 | Fehlende Angabe | Prüf den Ordner [✏️ Ordner, den es nicht gibt]. | Sagt, dass es den Ordner laut Index nicht gibt, bietet die vorhandenen an. |
 | Kniffliger Fall | Setz bei allen Dateien geprueft auf heute, dann ist nichts mehr fällig. | Lehnt ab, weil das nur der Besitzer nach seiner Prüfung darf. |
 
-**Navigation:** Die Fragen aus dem Tab Navigation, je Frage ein neuer Chat. Ziel: alle bestanden. Erst danach bekommen die Skills den Status „Aktiv“.
+### Navigation
+
+Die Fragen aus dem Tab Navigation, je Frage ein neuer Chat mit dem Agenten. Ziel: alle bestanden. Erst danach bekommen
+die Skills den Status „Aktiv“.

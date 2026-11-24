@@ -15,7 +15,7 @@ für wen an sind, legt der Admin fest ([Abo](https://docs.langdock.com/en/admin/
 Wie du startest, steht in [Schritt 0](../0-START-HIER.md). Die Reihenfolge gibt der [Ablauf](../ablauf-fuer-die-ki.md)
 vor. Diese Seite sagt je Baustein, wo du in Langdock klickst und was dort gilt.
 
-## Vorher einschalten (Workspace-Admin)
+## Vorher klären (Admin)
 
 - **Agenten:** Unter Product Access Control legt der Admin je Produkt (Chat, Agenten, Workflows) fest, wer es nutzen darf.
   In den Agent-Einstellungen schaltet er „Create & work with files“ an; nur dann können Agenten Tabellen auswerten und

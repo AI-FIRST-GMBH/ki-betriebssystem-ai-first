@@ -2,6 +2,21 @@
 
 Je Stand: Datum und was neu ist.
 
+## 24.11.2026 · Der Ablauf gehört der KI
+- `ablauf-fuer-die-ki.md` neu geschrieben: Er spricht jetzt die KI an, nicht mehr den Menschen. Vorne stehen ihre Regeln
+  („So führst du“), jeder Abschnitt nennt Ziel, Datei, Vorgehen, Prüfung und den Abschnitt der Plattform-Seite. Die
+  Nummern 1.1 bis 1.6 und Schritt 2 bis 4 sind geblieben, damit alle Verweise halten
+- Der Start-Prompt in Schritt 0 ist kurz: fünf Grundregeln und der Verweis auf den Ablauf
+- Der Ablauf nennt keine Plattform mehr beim Namen. Die Plattform-Seiten haben dieselben Abschnitte in derselben
+  Reihenfolge („Vorher klären (Admin)“, Agent, Integrationen, Governance, Skills, Wissensbasis, Testen …)
+- Inhaltlich berichtigt: Im kontext-log stehen zwei Beispielzeilen, im Index keine. Die Ergänzung für Notizen gilt nur,
+  wenn die Abteilung Notizen zu Kunden oder Fällen führt. Die Wissensbasis darf nach den ersten Skills kommen, wie
+  Schritt 0 es verspricht
+- Neu im Ablauf, aus den Testläufen in Langdock: Fragen offen stellen statt mit erfundener Auswahl, Screenshot oder
+  kopierte Antwort reichen als Prüfung, und wie man eine Datei als `.md` speichert, steht bei den Regeln statt erst in
+  Schritt 3
+- Neuer Test `AblaufTest`
+
 ## 24.11.2026 · Schlanker nach dem Audit
 Drei unabhängige Prüfer haben das Repository gelesen (Laie, Redakteur, Architekt). Umgesetzt sind Fehler, Arbeitsspuren
 und Doppelungen; der Ablauf für die KI ist noch nicht neu geschrieben.

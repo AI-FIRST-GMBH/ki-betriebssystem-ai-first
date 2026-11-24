@@ -119,7 +119,7 @@ class LangdockTest(unittest.TestCase):
 
     # Jede Stelle, die den Weg zum neuen Skill beschreibt, nennt denselben Weg.
     SKILL_WEG = re.compile(r"„Plugins“.{0,40}„Erstellen“.{0,10}„Skill“")
-    SKILL_STELLEN = ("ablauf-fuer-die-ki.md", "plattformen/langdock.md", "2-skills/README.md")
+    SKILL_STELLEN = ("plattformen/langdock.md", "2-skills/README.md")
     # So stand es falsch im Repo: In der Seitenleiste gibt es keinen Punkt „Skills“.
     FALSCHER_WEG = re.compile(r"Seitenleiste Skills|„Skills“ in der Seitenleiste|Skills › „Add Skill“")
 
@@ -144,6 +144,46 @@ class LangdockTest(unittest.TestCase):
                         if re.search(r"\*\*Stand:\*\* *\d", zeile):
                             funde.append(f"{ordner}/{datei}:{nummer}")
         self.assertEqual(funde, [])
+
+
+class AblaufTest(unittest.TestCase):
+    """Der Ablauf ist die Datei für die KI (Entscheidung 24.11.2026): Er spricht sie an, trägt ihre Regeln
+    und nennt je Abschnitt, wo auf der Plattform-Seite der Klickweg steht."""
+
+    ABLAUF = "ablauf-fuer-die-ki.md"
+    SEITEN = ("plattformen/langdock.md", "plattformen/copilot.md")
+    # Diese Abschnitte hat jede Plattform-Seite, in dieser Reihenfolge. Eigene dürfen dazwischen stehen.
+    GEMEINSAM = ["Vorher klären (Admin)", "Agent", "Integrationen", "Governance", "Skills", "Wissensbasis", "Testen",
+                 "Automatisierungen", "Was hier nicht geht und was du stattdessen tust", "Noch offen"]
+
+    def abschnitte(self, pfad):
+        return [z[3:] for z in lies(REPOSITORY, pfad).splitlines() if z.startswith("## ")]
+
+    def test_ablauf_richtet_sich_an_die_ki(self):
+        text = lies(REPOSITORY, self.ABLAUF)
+        self.assertIn("an dich gerichtet, die KI", text)
+        self.assertIn("## So führst du", text)
+        # Der Start-Prompt wiederholt die Regeln nicht, er verweist auf sie.
+        self.assertIn("„So führst du“", lies(REPOSITORY, "0-START-HIER.md"))
+
+    def test_ablauf_nennt_keine_plattform(self):
+        # Klickwege stehen auf den Plattform-Seiten. Der Ablauf gilt für jede Plattform.
+        self.assertNotRegex(lies(REPOSITORY, self.ABLAUF), r"Langdock|Copilot")
+
+    def test_plattform_seiten_haben_dieselben_abschnitte(self):
+        for pfad in self.SEITEN:
+            eigene = [a for a in self.abschnitte(pfad) if a in self.GEMEINSAM]
+            self.assertEqual(eigene, self.GEMEINSAM, pfad)
+
+    def test_ablauf_verweist_nur_auf_abschnitte_die_es_gibt(self):
+        text = " ".join(lies(REPOSITORY, self.ABLAUF).split())
+        genannt = set()
+        for stelle in re.findall(r"\*\*Plattform-Seite:\*\* ((?:„[^“]+“(?: und )?)+)", text):
+            genannt.update(re.findall(r"„([^“]+)“", stelle))
+        self.assertGreaterEqual(len(genannt), 6, genannt)
+        for pfad in self.SEITEN:
+            fehlt = sorted(genannt - set(self.abschnitte(pfad)))
+            self.assertEqual(fehlt, [], pfad)
 
 
 class SchnittTest(unittest.TestCase):
