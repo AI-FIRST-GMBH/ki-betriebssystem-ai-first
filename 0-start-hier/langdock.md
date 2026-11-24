@@ -49,6 +49,12 @@ Langdock bei euch verwaltet.
 ## Schritt 3: Den Assistenten anlegen
 In Langdock heißt ein Assistent „Agent“. Er bekommt eine feste Anweisung und den Skill aus Schritt 2.
 
+> **Nimm für den Agenten ein starkes Modell.** Die Einrichtung ist ein langes Gespräch mit vielen Schritten. Dafür braucht
+> der Agent eines der stärksten Modelle, ein sogenanntes Frontier-Modell. Wir empfehlen **Claude Opus 5.5** oder ein
+> ähnlich starkes Modell. Kleinere, schnelle Modelle überspringen eher Schritte oder Fragen. Stell das Modell am Agenten
+> ein, bevor du auf **Erstellen** klickst. Steht Opus 5.5 bei euch nicht zur Auswahl, nimm das stärkste Modell in der Liste
+> oder frag die Person, die Langdock bei euch verwaltet.
+
 1. Klick links in der Leiste auf **Agenten**.
 2. Klick oben auf den schwarzen Knopf **Agenten erstellen**.
 3. Es öffnet sich eine Seite „Neuen Agent erstellen“. Schreib dort nichts, sondern klick rechts oben auf **Zum Editor**.
@@ -73,7 +79,7 @@ In Langdock heißt ein Assistent „Agent“. Er bekommt eine feste Anweisung un
     die Einrichtung braucht der Assistent sie nicht.
 12. Klick rechts oben auf den schwarzen Knopf **Erstellen**. Danach steht dort „Agent verwenden“.
 
-Alles andere auf der Seite lässt du, wie es ist. Klick nicht auf „Teilen“: Der Agent ist erst einmal nur für dich.
+Alles andere auf der Seite lässt du, wie es ist (außer dem Modell, siehe den Hinweis oben). Klick nicht auf „Teilen“: Der Agent ist erst einmal nur für dich.
 
 Steht „betriebssystem-einrichten“ bei Punkt 10 mehrmals in der Liste, hast du mehrere Fassungen hochgeladen, und du siehst
 nicht, welche die neueste ist. Dann lösch alle Fassungen (so wie in Schritt 2 unter „Lade die Datei nur einmal hoch“
