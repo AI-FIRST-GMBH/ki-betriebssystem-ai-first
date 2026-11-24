@@ -32,9 +32,10 @@ Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaub
 
 ## Datei für Langdock
 Die Datei zum Hochladen in Langdock liegt im Repository: `0-start-hier/einrichtung-langdock.zip`. Der Link in
-`0-start-hier/langdock.md` (und auf der Notion-Seite „KI-Betriebssystem einrichten“) zeigt direkt auf sie
-(`.../raw/main/0-start-hier/einrichtung-langdock.zip`). Nach jeder Änderung an Skills, Konzept, Vorlagen oder
-`2-werkzeuge/langdock.md` neu bauen:
+`0-start-hier/langdock.md` zeigt direkt auf sie (`.../raw/main/0-start-hier/einrichtung-langdock.zip`). Auf der
+Notion-Seite „KI-Betriebssystem einrichten“ hängt dieselbe Datei als Anhang (Langdock, Schritt 1), damit sie auch ohne
+Zugang zum Repository herunterladbar ist. Nach jeder Änderung an Skills, Konzept, Vorlagen oder `2-werkzeuge/langdock.md`
+neu bauen und den Anhang in Notion durch die neue Datei ersetzen (das prüft kein Test):
 ```
 python3 .github/pruefung/baue_zip.py
 ```
