@@ -5,7 +5,7 @@ Dateien dorthin, wo dein KI-Tool sie liest. Dazu kommen die Skills aus [../3-ski
 Betriebssystem liegen sie im Ordner `skills/`, ihre Prüffälle getrennt davon in `pruef-faelle/`. So sieht es auch das
 ausgefüllte Beispiel in [../5-beispiel/](../5-beispiel/).
 
-**Am einfachsten:** Lass dich vom Skill [betriebssystem-einrichten](../3-skills/betriebssystem-einrichten/SKILL.md) führen.
+**Am einfachsten:** Lass dich vom Skill [betriebssystem-einrichten](../SKILL.md) führen.
 Er fragt dich nacheinander alles ab, füllt die Dateien aus und sagt dir, wo jede in deinem Tool hinkommt.
 
 ## Was wo liegt

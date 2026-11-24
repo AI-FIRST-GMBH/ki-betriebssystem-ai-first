@@ -72,8 +72,8 @@ Automate im Spiel sind, im Power Platform Admin Center. Trag das Ergebnis in die
   [4-vorlagen/regeln/anbieter-check.md](../4-vorlagen/regeln/anbieter-check.md).
 
 ## Einrichtungs-Skill bereitstellen
-1. Pack den Ordner `3-skills/betriebssystem-einrichten/` als ZIP und lade ihn so hoch, wie es oben in der Zeile
-   „Skills“ steht.
+1. Lade die Datei `SKILL.md` aus dem Hauptordner des Repositorys als Skill hoch, so wie es oben in der Zeile „Skills“
+   steht (als ZIP: die `SKILL.md` allein in einem Ordner).
 2. Leg den Ordner `1-konzept/`, diese Seite, den Ordner `4-vorlagen/` und die Skills aus `3-skills/` dorthin, wo der Agent
    Dateien liest (Zeile „Wissensbasis“ oben). Den Unterordner `3-skills/_pruef-faelle/` lässt du weg, sonst liest der
    Agent beim Testen die erwarteten Antworten mit. Für die Einrichtung reicht das; die Vorlagen verschiebst du danach an ihren Platz.

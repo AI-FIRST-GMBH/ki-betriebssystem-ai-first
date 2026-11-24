@@ -65,8 +65,8 @@ Was rot ist, schaltet der Admin oder Besitzer des Workspaces ab, nicht die einze
 - Trag die Antworten in den [Anbieter-Check](../4-vorlagen/regeln/anbieter-check.md) ein. Keine Rechtsberatung.
 
 ## Einrichtungs-Skill bereitstellen
-1. Pack den Ordner `3-skills/betriebssystem-einrichten/` als ZIP und lade ihn so hoch, wie es oben in der Zeile
-   „Skills“ steht.
+1. Lade die Datei `SKILL.md` aus dem Hauptordner des Repositorys als Skill hoch, so wie es oben in der Zeile „Skills“
+   steht (als ZIP: die `SKILL.md` allein in einem Ordner).
 2. Leg den Ordner `1-konzept/`, diese Seite, den Ordner `4-vorlagen/` und die Skills aus `3-skills/` dorthin, wo der Agent
    Dateien liest (Zeile „Wissensbasis“ oben). Den Unterordner `3-skills/_pruef-faelle/` lässt du weg, sonst liest der
    Agent beim Testen die erwarteten Antworten mit. Für die Einrichtung reicht das; die Vorlagen verschiebst du danach an ihren Platz.
@@ -83,4 +83,4 @@ Was rot ist, schaltet der Admin oder Besitzer des Workspaces ab, nicht die einze
   Seitenleiste › Plugins; die Aktionen je App sieht nur der Admin in der Admin-Konsole unter Plugins
   ([Plugins](https://help.openai.com/en/articles/20001256-plugins-in-chatgpt), [Geplante Aufgaben](https://help.openai.com/en/articles/10291617-scheduled-tasks-in-chatgpt),
   [Admin-Steuerung Apps](https://help.openai.com/en/articles/11509118-admin-controls-security-and-compliance-for-plugins-and-apps)).
-- Ablauf der Einrichtung: [betriebssystem-einrichten](../3-skills/betriebssystem-einrichten/SKILL.md).
+- Ablauf der Einrichtung: [betriebssystem-einrichten](../SKILL.md).

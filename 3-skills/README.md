@@ -6,7 +6,7 @@ lesen. Wie ein Skill in dein Tool kommt, steht auf deiner Seite in [../2-werkzeu
 
 | Skill | Wofür | Du sagst zum Beispiel |
 | --- | --- | --- |
-| [betriebssystem-einrichten](betriebssystem-einrichten/SKILL.md) | führt Schritt für Schritt durch den Aufbau des ganzen Systems | „Richte unser KI-Betriebssystem ein“ |
+| [betriebssystem-einrichten](../SKILL.md) | führt Schritt für Schritt durch den Aufbau des ganzen Systems; liegt als `SKILL.md` im Hauptordner, damit das ganze Repository als ZIP der Skill ist | „Richte unser KI-Betriebssystem ein“ |
 | [bereich-interview](bereich-interview/SKILL.md) | bringt einen Bereich (z. B. Vertrieb) per Interview in die Wissensbasis | „Frag mich zu unserem Service-Bereich aus“ |
 | [wissen-einpflegen](wissen-einpflegen/SKILL.md) | pflegt eine neue Ansage oder ein Dokument mit Quelle ein | „Pflege das ein: …“, „Fürs Wiki: …“ |
 | [skill-bauen](skill-bauen/SKILL.md) | macht aus einer wiederkehrenden Aufgabe einen neuen Skill mit Prüffällen | „Mach daraus einen Skill“ |

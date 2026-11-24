@@ -59,7 +59,7 @@ bevor echte Daten hineinkommen.
 ## Vorlagen
 - Kern-Anweisung: [../4-vorlagen/AGENTS.md](../4-vorlagen/AGENTS.md)
 - Persönliche Anweisung: [../4-vorlagen/persoenliche-anweisung.md](../4-vorlagen/persoenliche-anweisung.md)
-- Einrichtung je Person: Skill [betriebssystem-einrichten](../3-skills/betriebssystem-einrichten/SKILL.md)
+- Einrichtung je Person: Skill [betriebssystem-einrichten](../SKILL.md)
 - Wo das in deinem Tool hinkommt: [../2-werkzeuge/](../2-werkzeuge/)
 
 ### Prompt: bestehende Agenten und GPTs zerlegen

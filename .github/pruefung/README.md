@@ -30,18 +30,18 @@ Personen, die neue Stände veröffentlichen.
 ## Ausnahmen
 Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaubt` tragen. Sparsam nutzen.
 
-## Datei für Langdock
-Die Datei zum Hochladen in Langdock liegt im Repository: `0-start-hier/einrichtung-langdock.zip`. Der Link in
-`0-start-hier/langdock.md` zeigt direkt auf sie (`.../raw/main/0-start-hier/einrichtung-langdock.zip`). Auf der
-Notion-Seite „KI-Betriebssystem einrichten“ hängt dieselbe Datei als Anhang (Langdock, Schritt 1), damit sie auch ohne
-Zugang zum Repository herunterladbar ist. Nach jeder Änderung an Skills, Konzept, Vorlagen oder `2-werkzeuge/langdock.md`
-neu bauen und den Anhang in Notion durch die neue Datei ersetzen (das prüft kein Test):
+## Das Repository ist der Einrichtungs-Skill
+Die Datei zum Hochladen ist das Repository selbst als ZIP, so wie GitHub es baut („Code“ › „Download ZIP“, Link in
+`0-start-hier/langdock.md`). Die `SKILL.md` im Hauptordner macht sie zum Skill, und alle Dateien, die er liest, liegen
+daneben. Was nicht hineingehört (dieser Ordner, Git-Dateien, die Prüffälle), nimmt `.gitattributes` aus. Eine eigens gebaute
+Kopie gibt es nicht. `pruefe_download.py` baut die ZIP wie GitHub und prüft sie gegen die Regeln von Langdock:
 ```
-python3 .github/pruefung/baue_zip.py
+python3 .github/pruefung/pruefe_download.py
+python3 .github/pruefung/pruefe_download.py --zip <von GitHub heruntergeladene ZIP>
 ```
-Die Tests werden rot, wenn die ZIP fehlt, nicht zum Stand passt oder ein Link auf die ZIP woandershin zeigt (zum Beispiel
-auf einen Release, den es nicht gibt; so am 24.11.2026 passiert). Für Leute ohne Zugang zum Repository geht der Link erst,
-wenn das Repository öffentlich ist.
+Gibt jemand die ZIP außerhalb von GitHub weiter (etwa als Anhang an einer Anleitung), ist das eine Kopie: Nach jeder
+Änderung neu herunterladen und ersetzen. Das prüft kein Test. Für Leute ohne Zugang zum Repository geht der Link in der
+Anleitung erst, wenn das Repository öffentlich ist.
 
 ## Tests
 ```

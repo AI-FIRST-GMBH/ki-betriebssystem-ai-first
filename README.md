@@ -20,9 +20,9 @@ Daneben gibt es zwei weitere Wege. Sie lassen sich mit der Einrichtung kombinier
 
 **Der ganze Weg in sieben Schritten**, vom Download bis das Team damit arbeitet: [VORGEHEN.md](VORGEHEN.md).
 
-**Das ganze Repository herunterladen** (zum Lesen oder Selbst-Anpassen; für die Einrichtung brauchst du das nicht, dort
-steht die richtige Datei): oben auf dieser Seite „Code“ → „Download ZIP“. Oder, wenn du mit Git arbeitest: das Repository
-klonen.
+**Das ganze Repository herunterladen:** oben auf dieser Seite „Code“ → „Download ZIP“. Diese eine Datei ist zugleich der
+Einrichtungs-Skill zum Hochladen: Die Anleitung des Skills liegt in [SKILL.md](SKILL.md) im Hauptordner, alles, was er
+liest, daneben. Oder, wenn du mit Git arbeitest: das Repository klonen.
 
 ## Was hier liegt
 | Ordner | Inhalt |
@@ -30,12 +30,13 @@ klonen.
 | [0-start-hier/](0-start-hier/README.md) | die Einrichtung für Einsteiger: Startseite und je Tool eine Schritt-für-Schritt-Anleitung |
 | [1-konzept/](1-konzept/README.md) | das Konzept zum Lesen: Prinzipien, sieben Bausteine, Begriffe |
 | [2-werkzeuge/](2-werkzeuge/) | je KI-Tool: wo welche Vorlage hinkommt, was du abschalten musst, Datenschutz |
-| [3-skills/](3-skills/README.md) | die fünf Skills, darunter Einrichten und Skills bauen, mit ihren Prüffällen |
+| [SKILL.md](SKILL.md) | der Einrichtungs-Skill: führt Schritt für Schritt durch den Aufbau des ganzen Systems |
+| [3-skills/](3-skills/README.md) | die weiteren Skills, darunter Skills bauen, und die Prüffälle aller Skills |
 | [4-vorlagen/](4-vorlagen/README.md) | die Vorlagen zum Kopieren und Ausfüllen |
 | [5-beispiel/](5-beispiel/) | dieselben Vorlagen, ausgefüllt für die erfundene Musterwerk GmbH |
 
-Der Ordner `.github/` enthält ein Prüfprogramm, das vor jeder Veröffentlichung nach sensiblen Daten sucht, und baut bei
-jedem neuen Stand die Datei zum Hochladen in Langdock. Für deine Einrichtung brauchst du ihn nicht.
+Der Ordner `.github/` enthält ein Prüfprogramm, das vor jeder Veröffentlichung nach sensiblen Daten sucht und prüft, ob
+die heruntergeladene ZIP als Skill taugt. Beim Herunterladen ist er nicht dabei, für deine Einrichtung brauchst du ihn nicht.
 
 ## Die sieben Bausteine auf einen Blick
 | Baustein | Was er ist |
@@ -60,4 +61,4 @@ jedem neuen Stand die Datei zum Hochladen in Langdock. Für deine Einrichtung br
 Wir entwickeln das Konzept weiter und veröffentlichen neue Stände hier. Was sich geändert hat, steht im
 [CHANGELOG](CHANGELOG.md). Deine eigene Kopie pflegst du selbst; übernimm aus neuen Ständen, was für dich passt.
 
-Lizenz: siehe [LICENSE](LICENSE).
+Lizenz: siehe [LICENSE.md](LICENSE.md).

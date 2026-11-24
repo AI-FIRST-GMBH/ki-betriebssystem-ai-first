@@ -1,0 +1,8 @@
+# Was beim Herunterladen des Repositorys wegbleibt (GitHub: „Code“ › „Download ZIP“, gebaut mit git archive).
+# Die heruntergeladene ZIP ist zugleich der Einrichtungs-Skill zum Hochladen (SKILL.md liegt im Hauptordner).
+# Weg bleiben: das Prüfprogramm, Git-Dateien (Langdock nimmt sie nicht an) und die Prüffälle der Skills, damit der
+# Agent die erwarteten Antworten nicht mitliest. Geprüft von .github/pruefung/pruefe_download.py.
+/.github export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
+/3-skills/_pruef-faelle export-ignore

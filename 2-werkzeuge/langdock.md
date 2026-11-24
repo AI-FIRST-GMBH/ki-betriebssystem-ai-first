@@ -80,20 +80,18 @@ Datenschutz-Fachleuten bestätigen.
 
 ## Einrichtungs-Skill bereitstellen
 So im Test am 18.11.2026 durchgespielt (deutsche Oberfläche):
-1. **ZIP bauen:** Fertig gebaut liegt sie in [`0-start-hier/einrichtung-langdock.zip`](../0-start-hier/einrichtung-langdock.zip),
-   die Anleitung für Einsteiger steht in [`0-start-hier/langdock.md`](../0-start-hier/langdock.md). Neu bauen nach jeder
-   Änderung: `python3 .github/pruefung/baue_zip.py` im Hauptordner (die Prüfung wird rot, wenn die ZIP nicht zum Stand passt),
-   oder von Hand: im Archiv genau ein Ordner `betriebssystem-einrichten/` (so heißt der Skill). Darin die Datei `SKILL.md` aus `3-skills/betriebssystem-einrichten/` und daneben die Ordner `1-konzept/`,
-   `2-werkzeuge/` (mindestens diese Seite), `3-skills/` (die übrigen Skills, ohne den Einrichtungs-Skill selbst, sonst liegt
-   er doppelt darin) und `4-vorlagen/`. Den Unterordner `3-skills/_pruef-faelle/` lässt du weg: Sonst liest der Agent beim
-   Testen die erwarteten Antworten mit. Langdock blendet den Ordner obenauf aus, behält die Zusatzdateien im Skill, und der
-   Agent liest sie (im Test am 24.11.2026 importiert; unter „DATEIEN“ standen `SKILL.md` und die vier Ordner).
+1. **ZIP holen:** Die Datei zum Hochladen ist das ganze Repository als ZIP, so wie GitHub es baut („Code“ › „Download
+   ZIP“). Die `SKILL.md` liegt im Hauptordner, alles, was der Skill liest, daneben; Prüfprogramm, Git-Dateien und Prüffälle
+   bleiben beim Herunterladen weg (`.gitattributes`). Die Anleitung für Einsteiger steht in
+   [`0-start-hier/langdock.md`](../0-start-hier/langdock.md). Langdock blendet den Ordner obenauf aus, behält die
+   Zusatzdateien im Skill, und der Agent liest sie (so mit der früheren, eigens gebauten ZIP am 24.11.2026 getestet). Ob
+   Langdock die ZIP von GitHub genauso annimmt: [OFFEN: mit dem ersten Upload bestätigen]. Die Regeln für die ZIP prüft
+   `.github/pruefung/pruefe_download.py`.
 2. **Hochladen:** Plugins › „Erstellen“ › „Skill“ › „skill hochladen“ › ZIP wählen › im Dialog „Skill konfigurieren“ auf
    „Importieren“. Lehnt Langdock die Datei ab, steht der Grund nur wenige Sekunden oben im Dialog (häufig: ein ungültiger
    Kopf in der `SKILL.md`). Im Test am 23.11.2026:
-   - Die ZIP des ganzen Repositorys lehnte Langdock mit „Blocked file type ".zip" found“ ab, weil darin die fertige ZIP
-     liegt. Sie ist ohnehin die falsche Datei: Ihr Ordner obenauf enthält keine `SKILL.md`, und
-     Langdock sucht sie laut Doku nur dort (abgeleitet, nicht getestet).
+   - Die ZIP des ganzen Repositorys lehnte Langdock mit „Blocked file type ".zip" found“ ab, weil damals eine fertige ZIP
+     darin lag. Seit 24.11.2026 liegt keine ZIP mehr im Repository, und die `SKILL.md` steht im Hauptordner.
    - Eine einzelne `SKILL.md` nahm Langdock ohne Warnung an, dann fehlen die Zusatzdateien. Prüfen: Im Dialog „Skill
      konfigurieren“ müssen unter „DATEIEN“ die Ordner stehen.
    - Jede hochgeladene Fassung steht unter demselben Namen, und in der Auswahl am Agenten stand eine alte Fassung oben. Vor

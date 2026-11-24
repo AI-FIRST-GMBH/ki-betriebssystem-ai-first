@@ -7,12 +7,13 @@ Die Knöpfe unten heißen so in der deutschen Oberfläche von Langdock. Ist dein
 anders.
 
 ## Schritt 1: Datei herunterladen
-1. Klick auf diesen Link: **[einrichtung-langdock.zip](https://github.com/AI-FIRST-GMBH/ki-betriebssystem-ai-first/raw/main/0-start-hier/einrichtung-langdock.zip)**.
-   Das ist der Skill „betriebssystem-einrichten“ als fertige Datei für Langdock, mit allen Vorlagen, die er braucht.
-2. Öffne deinen Ordner „Downloads“. Dort liegt jetzt die Datei „einrichtung-langdock.zip“.
+1. Klick auf diesen Link: **[ki-betriebssystem-ai-first-main.zip](https://github.com/AI-FIRST-GMBH/ki-betriebssystem-ai-first/archive/refs/heads/main.zip)**.
+   Das ist das ganze KI-Betriebssystem als eine Datei. Darin steckt der Skill „betriebssystem-einrichten“ mit allem, was er
+   braucht. Der Link geht nur, wenn du bei GitHub angemeldet bist und Zugang zum Repository hast.
+2. Öffne deinen Ordner „Downloads“. Dort liegt jetzt die Datei „ki-betriebssystem-ai-first-main.zip“.
 3. **Mach die Datei nicht auf.** Langdock braucht sie genau so, wie sie ist.
 
-Liegt in „Downloads“ statt der Datei ein Ordner „einrichtung-langdock“? Das macht Safari auf dem Mac von selbst. Dann:
+Liegt in „Downloads“ statt der Datei ein Ordner „ki-betriebssystem-ai-first-main“? Das macht Safari auf dem Mac von selbst. Dann:
 1. Klick oben in der Leiste auf „Safari“ und dann auf „Einstellungen …“.
 2. Klick auf „Allgemein“.
 3. Nimm den Haken bei „„Sichere“ Dateien nach dem Download öffnen“ heraus.
@@ -25,17 +26,15 @@ Liegt in „Downloads“ statt der Datei ein Ordner „einrichtung-langdock“? 
 4. Klick auf **Skill**.
 5. Klick auf **skill hochladen**.
 6. Klick in das Feld zum Auswählen. Es öffnet sich ein Fenster mit deinen Dateien.
-7. Klick in diesem Fenster auf „Downloads“ und dann doppelt auf „einrichtung-langdock.zip“.
+7. Klick in diesem Fenster auf „Downloads“ und dann doppelt auf „ki-betriebssystem-ai-first-main.zip“.
 8. Es öffnet sich ein Fenster „Skill konfigurieren“. Unter „DATEIEN“ steht eine lange Liste mit Ordnern wie „1-konzept“ und
-   „4-vorlagen“. Steht dort nur „SKILL.md“, ist es die falsche Datei: Klick auf **Zurück** und nimm „einrichtung-langdock.zip“.
+   „4-vorlagen“. Steht dort nur „SKILL.md“, ist es die falsche Datei: Klick auf **Zurück** und nimm „ki-betriebssystem-ai-first-main.zip“.
 9. Klick auf **Importieren**.
 
 Rechts oben steht dann kurz „Skill erfolgreich importiert.“ Der Skill heißt „betriebssystem-einrichten“.
 
-Klappt das Hochladen nicht, hast du die falsche Datei erwischt:
-- Die richtige Datei heißt genau „einrichtung-langdock.zip“ und ist etwa 90 KB groß.
-- Hast du auf GitHub das ganze Paket heruntergeladen (eine größere Datei, deren Name auf „main“ endet), ist es die falsche.
-  Lade die richtige Datei über den Link in Schritt 1.
+Klappt das Hochladen nicht:
+- Die richtige Datei heißt „ki-betriebssystem-ai-first-main.zip“.
 - Hast du die Datei aus Versehen geöffnet, lade sie noch einmal herunter (Schritt 1).
 
 **Lade die Datei nur einmal hoch.** Langdock zeigt jede hochgeladene Fassung unter demselben Namen, und man erwischt später
