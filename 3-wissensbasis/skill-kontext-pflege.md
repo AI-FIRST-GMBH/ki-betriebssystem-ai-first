@@ -1,6 +1,6 @@
 # Skill: kontext-pflege
 
-Drei Werte trägst du ein: Kürzel, Besitzer und in Schritt 4 eure führende Tabelle, also die Tabelle, in der eure Kunden oder Fälle gepflegt werden. Schritt 4 streichst du, wenn eure Abteilung keine Notizen zu Kunden oder Fällen führt.
+Vier Werte trägst du ein: Kürzel, Besitzer, Datum und in Schritt 4 eure führende Tabelle, also die Tabelle, in der eure Kunden oder Fälle gepflegt werden. Schritt 4 streichst du, wenn eure Abteilung keine Notizen zu Kunden oder Fällen führt.
 
 ## Name
 

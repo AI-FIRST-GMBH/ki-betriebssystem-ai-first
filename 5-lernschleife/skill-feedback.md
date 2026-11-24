@@ -1,6 +1,6 @@
 # Feedback-Skill
 
-Drei Werte trägst du ein: Kürzel, Link zu eurem Feedback-Log und Besitzer.
+Vier Werte trägst du ein: Kürzel, Link zu eurem Feedback-Log, Besitzer und Datum.
 
 ## Name
 

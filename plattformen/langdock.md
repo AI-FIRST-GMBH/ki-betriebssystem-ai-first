@@ -43,8 +43,11 @@ vor. Diese Seite sagt je Baustein, wo du in Langdock klickst und was dort gilt.
   über den Wissensordner: im Editor Abschnitt „Files“ (Dateien), vom Rechner oder aus einer Integration, höchstens 50
   Dateien. Eine hochgeladene Datei ersetzt du von Hand; eine Datei aus einer Integration gleicht sich täglich ab
   ([Dateien am Agenten](https://docs.langdock.com/en/using-langdock/troubleshooting/faq/knowledge-folders-and-direct-attachments)).
-- **Teilen:** mit dem ganzen Workspace oder mit Gruppen und Personen, je mit Nutz- oder Bearbeitungsrecht. Die Anweisungen
-  ändern kann nur, wer Bearbeitungsrecht hat.
+- **Name:** im Editor die Felder „Name“ und „Beschreibung“ über den Anweisungen.
+- **Teilen:** im Editor oben „Teilen“, mit dem ganzen Workspace oder mit Gruppen und Personen, je mit Nutz- oder
+  Bearbeitungsrecht. Die Anweisungen ändern kann nur, wer Bearbeitungsrecht hat.
+- **Chat mit dem Agenten:** Seitenleiste Agenten › Agent wählen, oder im Editor oben „Agent verwenden“. Für jeden
+  Test einen neuen Chat öffnen.
 - **Modell:** Für Aufbau und lange Abläufe ein starkes Modell wählen. Du stellst es am Knopf „Auto“ um: im Chat neben
   dem Eingabefeld, im Editor im Feld „Anweisungen“. „Auto“ heißt, Langdock wählt selbst. Modelle, die euer Tarif nicht
   enthält, stehen in der Liste, lassen sich aber nicht wählen. Standardmäßig sind nur Modelle an, die in der EU laufen;
@@ -80,8 +83,12 @@ vor. Diese Seite sagt je Baustein, wo du in Langdock klickst und was dort gilt.
   standardmäßig nicht, das schaltest du je Werkzeug ein
   ([Integrationen nutzen](https://docs.langdock.com/en/using-langdock/guides/integrations/using-integrations)).
 - **Schreibrecht nur auf kontext-index, kontext-log und Feedback-Log:** Häng nur die Tabellen-Aktionen an, die diese drei
-  Tabellen brauchen, und gib in der Ablage nur dort Bearbeitungsrecht. Excel verlangt für alle Aktionen, auch zum Lesen,
-  die Berechtigung `Files.ReadWrite.All`.
+  Tabellen brauchen. In Excel sind das „Get table rows“ zum Lesen, „Add table row“ für eine neue Zeile in Feedback-Log,
+  kontext-log und Index und „Update table row“ für eine geänderte Zeile im Index. Excel verlangt für alle Aktionen,
+  auch zum Lesen, die Berechtigung `Files.ReadWrite.All`.
+- **Wer in der Ablage Bearbeitungsrecht braucht:** Weil jede Person mit ihrem eigenen Konto schreibt, zählen ihre
+  Rechte in der Ablage. Am Feedback-Log braucht es jede Person, die Feedback geben soll. An kontext-index, kontext-log
+  und den Wissensdateien brauchen es nur die Besitzer.
 - **Weitere Systeme:** Mail über Microsoft Outlook Email oder Gmail, CRM über HubSpot, Salesforce, Pipedrive oder
   Microsoft Dynamics 365. Bei Outlook nur „Create draft“, „Update draft“ und lesende Aktionen anhängen
   ([Outlook](https://docs.langdock.com/en/admin/manage-integrations/microsoft-integration-scopes/outlook-email)).
@@ -110,6 +117,8 @@ Integrationen).
   schreiben“ (Name, Beschreibung und Anweisungen in die Felder) oder „skill hochladen“ mit einer `SKILL.md` oder einer
   ZIP mit `SKILL.md`. Einen eigenen Punkt „Skills“ hat die Seitenleiste nicht
   ([Anlegen](https://docs.langdock.com/en/using-langdock/skills/creating-skills)).
+- **Bearbeiten:** Seitenleiste „Plugins“ › Skill anklicken › „Skill bearbeiten“. Dort änderst du auch den Status im
+  Kopf des Skills.
 - **Anhängen:** im Editor des Agenten Abschnitt „Skills“ › „Skill hinzufügen“, dann „Update“ (Aktualisieren). Ein neuer
   Skill hängt nicht von selbst am Agenten. Lädst du eine neue Fassung hoch, lösch vorher die alte, sonst stehen beide
   unter demselben Namen in der Auswahl.

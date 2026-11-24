@@ -1,6 +1,6 @@
 # Skill: kontext-einpflegen
 
-Drei Werte trägst du ein: Kürzel, Besitzer und die Rolle, die neue Dateien freigibt.
+Vier Werte trägst du ein: Kürzel, Besitzer, Datum und die Rolle, die neue Dateien freigibt.
 
 ## Name
 

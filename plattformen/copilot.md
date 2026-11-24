@@ -3,6 +3,16 @@
 Stand: 24.11.2026 · Angaben ändern sich schnell; prüf sie am Doku-Link. In der Doku heißt das Produkt inzwischen oft nur
 „Microsoft Copilot“.
 
+**Noch nicht durchgespielt:** Diese Seite ist aus der Doku zusammengestellt. Einen echten Durchlauf wie für Langdock
+gab es noch nicht. Bekannte Lücken:
+
+- Der Ablauf sagt nicht, wann du zwischen Agent Builder und Copilot Studio wählst. Klär das vor Abschnitt 1.1.
+- Wie der kontext-index in die 8.000 Zeichen der Anweisung passt, ist nicht geklärt.
+- Die Vorlagen liefern Name, Beschreibung und Anweisungen eines Skills, aber keine fertige `SKILL.md` zum Zippen.
+- Für die Laufumgebung „Standard“ in Copilot Studio fehlen die meisten Klickwege.
+- Die Anweisungen des Agenten sprechen vom „Tabellen-Werkzeug“ und von Integrationen. In Copilot heißen diese Dinge
+  anders oder fehlen.
+
 **Kurz:** Gut ist, dass Copilot Mail, Kalender, Teams und SharePoint der Person schon kennt und dabei ihre Rechte und
 Vertraulichkeits-Labels beachtet; Skills im Format `SKILL.md` lassen sich seit November 2026 direkt in einen Agenten laden.
 Schwierig ist, dass die Anweisungen des Agenten höchstens 8.000 Zeichen lang sein dürfen und nicht in Wissensdateien
@@ -59,8 +69,8 @@ hier nicht geht“). Nimm Copilot Studio, wenn der Agent Feedback-Log, kontext-l
 
 - **Anlegen im Agent Builder:** Copilot › **Agents & Skills** › **New agent** › **Skip to configure**. Dann **Name**
   (höchstens 30 Zeichen), **Description** (höchstens 1.000) und **Instructions** (höchstens 8.000). Die
-  [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md) sind länger, kürze sie vorher (siehe „Kürzen auf 8.000
-  Zeichen“). Danach **Create** › **Share** mit dem Team: Rolle **Can chat**, Besitzer bekommen **Can edit**
+  [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md) liegen genau an dieser Grenze. Passen sie ausgefüllt
+  nicht, kürze sie (siehe „Kürzen auf 8.000 Zeichen“). Danach **Create** › **Share** mit dem Team: Rolle **Can chat**, Besitzer bekommen **Can edit**
   ([Agent bauen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-build-agents),
   [Agent teilen](https://learn.microsoft.com/en-us/microsoft-365-copilot/extensibility/agent-builder-share-manage-agents)).
 - **Anlegen in Copilot Studio, Laufumgebung Microsoft Copilot:** auf
@@ -101,11 +111,11 @@ hier nicht geht“). Nimm Copilot Studio, wenn der Agent Feedback-Log, kontext-l
 
 ## Kürzen auf 8.000 Zeichen
 
-Die [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md) haben leer 8.001 Zeichen, das Feld nimmt höchstens
-8.000. Kürze in dieser Reihenfolge:
+Die [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md) haben leer 8.000 Zeichen, genau so viele, wie das Feld
+nimmt. Mit deinen Angaben können sie länger werden. Passen sie nicht, kürze in dieser Reihenfolge:
 
 1. Streich den Abschnitt „## Dateien und konkurrierende Skills“ ganz (893 Zeichen). Er betrifft eingebaute Datei-Skills
-   und persönliche Skills. Danach liegt die Vorlage bei rund 7.100 Zeichen plus die ausgefüllten Platzhalter.
+   und persönliche Skills. Danach hat die leere Vorlage rund 7.100 Zeichen.
 2. Reicht das nicht und kann der Agent nicht schreiben (Agent Builder): Streich die Stellen zum Feedback-Skill (den
    Abschnitt „## Feedback“ und die Ausnahme zum Feedback-Log unter „## Datenquellen und Integrationen“). Setz dafür einen
    Satz ein, der das Feedback als Vorschlag zum Kopieren ausgeben lässt, etwa: „Feedback mit Dauerwirkung gibst du als
@@ -209,7 +219,7 @@ für Menschen zusätzlich in der Bibliothek.
   in der Anweisung beim Namen.
 - **Danach:** den Skill im kontext-index eintragen (Tab Aufgaben).
 - **Feedback-Log:** eine Tabelle für den [Feedback-Skill](../5-lernschleife/skill-feedback.md) (Kopfzeile in
-  [feedback-log.csv](../5-lernschleife/vorlage-feedback-log.csv)), z. B. Excel auf SharePoint oder eine SharePoint-Liste.
+  [vorlage-feedback-log.csv](../5-lernschleife/vorlage-feedback-log.csv)), z. B. Excel auf SharePoint oder eine SharePoint-Liste.
   Lesen und Schreiben: siehe Integrationen.
 
 ## Wissensbasis
@@ -293,7 +303,7 @@ für Menschen zusätzlich in der Bibliothek.
 
 ## Noch offen
 
-Das sagt die Doku nicht. Triffst du auf einen dieser Punkte, probier ihn aus. Rate nicht. Die ersten vier klärt der
+Das sagt die Doku nicht. Triffst du auf einen dieser Punkte, probier ihn aus. Rate nicht. Die ersten drei klärt der
 Technik-Test.
 
 - Ob der Agent Builder eine Wissensdatei aus SharePoint ganz und wörtlich liest.

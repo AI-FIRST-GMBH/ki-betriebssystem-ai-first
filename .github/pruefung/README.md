@@ -46,6 +46,12 @@ Start-Prompt verweist nur darauf. Der Ablauf nennt keine Plattform beim Namen, s
 Plattform-Seite. Deshalb haben beide Plattform-Seiten dieselben Abschnitte in derselben Reihenfolge, und jeder Abschnitt,
 den der Ablauf nennt, muss es auf beiden geben.
 
+## Behobene Widersprüche
+`WiderspruchTest` führt die Widersprüche, die die Prüfung vom 24.11.2026 gefunden hat, als Liste: Datei, Wortlaut,
+Grund. Kommt ein Wortlaut zurück, wird der Test rot. Er zählt außerdem die Zeichen der Anweisungs-Vorlage nach (8.000,
+davon 893 im ersten Abschnitt der Kürzungsregel) und hält fest, dass die Copilot-Seite als nicht durchgespielt
+gekennzeichnet ist. Nach einem echten Durchlauf mit Copilot entfernst du Kennzeichnung und Test zusammen.
+
 ## Schnitt nach dem Audit
 `SchnittTest` hält drei Entscheidungen vom 24.11.2026 fest: Im Text für Nutzer stehen keine Arbeitsspuren (Prüfdaten,
 Testberichte, Commits), nummerierte Schritte hat nur `ablauf-fuer-die-ki.md`, und die Plattform-Seiten sammeln offene

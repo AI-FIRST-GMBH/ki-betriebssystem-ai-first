@@ -186,6 +186,56 @@ class AblaufTest(unittest.TestCase):
             self.assertEqual(fehlt, [], pfad)
 
 
+class WiderspruchTest(unittest.TestCase):
+    """Widersprüche aus der Prüfung vom 24.11.2026 (vier unabhängige Prüfer). Jeder Eintrag stand so im Repository
+    und widersprach einer anderen Stelle. Die Liste ist der benannte Bestand: Neue Funde kommen hier dazu."""
+
+    # Datei, Wortlaut, der nicht zurückkommen darf, und warum.
+    BEHOBEN = [
+        ("3-wissensbasis/prompt-index-einrichten.md", "Der Index ist noch leer",
+         "Tab Orte und Tab Aufgaben sind laut Ablauf schon gefüllt, wenn der Prompt läuft"),
+        ("ablauf-fuer-die-ki.md", "Erst danach bekommen",
+         "Ein Skill wird nach drei Testfragen aktiv, nicht erst nach dem Navigations-Test"),
+        ("ablauf-fuer-die-ki.md", "Jeder Abschnitt nennt eine Prüfung", "1.5 hat keine Prüfung"),
+        ("ablauf-fuer-die-ki.md", "Drei Dinge bleiben immer", "Das Kürzel im Skill-Namen muss auch bleiben"),
+        ("README.md", "drei Werte eintragen", "Die Skills haben vier Stellen, das Datum zählt mit"),
+        ("README.md", "einmal in einen normalen Chat kopieren", "Der Index-Prompt läuft im Agenten"),
+        ("plattformen/copilot.md", "8.001", "Die Vorlage hat leer 8.000 Zeichen"),
+        ("1-agent/README.md", "8.001", "Die Vorlage hat leer 8.000 Zeichen"),
+    ]
+
+    def test_behobene_widersprueche_kommen_nicht_zurueck(self):
+        funde = [f"{pfad}: „{wortlaut}“ ({warum})" for pfad, wortlaut, warum in self.BEHOBEN
+                 if wortlaut in lies(REPOSITORY, pfad)]
+        self.assertEqual(funde, [])
+
+    def test_skill_einleitung_nennt_das_datum(self):
+        # Jeder Skill mit der Stelle [✏️ Datum] zählt sie in seiner ersten Zeile mit.
+        funde = []
+        for ordner in bausteine(REPOSITORY):
+            for datei in sorted(os.listdir(os.path.join(REPOSITORY, ordner))):
+                if not datei.startswith("skill-"):
+                    continue
+                text = lies(REPOSITORY, os.path.join(ordner, datei))
+                einleitung = next((z for z in text.splitlines() if "Werte trägst du ein" in z), "")
+                if "[✏️ Datum]" in text and "Datum" not in einleitung:
+                    funde.append(f"{ordner}/{datei}")
+        self.assertEqual(funde, [])
+
+    def test_vorlage_der_anweisungen_passt_genau_ins_copilot_feld(self):
+        # Die Copilot-Seite nennt 8.000 Zeichen und 893 für den ersten Abschnitt, der gestrichen wird. Nachzählen.
+        block = max(BLOCK.findall(lies(REPOSITORY, "1-agent/vorlage-anweisungen.md")), key=len)
+        self.assertEqual(len(block.rstrip("\n")), 8000)
+        anfang = block.index("## Dateien und konkurrierende Skills")
+        ende = block.index("\n## ", anfang + 5)
+        self.assertEqual(len(block[anfang:ende + 1]), 893)
+
+    def test_copilot_ist_als_nicht_durchgespielt_gekennzeichnet(self):
+        # Solange es keinen echten Durchlauf gibt. Nach einem Durchlauf: Kennzeichnung und diesen Test entfernen.
+        self.assertIn("**Noch nicht durchgespielt:**", lies(REPOSITORY, "plattformen/copilot.md"))
+        self.assertIn("nur mit Langdock", lies(REPOSITORY, "0-START-HIER.md"))
+
+
 class SchnittTest(unittest.TestCase):
     """Nach dem Audit vom 24.11.2026: Was Nutzer lesen, trägt keine Arbeitsspuren, und jede Zählung gibt es einmal."""
 

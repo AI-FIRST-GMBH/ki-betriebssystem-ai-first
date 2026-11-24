@@ -57,8 +57,8 @@ Der Dateiname sagt dir, was du mit einer Datei machst:
 | Name beginnt mit | Was es ist | Was du damit machst |
 | --- | --- | --- |
 | `vorlage-` | ein Text oder eine Tabelle mit ✏️-Stellen | ausfüllen. Das Ergebnis landet in deinem Agenten oder Wissensordner |
-| `prompt-` | ein Prompt, der eine Vorlage im Gespräch mit dir ausfüllt. Er enthält die Vorlage schon | einmal in einen normalen Chat kopieren und die Fragen beantworten |
-| `skill-` | ein fertiger Skill für den Betrieb des Systems | drei Werte eintragen, als Skill anlegen, an den Agenten hängen |
+| `prompt-` | ein Prompt, der eine Vorlage im Gespräch mit dir ausfüllt. Er enthält die Vorlage schon | in einen Chat kopieren und die Fragen beantworten. Meist ein normaler Chat; wo genau, sagt die erste Zeile der Datei |
+| `skill-` | ein fertiger Skill für den Betrieb des Systems | die ✏️-Stellen ausfüllen, als Skill anlegen, an den Agenten hängen |
 
 Zu fast jeder Vorlage gibt es einen Prompt. Meist brauchst du nur den Prompt. Die Vorlage zeigt dir, was dabei
 herauskommt.

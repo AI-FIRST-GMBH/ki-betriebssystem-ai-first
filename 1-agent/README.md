@@ -28,7 +28,7 @@ Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitte 1.1 und 1.2.
 | | Langdock | Microsoft Copilot |
 | --- | --- | --- |
 | Wo der Agent entsteht | Agents › „Create agent“ | im Agent Builder (einfach, ohne Aktionen) oder in Copilot Studio (mit Aktionen) |
-| Anweisungen | Feld „Instructions“, bis 50.000 Zeichen. Die Vorlage passt ohne Kürzen | höchstens 8.000 Zeichen. Die Vorlage hat leer 8.001, also erst kürzen |
+| Anweisungen | Feld „Instructions“, bis 50.000 Zeichen. Die Vorlage passt ohne Kürzen | höchstens 8.000 Zeichen. Die Vorlage hat leer 8.000 und liegt genau an der Grenze |
 | Profil | als Datei in der Zeile „Files“ am Agenten | als Wissen am Agenten. Der Agent Builder nimmt kein `.md`, speichere es als `.docx` oder `.txt` |
 | Teilen | mit dem Workspace, Gruppen oder einzelnen Personen | Agent Builder: „Share“. Copilot Studio: über Microsoft 365 und Teams |
 

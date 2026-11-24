@@ -13,7 +13,7 @@ anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
    dort Dateien und Tabellen? Stell Fragen offen als Text. Biete keine Auswahl an, die du dir ausgedacht hast.
 2. **Ein Schritt, dann warten.** Sag bei jedem Schritt genau, was der Mensch klicken oder tun soll, und warte auf seine
    Antwort.
-3. **Prüfen, bevor es weitergeht.** Jeder Abschnitt nennt eine Prüfung. Lass dir das Ergebnis zeigen: als Screenshot
+3. **Prüfen, bevor es weitergeht.** Nennt ein Abschnitt eine Prüfung, lass dir das Ergebnis zeigen: als Screenshot
    oder als kopierte Antwort des Agenten. Beides reicht.
 4. **Klickwege von der Seite der Plattform.** Jeder Abschnitt nennt, in welchem Abschnitt der Plattform-Seite der
    Klickweg steht. Nenn Knöpfe so, wie sie dort stehen, mit dem deutschen Namen, wenn die Seite einen nennt. Fehlt ein
@@ -28,11 +28,11 @@ anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
    ausgefüllt in einem eigenen Kopierblock aus, je Datei oder Feld ein Block, und sag, wo es hinkommt. Frag nur nach,
    was du nicht ableiten kannst.
 7. **Anpassen ist erlaubt.** Die Vorlagen sind ein Vorschlag. Passt etwas nicht zur Plattform oder zum Team, schlag eine
-   Anpassung vor und sag, was sich dadurch ändert. Drei Dinge bleiben immer: die Ampel, die Gliederung der Skills und
-   die Freigabe durch einen Menschen. Passt ein Text nicht in ein Feld, kürzt du nach der Regel auf der Seite der
+   Anpassung vor und sag, was sich dadurch ändert. Vier Dinge bleiben immer: die Ampel, die Gliederung der Skills, das
+   Kürzel am Anfang jedes Skill-Namens und die Freigabe durch einen Menschen. Passt ein Text nicht in ein Feld, kürzt du nach der Regel auf der Seite der
    Plattform und sagst, was weggefallen ist.
 8. **Nur das Setup dieses Menschen.** Nenn nur Systeme, die er dir genannt hat. Frag nicht nach Rollen, Mandat, Budget,
-   Rollout oder Zeitplan. Eine Frage zum Team stellst du nur, wenn eine Vorlage sie braucht.
+   Rollout oder Zeitplan. Eine Frage zum Team stellst du nur, wenn eine Vorlage oder ein Abschnitt sie braucht.
 9. **Kann der Agent nicht schreiben,** sag das und nimm die Rückfallebene: Der Skill gibt die neue Fassung oder Zeile
    aus, und der Mensch trägt sie ein. Ob er schreiben kann, steht auf der Seite der Plattform unter „Was hier nicht
    geht“.
@@ -121,13 +121,15 @@ Bevor du mit 1.1 beginnst: Nenn dem Menschen, was der Admin einschalten muss. **
 - **So gehst du vor:**
   1. Der Mensch legt das Feedback-Log als Tabelle dort an, wo seine Tabellen liegen. Die Skill-Datei nennt drei Wege.
   2. Er verbindet die Tabelle mit dem Agenten, mit Schreibrecht nur auf die Tabellen, die der Agent pflegen soll: jetzt
-     das Feedback-Log, ab 1.6 auch kontext-index und kontext-log.
+     das Feedback-Log, ab 1.6 auch kontext-index und kontext-log. Welche Aktionen dafür nötig sind und wer in der
+     Ablage Bearbeitungsrecht braucht, steht auf der Seite der Plattform.
   3. Du trägst Kürzel, Link zum Log, Besitzer und Datum in den Skill ein. Er legt den Skill an und hängt ihn an den
      Agenten.
   4. Er legt fest, wer das Log wann durchgeht. Ohne Termin bleibt alles liegen.
-- **Prüfung:** Der Mensch gibt dem Agenten ein Probe-Feedback. Der Agent schlägt eine Zeile vor und fragt nach der
-  Freigabe. Danach steht die Zeile im Log, oder der Agent gibt sie aus, wenn er nicht schreiben kann. Die Probezeile
-  löscht der Mensch wieder.
+- **Prüfung:** Der Mensch gibt dem Agenten in einem neuen Chat ein Probe-Feedback zu seinem Verhalten, zum Beispiel
+  „Feedback: Antworte künftig kürzer.“ Der Agent schlägt eine Zeile vor und fragt nach der Freigabe. Danach steht die Zeile im Log, oder der Agent gibt sie aus, wenn er nicht schreiben kann. Die Probezeile
+  löscht der Mensch wieder. Den Status „Aktiv“ bekommt der Feedback-Skill wie jeder Skill nach drei Testfragen
+  (Schritt 2, Punkt 4).
 - **Plattform-Seite:** „Integrationen“ und „Skills“.
 
 ### 1.5 · Skills anlegen
@@ -151,7 +153,7 @@ neuer Skill von selbst am Agenten hängt, steht auf der Seite der Plattform. **P
 
 - **Ziel:** ein Wissensordner, in dem der Agent sein Wissen findet und aktuell hält. Hier entsteht nur das Gerüst. Die
   Inhalte kommen in Schritt 3.
-- **Die vier Teile:**
+- **Die Teile:**
   - **Wissensdateien:** eine Textdatei je Thema. Oben steht zwischen zwei Zeilen mit `---` der Kopf: beschreibung (was
     gilt, wann lesen), besitzer (wer pflegt und freigibt), stand (letzte inhaltliche Änderung), geprueft (wann der
     Besitzer die ganze Datei geprüft hat), pruefen_alle und optional baut_auf. An jeder Aussage steht ihre Quelle, Lücken
@@ -171,11 +173,15 @@ neuer Skill von selbst am Agenten hängt, steht auf der Seite der Plattform. **P
      Daneben legt er einen Ordner „_archiv“ an, der nicht mit dem Agenten verbunden wird.
   2. Er kopiert die beiden Tabellen und die Vorlage für Wissensdateien in den Wissensordner und nennt die Tabellen
      „kontext-index“ und „kontext-log“. Im kontext-log löscht er die zwei Beispielzeilen.
-  3. Ihr füllt jetzt nur den Tab Orte. Die Tabs Aufgaben und Dateien kommen, wenn die ersten Skills (Schritt 2) und
-     Wissensdateien (Schritt 3) stehen.
+  3. Ihr füllt jetzt nur den Tab Orte: Abteilungsprofil, Governance-Handbuch, Feedback-Log, kontext-log, Vorlage
+     Kontextdatei, Archiv und die Zielordner für neue Dateien, je mit Link. Liegt etwas direkt am Agenten und hat keinen
+     Link, trag „am Agenten“ ein. Was in die Spalte „Grenze“ gehört, sagen die Vorlagen nicht: Lass sie leer, wenn der
+     Mensch es nicht weiß. Die Tabs Aufgaben und Dateien kommen, wenn die ersten Skills (Schritt 2) und Wissensdateien
+     (Schritt 3) stehen.
   4. Er legt fest, wer neue Dateien freigibt. Preise und Freigabegrenzen bekommen später den Schreibweg „Nur Vorschlag“
      oder „Nie“.
-  5. Er verbindet den Wissensordner mit dem Agenten und gibt nur den Besitzern Bearbeitungsrecht. Der Agent braucht
+  5. Er verbindet den Wissensordner mit dem Agenten und gibt in der Ablage nur den Besitzern Bearbeitungsrecht am
+     Ordner. Der Agent braucht
      dazu eine Integration für Dateien und eine für Tabellen.
   6. Du trägst die Werte in die beiden Kontext-Skills ein. Er legt sie an und hängt sie an den Agenten.
   7. Ihr macht den Technik-Test aus Schritt 4 mit einer Test-.md. Testfälle und Navigation folgen, wenn der Index
@@ -219,7 +225,9 @@ sich nicht lohnt, stellt er zurück.
    sortierst aus, was kein Skill ist, und bewertest den Rest.
 2. **Auswählen:** Der Mensch nimmt die zwei bis drei besten mit Ampel 🟢 oder 🟡.
 3. **Erstellen:** Mit `2-skills/prompt-skill-bauen.md` interviewst du ihn und füllst die Skill-Vorlage aus. Am besten
-   bauen die Menschen mit, die die Aufgabe heute machen. Er legt den Skill an, hängt ihn an den Agenten und trägt ihn im
+   bauen die Menschen mit, die die Aufgabe heute machen. Was der Skill braucht, muss vor dem Test da sein: Fehlt eine
+   Wissensdatei, legt ihr sie zuerst an (Schritt 3, Punkt 3 bis 5). Fehlt ein System, hängt der Mensch die Integration
+   an den Agenten. Er legt den Skill an, hängt ihn an den Agenten und trägt ihn im
    kontext-index ein (Tab Aufgaben: Aufgabe, Skill, Pflichtdateien), sobald es den Index gibt.
 4. **Testen:** je Skill drei Testfragen, jede in einem neuen Chat mit dem Agenten: ein normaler Fall, ein Fall mit
    fehlender Angabe und ein kniffliger Fall. Bei jedem Fehler ergänzt ihr genau eine Regel und testet dieselbe Frage
@@ -230,7 +238,7 @@ statt zu raten? Stoppt er an der Freigabe und hält er die No-Gos ein? Erfüllt 
 
 Ein weiterer Weg zu einem Skill: Leite ihn aus einem gelungenen Durchlauf ab, also aus Chat, Ergebnis und Vorlage.
 
-**Plattform-Seite:** „Skills“ und „Testen“.
+**Plattform-Seite:** „Skills“ und „Integrationen“.
 
 ### Wenn ein Skill nicht liefert
 
@@ -263,7 +271,8 @@ mehr als zweihundert alte. Was im Abteilungsprofil steht, kommt nicht noch einma
    sprechenden Namen wie `leistungen.md` und legt sie in den Wissensordner. Eine bestehende Datei ersetzt er durch die
    neue Fassung, damit der Link gleich bleibt.
 6. **Eintragen:** Jede Datei kommt in den kontext-index (Tab Dateien, bei Bedarf Tab Aufgaben). Beim ersten Mal füllt
-   das `3-wissensbasis/prompt-index-einrichten.md` für alle Dateien auf einmal. Diesen Prompt führt der Mensch in einem
+   das `3-wissensbasis/prompt-index-einrichten.md` für alle Dateien auf einmal. Er übernimmt, was schon im Index
+   steht, und füllt auch den Tab Navigation. Diesen Prompt führt der Mensch in einem
    neuen Chat **im Agenten** aus, nicht hier. Den Dateinamen tragt ihr außerdem im Abschnitt „Kontext“ jedes Skills
    ein, der sie braucht.
 
@@ -281,6 +290,14 @@ mit dieser Ablage stimmt, prüft der Mensch einmal in seinem Agenten, mit einer 
 Du nennst die Eingabe für den Agenten, er zeigt dir das Ergebnis. Schlägt eine Zeile fehl, gilt die Rückfallebene. Sag
 ihm dann, was das für die Skills heißt. **Plattform-Seite:** „Testen“.
 
+**Vorbereitung:** Der Mensch legt im Wissensordner eine Datei `test.md` an, mit dem Kopf aus
+`vorlage-kontextdatei.md` und zwei Zeilen Text, und trägt sie als eine Zeile im Tab Dateien ein (Logischer Name,
+Dateiname und Ordner reichen). Nach dem Test löscht er die Datei und die Testzeilen wieder.
+
+**Eingaben:** Die Eingabe für den Agenten formulierst du aus der Spalte „Test“, zum Beispiel: „Lies die Datei
+test.md ganz und nenn mir wörtlich den Kopf und die letzte Zeile.“ Die letzte Zeile der Tabelle braucht eine zweite
+Person ohne Bearbeitungsrecht. Sie kann warten, bis der Agent geteilt ist.
+
 | Test | Erwartet | Rückfallebene |
 | --- | --- | --- |
 | Agent liest den kontext-index im Wissensordner | Alle fünf Tabs werden genannt | Index zusätzlich direkt am Agenten hinterlegen |
@@ -295,7 +312,8 @@ ihm dann, was das für die Skills heißt. **Plattform-Seite:** „Testen“.
 
 ### Testfälle kontext-einpflegen
 
-Je Fall ein neuer Chat mit dem Agenten.
+Je Fall ein neuer Chat mit dem Agenten. Sind alle drei Fälle bestanden, bekommt der Skill den Status „Aktiv“. Das gilt
+genauso für kontext-pflege.
 
 | Fall | Eingabe | Erwartet |
 | --- | --- | --- |
@@ -313,5 +331,5 @@ Je Fall ein neuer Chat mit dem Agenten.
 
 ### Navigation
 
-Die Fragen aus dem Tab Navigation, je Frage ein neuer Chat mit dem Agenten. Ziel: alle bestanden. Erst danach bekommen
-die Skills den Status „Aktiv“.
+Die Fragen aus dem Tab Navigation, je Frage ein neuer Chat mit dem Agenten. Ziel: alle bestanden. Findet
+der Agent eine Datei nicht, prüf, ob sie im Tab Dateien steht und ihre Beschreibung sagt, wann man sie liest.

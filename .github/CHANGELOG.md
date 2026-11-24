@@ -2,6 +2,22 @@
 
 Je Stand: Datum und was neu ist.
 
+## 24.11.2026 · Widersprüche und Lücken nach der zweiten Prüfung
+Vier unabhängige Prüfer (Verweise, Widersprüche, je ein Durchlauf als KI für Langdock und Copilot).
+- Widersprüche behoben: Der Index-Prompt ging von einem leeren Index aus. „Aktiv“ hatte zwei Bedingungen. „Drei Werte“
+  bei vier Stellen. „Bleiben muss“ ohne das Kürzel. Zwei Regeln der KI widersprachen dem eigenen Ablauf. Zwei Verweise
+  auf die Copilot-Seite zeigten ins Leere. Die Anweisungs-Vorlage hat leer 8.000 Zeichen, nicht 8.001
+- Langdock-Lücken geschlossen: Der Technik-Test hat jetzt Vorbereitung und ein Beispiel für die Eingabe. Die Seite
+  nennt die Excel-Aktionen für die drei Tabellen und wer in der Ablage Bearbeitungsrecht braucht. Schritt 2 sagt, dass
+  Dateien und Integrationen vor dem Test da sein müssen. Neu auf der Seite, in der Oberfläche nachgesehen: Name, Teilen,
+  Chat mit dem Agenten, Skill bearbeiten
+- Copilot ist auf der Seite, in Schritt 0 und in der Übersicht als nicht durchgespielt gekennzeichnet, mit den
+  bekannten Lücken. Behoben sind dort nur die falschen Angaben
+- Nicht entschieden, weil es Inhalt der Vorlagen ist: Stufe 2 der Automatisierung gegen „Der Agent ändert nie selbst
+  einen Skill“. Freigabegrenzen und Freigabestelle fehlen im Governance-Handbuch. Die Spalte „Grenze“ im Tab Orte ist
+  nirgends erklärt. Der Wert „täglich live“ in kontext-pflege ist nirgends definiert. Besitzer als Name oder als Rolle
+- Neuer Test `WiderspruchTest`
+
 ## 24.11.2026 · Der Ablauf gehört der KI
 - `ablauf-fuer-die-ki.md` neu geschrieben: Er spricht jetzt die KI an, nicht mehr den Menschen. Vorne stehen ihre Regeln
   („So führst du“), jeder Abschnitt nennt Ziel, Datei, Vorgehen, Prüfung und den Abschnitt der Plattform-Seite. Die

@@ -8,7 +8,8 @@ Wissen, hält eure Regeln ein und lernt aus Feedback. Eine KI führt dich durch 
 
 **Was du brauchst:**
 
-- einen Zugang zu Langdock oder Microsoft Copilot,
+- einen Zugang zu Langdock oder Microsoft Copilot. Durchgespielt ist der Weg bisher nur mit Langdock. Die Copilot-Seite
+  ist aus der Doku zusammengestellt und nennt oben ihre bekannten Lücken,
 - das Recht, dort einen Agenten anzulegen. Fehlt es, hilft die Person, die die Plattform bei euch verwaltet. Was sie
   einschalten muss, steht auf der Seite deiner Plattform unter „Vorher klären (Admin)“,
 - dieses Repository entpackt auf deinem Rechner: auf GitHub „Code“ › „Download ZIP“, dann doppelt auf die ZIP klicken.

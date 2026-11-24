@@ -1,19 +1,20 @@
 # Plattformen: Langdock und Microsoft Copilot
 
 Das Konzept ist auf jeder Plattform dasselbe. Die Umsetzung nicht: Felder heißen anders, Grenzen sind andere, und
-manches geht gar nicht. Jede Seite hier sagt zuerst, was der Admin einschalten muss. Dann folgen die Bausteine mit
+manches geht gar nicht. Jede Seite hier sagt weit oben, was der Admin einschalten muss. Dann folgen die Bausteine mit
 Klickwegen, Integrationen und Rechten, danach „Was hier nicht geht und was du stattdessen tust“ und am Ende, was noch
 offen ist.
 
 | Plattform | Seite |
 | --- | --- |
 | Langdock | [langdock.md](langdock.md) |
-| Microsoft Copilot (Agent Builder und Copilot Studio) | [copilot.md](copilot.md) |
+| Microsoft Copilot (Agent Builder und Copilot Studio), noch nicht durchgespielt | [copilot.md](copilot.md) |
 
 ## Was geht wo
 
 Die Kurzfassung für alle, die noch wählen. Einzelheiten und Doku-Links stehen auf der Seite der Plattform. „offen“
-heißt: Die Doku sagt es nicht. Das klärt der Technik-Test im [Ablauf](../ablauf-fuer-die-ki.md).
+heißt: Die Doku sagt es nicht. Ob der Agent lesen und schreiben kann, klärt der Technik-Test im
+[Ablauf](../ablauf-fuer-die-ki.md).
 
 | | Langdock | Copilot Agent Builder | Copilot Studio |
 | --- | --- | --- | --- |

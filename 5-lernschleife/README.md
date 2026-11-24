@@ -24,7 +24,7 @@ oder fehlte. Für Wissen nimmt der Agent denselben Weg mit dem Skill „kontext-
 
 | Datei | Wofür |
 | --- | --- |
-| [skill-feedback.md](skill-feedback.md) | nimmt Feedback auf, bessert das Ergebnis nach und schreibt nach deiner Freigabe genau eine Zeile ins Log: was schiefging, welche Stelle sich ändern soll, der Text vorher und nachher und ein fertiger Prompt für die Änderung. Du trägst drei Werte ein: Kürzel, Link zum Log, Besitzer |
+| [skill-feedback.md](skill-feedback.md) | nimmt Feedback auf, bessert das Ergebnis nach und schreibt nach deiner Freigabe genau eine Zeile ins Log: was schiefging, welche Stelle sich ändern soll, der Text vorher und nachher und ein fertiger Prompt für die Änderung. Du trägst vier Werte ein: Kürzel, Link zum Log, Besitzer, Datum |
 | [vorlage-feedback-log.csv](vorlage-feedback-log.csv) | die Kopfzeile des Feedback-Logs mit 18 Spalten. Leg sie als Tabelle an |
 
 Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.4. Liefert ein Skill trotz Feedback nicht, hilft die Liste „Wenn
