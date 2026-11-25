@@ -2,6 +2,13 @@
 
 Je Stand: Datum und was neu ist.
 
+## 25.11.2026 · Eigene Umbau-Fehler zurückgenommen
+Eine Verlust-Prüfung hat die umgeschriebenen Dateien mit dem Stand vor dem Umbau verglichen. Zurückgenommen ist nur,
+was beim Umschreiben schlechter geworden war, alles auf der Langdock-Seite: zwei Doku-Links wieder da, der Hinweis, dass
+Knöpfe in der deutschen Oberfläche anders heißen können, wieder da, zwei Aussagen zu OneDrive wieder so vorsichtig wie
+vorher („nennt die Doku nicht“ statt „geht nicht“), ein offener Punkt wieder unter „Noch offen“. Die übrigen Funde
+dieser Runde sind bewusst nicht behoben.
+
 ## 24.11.2026 · Widersprüche und Lücken nach der zweiten Prüfung
 Vier unabhängige Prüfer (Verweise, Widersprüche, je ein Durchlauf als KI für Langdock und Copilot).
 - Widersprüche behoben: Der Index-Prompt ging von einem leeren Index aus. „Aktiv“ hatte zwei Bedingungen. „Drei Werte“

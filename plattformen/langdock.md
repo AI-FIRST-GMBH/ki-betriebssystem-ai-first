@@ -1,7 +1,8 @@
 # Langdock
 
 Stand: 24.11.2026 · Angaben ändern sich schnell; prüf sie am Doku-Link. Knöpfe und Felder heißen hier wie in der englischen
-Doku, der deutsche Name steht in Klammern. Steht nur ein deutscher Name da, stammt er aus der deutschen Oberfläche.
+Doku; in der deutschen Oberfläche können sie anders heißen. Wo wir den deutschen Namen kennen, steht er in Klammern.
+Steht nur ein deutscher Name da, stammt er aus der deutschen Oberfläche.
 
 **Kurz:** Langdock deckt alle Bausteine ab: geteilte Agenten, eine eingebaute Skill-Funktion, Ordner aus SharePoint, Google
 Drive, OneDrive oder Confluence als Wissen, Integrationen mit Aktionen, die der Admin einzeln abschalten kann, und Workflows
@@ -92,7 +93,8 @@ vor. Diese Seite sagt je Baustein, wo du in Langdock klickst und was dort gilt.
 - **Weitere Systeme:** Mail über Microsoft Outlook Email oder Gmail, CRM über HubSpot, Salesforce, Pipedrive oder
   Microsoft Dynamics 365. Bei Outlook nur „Create draft“, „Update draft“ und lesende Aktionen anhängen
   ([Outlook](https://docs.langdock.com/en/admin/manage-integrations/microsoft-integration-scopes/outlook-email)).
-- **Ausprobieren:** im normalen Chat mit `@` und dem Namen der Integration.
+- **Ausprobieren:** im normalen Chat mit `@` und dem Namen der Integration
+  ([Integrationen](https://docs.langdock.com/en/admin/manage-integrations/integrations-guide)).
 
 ## Governance
 
@@ -119,7 +121,8 @@ Integrationen).
   ([Anlegen](https://docs.langdock.com/en/using-langdock/skills/creating-skills)).
 - **Bearbeiten:** Seitenleiste „Plugins“ › Skill anklicken › „Skill bearbeiten“. Dort änderst du auch den Status im
   Kopf des Skills.
-- **Anhängen:** im Editor des Agenten Abschnitt „Skills“ › „Skill hinzufügen“, dann „Update“ (Aktualisieren). Ein neuer
+- **Anhängen:** im Editor des Agenten Abschnitt „Skills“ › „Skill hinzufügen“, dann „Update“ (Aktualisieren)
+  ([Skills](https://docs.langdock.com/en/using-langdock/skills/introduction)). Ein neuer
   Skill hängt nicht von selbst am Agenten. Lädst du eine neue Fassung hoch, lösch vorher die alte, sonst stehen beide
   unter demselben Namen in der Auswahl.
 - **Grenzen:** Name 64, Beschreibung 1.024, Anweisungen 50.000 Zeichen; je Person höchstens 30 aktive Skills. Hängt an
@@ -168,11 +171,11 @@ Integrationen).
 - **Anweisung für alle, persönliche Anweisung, Pflicht-Skills und Gedächtnis wirken nicht im Agenten.** Häng alles, was
   gelten soll, am Agenten selbst an ([Workspace](https://docs.langdock.com/en/admin/workspace/workspace),
   [Persönlich](https://docs.langdock.com/en/using-langdock/account/custom-instructions)).
-- **Datei auf SharePoint oder OneDrive an derselben Stelle ersetzen:** Es gibt „Upload file“, aber keine Aktion zum
-  Ersetzen. Das klärt der Technik-Test; schlägt er fehl, gibt der Skill die neue Fassung aus und der Besitzer ersetzt die
+- **Datei auf SharePoint oder OneDrive an derselben Stelle ersetzen:** SharePoint hat „Upload file“, aber keine Aktion
+  zum Ersetzen. Für OneDrive nennt die Doku ebenfalls keine. Das klärt der Technik-Test; schlägt er fehl, gibt der Skill die neue Fassung aus und der Besitzer ersetzt die
   Datei. Mit Google Drive geht es über „Replace file“.
-- **OneDrive schreibt nur ins persönliche OneDrive.** „Upload file“ der OneDrive-Integration erreicht keine Team-Ablagen
-  und kann nicht verschieben. Liegt der Wissensordner auf SharePoint, nimm die SharePoint-Integration
+- **OneDrive schreibt nur ins persönliche OneDrive.** „Upload file“ der OneDrive-Integration erreicht keine Team-Ablagen.
+  Eine Aktion zum Verschieben nennt die Doku für OneDrive nicht. Liegt der Wissensordner auf SharePoint, nimm die SharePoint-Integration
   ([OneDrive](https://docs.langdock.com/en/admin/manage-integrations/microsoft-integration-scopes/onedrive)).
 - **Eine Integration auf einzelne Dateien begrenzen:** Eine Einstellung dafür nennt die Doku nicht. Setz die Rechte in
   der Ablage und häng nur die nötigen Aktionen an (siehe Integrationen).
@@ -192,4 +195,5 @@ Das sagt die Doku nicht. Triffst du auf einen dieser Punkte, probier ihn aus ode
 - Wo der Admin Skills für den Workspace einschaltet.
 - Die genauen Namen der Aktionen von Google Sheets.
 - Ob „Upload file“ auf SharePoint eine bestehende Datei mit gleichem Namen überschreibt.
+- Ob sich eine Integration auf einzelne Dateien oder Tabellen begrenzen lässt.
 - Ob ein normaler Chat eine ZIP annimmt und liest.
