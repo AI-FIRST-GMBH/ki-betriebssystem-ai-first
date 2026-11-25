@@ -236,6 +236,23 @@ class WiderspruchTest(unittest.TestCase):
         self.assertIn("nur mit Langdock", lies(REPOSITORY, "0-START-HIER.md"))
 
 
+class VersprechenTest(unittest.TestCase):
+    """Entscheidung 25.11.2026: Fest ist das Konzept. Die Plattform-Seiten sind eine Hilfe mit Datum, keine Garantie.
+    Funde zu Klickwegen sind deshalb Verschleiß, kein Mangel am Repository. Das steht überall, wo jemand es lesen muss."""
+
+    def test_plattform_seiten_sind_als_hilfe_gekennzeichnet(self):
+        for pfad in ("plattformen/langdock.md", "plattformen/copilot.md"):
+            kopf = "\n".join(lies(REPOSITORY, pfad).splitlines()[:8])
+            self.assertIn("**Hilfe mit Datum:**", kopf, pfad)
+            self.assertIn("gilt die Plattform", kopf, pfad)
+
+    def test_readme_und_ablauf_sagen_was_fest_ist(self):
+        for pfad in ("README.md", "plattformen/README.md", "ablauf-fuer-die-ki.md"):
+            text = " ".join(lies(REPOSITORY, pfad).split())
+            self.assertIn("Hilfe mit Datum", text, pfad)
+            self.assertIn("gilt die Plattform", text.replace("gilt, was die Plattform zeigt", "gilt die Plattform"), pfad)
+
+
 class SchnittTest(unittest.TestCase):
     """Nach dem Audit vom 24.11.2026: Was Nutzer lesen, trägt keine Arbeitsspuren, und jede Zählung gibt es einmal."""
 

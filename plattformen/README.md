@@ -1,7 +1,8 @@
 # Plattformen: Langdock und Microsoft Copilot
 
 Das Konzept ist auf jeder Plattform dasselbe. Die Umsetzung nicht: Felder heißen anders, Grenzen sind andere, und
-manches geht gar nicht. Jede Seite hier sagt weit oben, was der Admin einschalten muss. Dann folgen die Bausteine mit
+manches geht gar nicht. Die Seiten hier sind eine Hilfe mit Datum, keine Garantie: Plattformen ändern sich schneller
+als diese Texte. Sieht es bei dir anders aus, gilt die Plattform. Jede Seite hier sagt weit oben, was der Admin einschalten muss. Dann folgen die Bausteine mit
 Klickwegen, Integrationen und Rechten, danach „Was hier nicht geht und was du stattdessen tust“ und am Ende, was noch
 offen ist.
 

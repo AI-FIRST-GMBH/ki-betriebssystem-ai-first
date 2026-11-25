@@ -47,6 +47,10 @@ Jede Baustein-Seite trennt zwei Dinge:
   darfst sie kürzen, umbenennen oder anders lösen, solange das Prinzip hält. Jede Seite sagt, was du anders machen
   kannst und was auf Langdock und Copilot jeweils gilt.
 
+Was fest ist und was nicht: Fest sind die sechs Bausteine und ihre Prinzipien. Die Vorlagen sind ein Vorschlag. Die
+Seiten in [plattformen/](plattformen/README.md) sind eine Hilfe mit Datum: Klickwege und Grenzen ändern sich, und im
+Zweifel gilt, was die Plattform zeigt.
+
 Die Vorlagen sprechen von „Abteilung“. Das System funktioniert genauso für eine einzelne Person, ein Team oder die ganze
 Firma. Setz ein, was bei dir passt.
 

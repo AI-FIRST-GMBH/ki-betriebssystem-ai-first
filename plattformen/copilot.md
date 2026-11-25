@@ -1,5 +1,8 @@
 # Microsoft 365 Copilot
 
+**Hilfe mit Datum:** Diese Seite sagt, was wir über Copilot wissen. Fest ist das Konzept, nicht der Klickweg. Sieht es
+bei dir anders aus, gilt die Plattform: Schlag in der Doku nach, die Links stehen an jeder Angabe.
+
 Stand: 24.11.2026 · Angaben ändern sich schnell; prüf sie am Doku-Link. In der Doku heißt das Produkt inzwischen oft nur
 „Microsoft Copilot“.
 

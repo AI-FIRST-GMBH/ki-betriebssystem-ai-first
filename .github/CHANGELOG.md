@@ -2,6 +2,16 @@
 
 Je Stand: Datum und was neu ist.
 
+## 25.11.2026 · Was das Repository verspricht
+Entscheidung nach zwei Prüfrunden, die fast nur Funde zur Bedienung der Plattformen brachten: Fest sind die sechs
+Bausteine und ihre Prinzipien. Die Vorlagen sind ein Vorschlag. Die Plattform-Seiten sind eine Hilfe mit Datum, im
+Zweifel gilt die Plattform. Das steht jetzt oben auf beiden Plattform-Seiten, in der Übersicht, in der README und in
+Regel 4 des Ablaufs. Funde zu Klickwegen gelten damit als Verschleiß, nicht als Mangel. Test: `VersprechenTest`.
+
+Auf Konzept-Ebene offen, zu klären mit dem Autor der Vorlagen: Stufe 2 der Automatisierung gegen „Der Agent ändert
+nie selbst einen Skill“. Freigabegrenzen fehlen im Governance-Handbuch. Vertrauliches nur in gelben und roten Skills,
+der grüne Pflege-Skill liest aber alle Textdateien. Reihenfolge von Wissen und Skills im Vorgehen und im Ablauf.
+
 ## 25.11.2026 · Eigene Umbau-Fehler zurückgenommen
 Eine Verlust-Prüfung hat die umgeschriebenen Dateien mit dem Stand vor dem Umbau verglichen. Zurückgenommen ist nur,
 was beim Umschreiben schlechter geworden war, alles auf der Langdock-Seite: zwei Doku-Links wieder da, der Hinweis, dass

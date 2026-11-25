@@ -1,5 +1,8 @@
 # Langdock
 
+**Hilfe mit Datum:** Diese Seite sagt, was wir über Langdock wissen. Fest ist das Konzept, nicht der Klickweg. Sieht es
+bei dir anders aus, gilt die Plattform: Frag dort nach, siehe „Klickwege nachfragen“.
+
 Stand: 24.11.2026 · Angaben ändern sich schnell; prüf sie am Doku-Link. Knöpfe und Felder heißen hier wie in der englischen
 Doku; in der deutschen Oberfläche können sie anders heißen. Wo wir den deutschen Namen kennen, steht er in Klammern.
 Steht nur ein deutscher Name da, stammt er aus der deutschen Oberfläche.

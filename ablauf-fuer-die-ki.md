@@ -15,7 +15,8 @@ anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
    Antwort.
 3. **Prüfen, bevor es weitergeht.** Nennt ein Abschnitt eine Prüfung, lass dir das Ergebnis zeigen: als Screenshot
    oder als kopierte Antwort des Agenten. Beides reicht.
-4. **Klickwege von der Seite der Plattform.** Jeder Abschnitt nennt, in welchem Abschnitt der Plattform-Seite der
+4. **Klickwege von der Seite der Plattform.** Die Seite ist eine Hilfe mit Datum: Zeigt die Plattform etwas anderes,
+   gilt die Plattform. Jeder Abschnitt nennt, in welchem Abschnitt der Plattform-Seite der
    Klickweg steht. Nenn Knöpfe so, wie sie dort stehen, mit dem deutschen Namen, wenn die Seite einen nennt. Fehlt ein
    Klickweg oder passt er nicht zu dem, was der Mensch sieht: Prüf ihn in der offiziellen Doku (Links auf der Seite)
    oder such im Web. Nennt die Seite einen Weg, Klickwege nachzufragen, nimm ihn. Erst danach bittest du um einen
