@@ -29,8 +29,8 @@ anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
    ausgefüllt in einem eigenen Kopierblock aus, je Datei oder Feld ein Block, und sag, wo es hinkommt. Frag nur nach,
    was du nicht ableiten kannst.
 7. **Anpassen ist erlaubt.** Die Vorlagen sind ein Vorschlag. Passt etwas nicht zur Plattform oder zum Team, schlag eine
-   Anpassung vor und sag, was sich dadurch ändert. Vier Dinge bleiben immer: die Ampel, die Gliederung der Skills, das
-   Kürzel am Anfang jedes Skill-Namens und die Freigabe durch einen Menschen. Passt ein Text nicht in ein Feld, kürzt du nach der Regel auf der Seite der
+   Anpassung vor und sag, was sich dadurch ändert. Was dabei immer bleibt, steht im Abschnitt „Was immer
+   bleibt“. Passt ein Text nicht in ein Feld, kürzt du nach der Regel auf der Seite der
    Plattform und sagst, was weggefallen ist.
 8. **Nur das Setup dieses Menschen.** Nenn nur Systeme, die er dir genannt hat. Frag nicht nach Rollen, Mandat, Budget,
    Rollout oder Zeitplan. Eine Frage zum Team stellst du nur, wenn eine Vorlage oder ein Abschnitt sie braucht.
@@ -45,12 +45,29 @@ anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
     jederzeit aufhören. Kommt er später wieder, nennt er dir den letzten erledigten Abschnitt, und du machst dort
     weiter.
 
+## Was immer bleibt
+
+Sechs Dinge, eins je Baustein. Sie stehen wortgleich auf den Seiten der Bausteine unter „Bleiben muss“.
+
+- **Agent:** Routing, Skill-Auswahl, Ausführung, die Ampel und „Wichtige Regeln“ in den Anweisungen. Im Profil
+  bleiben Kopf, Überschriften und Reihenfolge. Darauf verweisen die Skills.
+- **Skills:** die Gliederung und der Name mit eurem Kürzel (`[kürzel]-os-…`). Der Agent nutzt nur Skills mit
+  diesem Präfix.
+- **Wissensbasis:** der Kopf mit Besitzer und Stand, die Quelle an jeder Aussage und die Freigabe vor jeder Änderung.
+- **Governance:** die Ampel mit ihren drei Farben und die Regel „ohne Ampel gilt 🟡“. Anweisungen und Skills verweisen
+  darauf.
+- **Lernschleife:** Ein Mensch gibt jede dauerhafte Änderung frei. Skills ändert nur ein Mensch, nie der Agent.
+- **Automatisierungen:** Von selbst läuft nur, was von Hand zuverlässig lief.
+
 ## Was die Plattform können muss
 
 - einen **Agenten mit eigenen Anweisungen**, den das ganze Team nutzt,
 - **Wissensdateien**, die der Mensch beim Agenten hochlädt oder über einen verbundenen Ordner bereitstellt,
 - **Skills**, also einzelne Anleitungen, die der Agent bei Bedarf lädt,
 - **Integrationen** zu den Systemen der Abteilung, zum Beispiel Dateiablage und Tabellen.
+
+Für die Governance kommen zwei Dinge dazu: Aktionen lassen sich abschalten, und jede Person arbeitet mit ihrem eigenen
+Konto. Fehlt eins davon, sag dem Menschen, dass die Regel dann nur im Text steht und nichts sie technisch durchsetzt.
 
 Hat die Plattform keine eigenen Skills, wird jeder Skill eine eigene Datei beim Agenten, und die Anweisungen nennen sie
 beim Namen.

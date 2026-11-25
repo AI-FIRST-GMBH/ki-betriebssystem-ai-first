@@ -17,8 +17,8 @@ flowchart LR
 ```
 
 Am Ende ändert sich entweder ein Skill, weil der Ablauf nicht passte, oder eine Wissensdatei, weil ein Fakt falsch war
-oder fehlte. Für Wissen nimmt der Agent denselben Weg mit dem Skill „kontext-einpflegen“ aus der
-[Wissensbasis](../3-wissensbasis/README.md).
+oder fehlte. Einen Skill ändert immer ein Mensch. Eine Wissensdatei schreibt der Agent selbst, aber erst nach Freigabe
+des Besitzers, mit dem Skill „kontext-einpflegen“ aus der [Wissensbasis](../3-wissensbasis/README.md).
 
 ## Die Vorlage
 
@@ -46,4 +46,4 @@ Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../platt
 - **Ort und Rhythmus:** Das Log kann auch in Notion liegen. Unser Vorschlag für den Termin: in den ersten Wochen
   wöchentlich 30 Minuten, danach monatlich.
 - **Zweiter Kanal:** Für alles, was nicht in den Chat passt, reichen fünf Minuten im Team-Meeting.
-- **Bleiben muss:** Ein Mensch gibt frei, und ein Mensch übernimmt. Der Agent ändert Skills nie selbst.
+- **Bleiben muss:** Ein Mensch gibt jede dauerhafte Änderung frei. Skills ändert nur ein Mensch, nie der Agent.

@@ -19,6 +19,7 @@ flowchart LR
     T --> E
     E -. "Feedback" .-> L["Lernschleife<br/>ein Mensch gibt frei"]
     L -. "verbessert Skills und Wissen" .-> S
+    Z["Automatisierungen<br/>später: startet von selbst"] -.-> A
 ```
 
 ## Sechs Bausteine, sechs Fragen
@@ -34,7 +35,7 @@ Jeder Baustein beantwortet eine Frage. Wenn du die sechs Fragen für euer Team b
 | 5 | [Lernschleife](5-lernschleife/README.md) | Wie wird er besser? | ein Feedback-Log und ein fester Termin, an dem ein Mensch die Korrekturen übernimmt |
 | 6 | [Automatisierungen](6-automatisierungen/README.md) | Was läuft von selbst? | am Anfang nichts. Erst, was von Hand viele Male zuverlässig lief |
 
-Die Tools im Bild sind eure eigenen Systeme (Ablage, Tabellen, Mail, CRM). Wie du sie anbindest, steht je Plattform in
+Die Tools im Bild sind kein Baustein, sondern eure eigenen Systeme (Ablage, Tabellen, Mail, CRM). Wie du sie anbindest, steht je Plattform in
 [plattformen/](plattformen/README.md).
 
 ## Konzept fest, Umsetzung frei
@@ -47,7 +48,8 @@ Jede Baustein-Seite trennt zwei Dinge:
   darfst sie kürzen, umbenennen oder anders lösen, solange das Prinzip hält. Jede Seite sagt, was du anders machen
   kannst und was auf Langdock und Copilot jeweils gilt.
 
-Was fest ist und was nicht: Fest sind die sechs Bausteine und ihre Prinzipien. Die Vorlagen sind ein Vorschlag. Die
+Was fest ist und was nicht: Fest sind die sechs Bausteine, ihre Prinzipien und das, was jede Baustein-Seite unter
+„Bleiben muss“ nennt. Die Vorlagen sind ein Vorschlag. Die
 Seiten in [plattformen/](plattformen/README.md) sind eine Hilfe mit Datum: Klickwege und Grenzen ändern sich, und im
 Zweifel gilt, was die Plattform zeigt.
 

@@ -246,6 +246,24 @@ class VersprechenTest(unittest.TestCase):
             self.assertIn("**Hilfe mit Datum:**", kopf, pfad)
             self.assertIn("gilt die Plattform", kopf, pfad)
 
+    def test_ablauf_nennt_dasselbe_feste_wie_die_baustein_seiten(self):
+        # „Was fest ist“ stand an drei Stellen verschieden. Jetzt gilt: Jede Baustein-Seite sagt es unter „Bleiben muss“,
+        # und der Ablauf trägt dieselben Sätze wortgleich. Sätze mit Link (reine Verweise) zählen nicht mit.
+        ablauf = " ".join(lies(REPOSITORY, "ablauf-fuer-die-ki.md").split())
+        self.assertIn("## Was immer bleibt", lies(REPOSITORY, "ablauf-fuer-die-ki.md"))
+        funde = []
+        for ordner in bausteine(REPOSITORY):
+            readme = lies(REPOSITORY, os.path.join(ordner, "README.md"))
+            treffer = re.search(r"- \*\*Bleiben muss:\*\* (.*?)(?:\n\n|\n- |\Z)", readme, re.S)
+            if not treffer:
+                funde.append(f"{ordner}: kein „Bleiben muss“")
+                continue
+            saetze = re.split(r"(?<=[.!?])\s+", " ".join(treffer.group(1).split()))
+            kern = " ".join(s for s in saetze if "](" not in s)
+            if kern not in ablauf:
+                funde.append(f"{ordner}: „{kern}“ steht nicht wortgleich im Ablauf")
+        self.assertEqual(funde, [])
+
     def test_readme_und_ablauf_sagen_was_fest_ist(self):
         for pfad in ("README.md", "plattformen/README.md", "ablauf-fuer-die-ki.md"):
             text = " ".join(lies(REPOSITORY, pfad).split())

@@ -2,6 +2,18 @@
 
 Je Stand: Datum und was neu ist.
 
+## 25.11.2026 · Drei Kanten aus der Konzept-Prüfung
+Drei Prüfer haben nur das Konzept geprüft (Prinzipien gegen Vorlagen, Tragfähigkeit ohne Plattform, roter Faden für
+Einsteiger). Alle drei: trägt mit Einschränkungen, kein Fund bricht es. Behoben sind drei Stellen:
+- „Was fest ist“ stand an drei Stellen verschieden. Jetzt sagt jede Baustein-Seite es unter „Bleiben muss“, die README
+  verweist darauf, und der Ablauf trägt dieselben sechs Sätze wortgleich („Was immer bleibt“). Ein Test hält sie gleich
+- Der Ablauf nennt zwei Voraussetzungen der Governance: Aktionen abschalten können, eigenes Konto je Person
+- Schaubild in der README zeigt jetzt auch die Automatisierungen und sagt, dass „Tools“ kein Baustein ist. Die
+  Lernschleife sagt klar: Skills ändert ein Mensch, Wissen schreibt der Agent nach Freigabe
+Neu offen, zu klären mit dem Autor der Vorlagen: Wer gibt an einem Haltepunkt frei, der Nutzer oder eine Rolle. Stufe 1
+der Automatisierung ist schon Teil des Grundaufbaus. Profil und Governance-Handbuch liegen außerhalb der Lernschleife.
+Offen für die Redaktion: erst bauen und dann ins Team (README, Schritt 0) oder Team zuerst (Vorgehen).
+
 ## 25.11.2026 · Was das Repository verspricht
 Entscheidung nach zwei Prüfrunden, die fast nur Funde zur Bedienung der Plattformen brachten: Fest sind die sechs
 Bausteine und ihre Prinzipien. Die Vorlagen sind ein Vorschlag. Die Plattform-Seiten sind eine Hilfe mit Datum, im
