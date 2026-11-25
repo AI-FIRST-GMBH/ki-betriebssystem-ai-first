@@ -25,20 +25,20 @@ Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitte 1.1 und 1.2.
 
 ## Auf deiner Plattform
 
-| | Langdock | Microsoft Copilot |
-| --- | --- | --- |
-| Wo der Agent entsteht | Agents › „Create agent“ | im Agent Builder (einfach, ohne Aktionen) oder in Copilot Studio (mit Aktionen) |
-| Anweisungen | Feld „Instructions“, bis 50.000 Zeichen. Die Vorlage passt ohne Kürzen | höchstens 8.000 Zeichen. Die Vorlage hat leer 8.000 und liegt genau an der Grenze |
-| Profil | als Datei in der Zeile „Files“ am Agenten | als Wissen am Agenten. Der Agent Builder nimmt kein `.md`, speichere es als `.docx` oder `.txt` |
-| Teilen | mit dem Workspace, Gruppen oder einzelnen Personen | Agent Builder: „Share“. Copilot Studio: über Microsoft 365 und Teams |
+| | Langdock |
+| --- | --- |
+| Wo der Agent entsteht | Agents › „Create agent“ |
+| Anweisungen | Feld „Instructions“, bis 50.000 Zeichen. Die Vorlage passt ohne Kürzen |
+| Profil | als Datei in der Zeile „Files“ am Agenten |
+| Teilen | mit dem Workspace, Gruppen oder einzelnen Personen |
 
-Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../plattformen/copilot.md).
+Klickwege und Belege: [Langdock](../plattformen/langdock.md).
 
 ## Was du anders machen kannst
 
 - **Name und Kürzel** wählst du frei.
-- **Kürzen**, wenn das Feld deiner Plattform kleiner ist. Die Reihenfolge steht bei
-  [Copilot](../plattformen/copilot.md), Abschnitt „Kürzen auf 8.000 Zeichen“.
+- **Kürzen**, wenn das Feld deiner Plattform kleiner ist. Zuerst den Abschnitt „Dateien und konkurrierende Skills“.
+  Die Ampel und „Wichtige Regeln“ bleiben immer.
 - **Ohne Feedback-Skill starten:** Streich die Stellen, die auf ihn verweisen. **Ohne Index starten:** Der Agent sagt
   dann offen, dass der Index fehlt, und arbeitet nach den Dateien, die der Skill nennt.
 - **Bleiben muss:** Routing, Skill-Auswahl, Ausführung, die Ampel und „Wichtige Regeln“ in den Anweisungen. Im Profil

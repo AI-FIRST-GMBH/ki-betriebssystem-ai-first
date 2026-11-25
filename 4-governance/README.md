@@ -23,13 +23,13 @@ Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.3.
 
 ## Auf deiner Plattform
 
-| | Langdock | Microsoft Copilot |
-| --- | --- | --- |
-| Rot als Sperre | Der Admin schaltet Aktionen ab, die senden, teilen oder veröffentlichen: Workspace settings › Integrations › Integration › „Action view“. Löschen: „Enable delete actions“ aus | Agent Builder: Der Agent hat keine Aktionen, es gibt nichts zu sperren. Copilot Studio: Welche Connectoren erlaubt sind, legt die IT in der Data Policy fest |
-| Gelb als Freigabe | Bestätigung je Aktion am Agenten, standardmäßig an | Copilot Studio (Standard): „Ask the end user before running“ je Werkzeug. Die Voreinstellung ist aus, also einschalten |
-| Mit wessen Konto | Jede Person arbeitet mit ihrem eigenen Konto. Für schreibende Aktionen keine vorausgewählte Verbindung setzen | Copilot Studio: „End user“ lassen, nicht „Maker-provided“ |
+| | Langdock |
+| --- | --- |
+| Rot als Sperre | Der Admin schaltet Aktionen ab, die senden, teilen oder veröffentlichen: Workspace settings › Integrations › Integration › „Action view“. Löschen: „Enable delete actions“ aus |
+| Gelb als Freigabe | Bestätigung je Aktion am Agenten, standardmäßig an |
+| Mit wessen Konto | Jede Person arbeitet mit ihrem eigenen Konto. Für schreibende Aktionen keine vorausgewählte Verbindung setzen |
 
-Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../plattformen/copilot.md).
+Klickwege und Belege: [Langdock](../plattformen/langdock.md).
 
 ## Was du anders machen kannst
 

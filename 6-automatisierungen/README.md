@@ -19,13 +19,13 @@ sich bewährt hat.
 
 ## Auf deiner Plattform
 
-| | Langdock | Microsoft Copilot |
-| --- | --- | --- |
-| Zeitplan oder Ereignis | Workflow mit Auslöser „Scheduled“ oder „Integration“ und einem Schritt „Agent“. Einfacher Fall: „Scheduled“ › „New task“ | Agent Builder: nur ein geplanter Prompt im Chat. Copilot Studio: Auslöser, die mit dem Konto des Erstellers laufen |
-| Freigabe im Ablauf | Schritt „User input“ mit Typ „Approval“ oder „Human in the loop“ an einer Aktion | Copilot Studio: Freigabe je Werkzeug, siehe [Copilot](../plattformen/copilot.md), Abschnitt Integrationen |
-| Testen | „Test run“ im Entwurf. Echte Auslöser greifen erst nach „Deploy“ | offen |
+| | Langdock |
+| --- | --- |
+| Zeitplan oder Ereignis | Workflow mit Auslöser „Scheduled“ oder „Integration“ und einem Schritt „Agent“. Einfacher Fall: „Scheduled“ › „New task“ |
+| Freigabe im Ablauf | Schritt „User input“ mit Typ „Approval“ oder „Human in the loop“ an einer Aktion |
+| Testen | „Test run“ im Entwurf. Echte Auslöser greifen erst nach „Deploy“ |
 
-Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../plattformen/copilot.md).
+Klickwege und Belege: [Langdock](../plattformen/langdock.md).
 
 ## Was du anders machen kannst
 

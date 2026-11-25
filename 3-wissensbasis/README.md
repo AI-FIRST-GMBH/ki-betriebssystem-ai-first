@@ -36,14 +36,14 @@ Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.6, Schritt 3 und Sch
 
 ## Auf deiner Plattform
 
-| | Langdock | Microsoft Copilot |
-| --- | --- | --- |
-| Ordner verbinden | am Agenten „Folders“ › „Add folders“: SharePoint, OneDrive, Google Drive oder Confluence. Abgleich einmal täglich, sofort über „Refresh“ | SharePoint oder OneDrive als Wissen am Agenten. Agent Builder: bis 100 SharePoint-Dateien |
-| Rechte | Langdock prüft je Person mit ihrer eigenen Verbindung. Was sie in der Ablage nicht lesen darf, findet der Agent für sie nicht | Copilot beachtet die Rechte und Vertraulichkeits-Labels der Person |
-| Tabellen lesen | Tabellen im verbundenen Ordner liest der Agent ganz | Microsoft rät zu einem Blatt je Excel-Datei. Der Index hat fünf Tabs und steht deshalb zusätzlich in der Anweisung |
-| Schreiben | über SharePoint und Excel oder Google Drive und Google Sheets, mit Bestätigung je Aktion | Agent Builder: gar nicht. Der Skill gibt die neue Fassung aus, der Besitzer trägt sie ein. Copilot Studio: über den Excel- und SharePoint-Connector |
+| | Langdock |
+| --- | --- |
+| Ordner verbinden | am Agenten „Folders“ › „Add folders“: SharePoint, OneDrive, Google Drive oder Confluence. Abgleich einmal täglich, sofort über „Refresh“ |
+| Rechte | Langdock prüft je Person mit ihrer eigenen Verbindung. Was sie in der Ablage nicht lesen darf, findet der Agent für sie nicht |
+| Tabellen lesen | Tabellen im verbundenen Ordner liest der Agent ganz |
+| Schreiben | über SharePoint und Excel oder Google Drive und Google Sheets, mit Bestätigung je Aktion |
 
-Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../plattformen/copilot.md).
+Klickwege und Belege: [Langdock](../plattformen/langdock.md).
 
 ## Was du anders machen kannst
 

@@ -8,8 +8,7 @@ Wissen, hält eure Regeln ein und lernt aus Feedback. Eine KI führt dich durch 
 
 **Was du brauchst:**
 
-- einen Zugang zu Langdock oder Microsoft Copilot. Durchgespielt ist der Weg bisher nur mit Langdock. Die Copilot-Seite
-  ist aus der Doku zusammengestellt und nennt oben ihre bekannten Lücken,
+- einen Zugang zu einer KI-Plattform mit Agenten. Eine eigene Seite mit Klickwegen gibt es bisher für Langdock,
 - das Recht, dort einen Agenten anzulegen. Fehlt es, hilft die Person, die die Plattform bei euch verwaltet. Was sie
   einschalten muss, steht auf der Seite deiner Plattform unter „Vorher klären (Admin)“,
 - dieses Repository entpackt auf deinem Rechner: auf GitHub „Code“ › „Download ZIP“, dann doppelt auf die ZIP klicken.
@@ -24,9 +23,9 @@ Lade dann zwei Dateien aus dem entpackten Ordner hoch:
 | Datei | Was sie ist |
 | --- | --- |
 | [ablauf-fuer-die-ki.md](ablauf-fuer-die-ki.md) | das Drehbuch, dem die KI folgt. Du musst es nicht lesen |
-| [plattformen/langdock.md](plattformen/langdock.md) oder [plattformen/copilot.md](plattformen/copilot.md) | Klickwege, Grenzen und Integrationen deiner Plattform |
+| [plattformen/langdock.md](plattformen/langdock.md) | Klickwege, Grenzen und Integrationen für Langdock |
 
-Die ganze ZIP lädst du nicht hoch: Langdock und Copilot nehmen ZIP-Dateien im Chat nicht sicher an. Nimmt dein Chat eine
+Die ganze ZIP lädst du nicht hoch: Ein Chat nimmt ZIP-Dateien nicht sicher an. Nimmt dein Chat eine
 der beiden Dateien nicht an, öffne sie und kopier ihren Text in den Chat.
 
 ## 2 · Den Start-Prompt abschicken

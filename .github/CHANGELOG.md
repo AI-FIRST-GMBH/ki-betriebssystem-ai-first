@@ -2,6 +2,17 @@
 
 Je Stand: Datum und was neu ist.
 
+## 25.11.2026 · Erst bauen, dann ins Team. Copilot vorerst heraus
+- Das Vorgehen erzählt jetzt dieselbe Reihenfolge wie README und Schritt 0: Erst baust du den Agenten, dann bringst
+  du ihn ins Team. Phase 2 heißt „Ausbau mit dem Team“, der eigene erste Skill ist im Workshop das Beispiel
+- `plattformen/copilot.md` ist gelöscht: Die Seite war nie durchgespielt und hatte bekannte Lücken. Lieber weniger und
+  sauber. Die Spalte „Microsoft Copilot“ in den sechs Baustein-Seiten und in der Übersicht ist mit entfallen. Der letzte
+  Stand: `git show c019d70:plattformen/copilot.md`. Die Seite kommt später als eigene, geprüfte Fassung zurück
+- Die Kürzungsregel für die Anweisungen (zuerst „Dateien und konkurrierende Skills“, nie Ampel und „Wichtige Regeln“)
+  steht jetzt in der Agent-Seite und im Ablauf statt auf der Copilot-Seite
+- Tests: Die Tore für Plattform-Seiten gelten für jede Datei im Ordner `plattformen`. Neu:
+  `test_copilot_seite_ist_herausgenommen`
+
 ## 25.11.2026 · Drei Kanten aus der Konzept-Prüfung
 Drei Prüfer haben nur das Konzept geprüft (Prinzipien gegen Vorlagen, Tragfähigkeit ohne Plattform, roter Faden für
 Einsteiger). Alle drei: trägt mit Einschränkungen, kein Fund bricht es. Behoben sind drei Stellen:

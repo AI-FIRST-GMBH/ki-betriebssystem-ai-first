@@ -48,9 +48,9 @@ den der Ablauf nennt, muss es auf beiden geben.
 
 ## Behobene Widersprüche
 `WiderspruchTest` führt die Widersprüche, die die Prüfung vom 24.11.2026 gefunden hat, als Liste: Datei, Wortlaut,
-Grund. Kommt ein Wortlaut zurück, wird der Test rot. Er zählt außerdem die Zeichen der Anweisungs-Vorlage nach (8.000,
-davon 893 im ersten Abschnitt der Kürzungsregel) und hält fest, dass die Copilot-Seite als nicht durchgespielt
-gekennzeichnet ist. Nach einem echten Durchlauf mit Copilot entfernst du Kennzeichnung und Test zusammen.
+Grund. Kommt ein Wortlaut zurück, wird der Test rot. Er hält außerdem fest, dass es die Copilot-Seite vorerst nicht gibt und nichts auf sie verweist. Kommt sie
+als eigene, geprüfte Seite zurück, entfällt dieser Test. Die Tore für Plattform-Seiten gelten für jede Datei im Ordner
+`plattformen` außer der Übersicht, also auch für künftige.
 
 ## Schnitt nach dem Audit
 `SchnittTest` hält drei Entscheidungen vom 24.11.2026 fest: Im Text für Nutzer stehen keine Arbeitsspuren (Prüfdaten,

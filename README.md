@@ -4,8 +4,8 @@ Heute chattet jede Person für sich mit einer KI, und der Nutzen bleibt bei ihr.
 gemeinsames System: **ein Agent, der eure Abläufe kennt, euer Wissen findet, eure Regeln einhält und aus Feedback
 lernt.**
 
-Dieses Repository ist der Bauplan dafür: das Konzept, die Vorlagen und der Weg, es auf Langdock oder Microsoft Copilot
-einzurichten.
+Dieses Repository ist der Bauplan dafür: das Konzept, die Vorlagen und der Weg, es einzurichten. Konkrete Klickwege gibt
+es bisher für Langdock.
 
 ```mermaid
 flowchart LR
@@ -46,7 +46,7 @@ Jede Baustein-Seite trennt zwei Dinge:
   einen Skill. Das macht ein Mensch.“
 - **Die Vorlage** ist ein Vorschlag, wie man das Prinzip umsetzt. Sie stammt aus dem DepartmentOS-Kurs von AI FIRST. Du
   darfst sie kürzen, umbenennen oder anders lösen, solange das Prinzip hält. Jede Seite sagt, was du anders machen
-  kannst und was auf Langdock und Copilot jeweils gilt.
+  kannst und was auf Langdock gilt.
 
 Was fest ist und was nicht: Fest sind die sechs Bausteine, ihre Prinzipien und das, was jede Baustein-Seite unter
 „Bleiben muss“ nennt. Die Vorlagen sind ein Vorschlag. Die
@@ -72,7 +72,7 @@ herauskommt.
 ## Los geht's
 
 **Öffne [Schritt 0: Start hier](0-START-HIER.md).** Dort steht, was du in welcher Reihenfolge tust: zwei Dateien in einen
-Chat laden, den Start-Prompt abschicken, der KI folgen. Du brauchst einen Zugang zu Langdock oder Microsoft Copilot.
+Chat laden, den Start-Prompt abschicken, der KI folgen. Du brauchst einen Zugang zu einer KI-Plattform mit Agenten, zum Beispiel Langdock.
 
 ## Danach: ins Team bringen
 

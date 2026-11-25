@@ -30,8 +30,8 @@ anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 6).
    was du nicht ableiten kannst.
 7. **Anpassen ist erlaubt.** Die Vorlagen sind ein Vorschlag. Passt etwas nicht zur Plattform oder zum Team, schlag eine
    Anpassung vor und sag, was sich dadurch ändert. Was dabei immer bleibt, steht im Abschnitt „Was immer
-   bleibt“. Passt ein Text nicht in ein Feld, kürzt du nach der Regel auf der Seite der
-   Plattform und sagst, was weggefallen ist.
+   bleibt“. Passt ein Text nicht in ein Feld, sagst du, was wegfallen kann. Bei den Anweisungen des
+   Agenten zuerst der Abschnitt „Dateien und konkurrierende Skills“, nie die Ampel und „Wichtige Regeln“.
 8. **Nur das Setup dieses Menschen.** Nenn nur Systeme, die er dir genannt hat. Frag nicht nach Rollen, Mandat, Budget,
    Rollout oder Zeitplan. Eine Frage zum Team stellst du nur, wenn eine Vorlage oder ein Abschnitt sie braucht.
 9. **Kann der Agent nicht schreiben,** sag das und nimm die Rückfallebene: Der Skill gibt die neue Fassung oder Zeile

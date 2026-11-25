@@ -28,6 +28,12 @@ def lies(wurzel, pfad):
         return f.read()
 
 
+def plattform_seiten(wurzel):
+    """Alle Seiten im Ordner plattformen außer der Übersicht. Kommt eine Plattform dazu, gelten die Tore auch für sie."""
+    ordner = os.path.join(wurzel, "plattformen")
+    return sorted("plattformen/" + d for d in os.listdir(ordner) if d.endswith(".md") and d != "README.md")
+
+
 def bausteine(wurzel):
     return sorted(o for o in os.listdir(wurzel) if re.match(r"^[1-9]-", o) and os.path.isdir(os.path.join(wurzel, o)))
 
@@ -102,7 +108,7 @@ class EinstiegTest(unittest.TestCase):
 
     def test_schritt_0_nennt_die_zwei_dateien_die_es_gibt(self):
         text = lies(REPOSITORY, "0-START-HIER.md")
-        for ziel in ("ablauf-fuer-die-ki.md", "plattformen/langdock.md", "plattformen/copilot.md", "VORGEHEN.md"):
+        for ziel in ("ablauf-fuer-die-ki.md", "plattformen/langdock.md", "VORGEHEN.md"):
             self.assertIn(f"]({ziel})", text)
             self.assertTrue(os.path.exists(os.path.join(REPOSITORY, ziel)), ziel)
         # Der Start-Prompt nennt den Ablauf beim Dateinamen; der muss zur Datei passen.
@@ -110,7 +116,7 @@ class EinstiegTest(unittest.TestCase):
 
     def test_readme_und_plattformen_verweisen_auf_schritt_0(self):
         self.assertIn("](0-START-HIER.md)", lies(REPOSITORY, "README.md"))
-        for seite in ("plattformen/langdock.md", "plattformen/copilot.md"):
+        for seite in plattform_seiten(REPOSITORY):
             self.assertIn("](../0-START-HIER.md)", lies(REPOSITORY, seite))
 
 
@@ -151,7 +157,7 @@ class AblaufTest(unittest.TestCase):
     und nennt je Abschnitt, wo auf der Plattform-Seite der Klickweg steht."""
 
     ABLAUF = "ablauf-fuer-die-ki.md"
-    SEITEN = ("plattformen/langdock.md", "plattformen/copilot.md")
+    SEITEN = property(lambda self: plattform_seiten(REPOSITORY))
     # Diese Abschnitte hat jede Plattform-Seite, in dieser Reihenfolge. Eigene dürfen dazwischen stehen.
     GEMEINSAM = ["Vorher klären (Admin)", "Agent", "Integrationen", "Governance", "Skills", "Wissensbasis", "Testen",
                  "Automatisierungen", "Was hier nicht geht und was du stattdessen tust", "Noch offen"]
@@ -200,7 +206,6 @@ class WiderspruchTest(unittest.TestCase):
         ("ablauf-fuer-die-ki.md", "Drei Dinge bleiben immer", "Das Kürzel im Skill-Namen muss auch bleiben"),
         ("README.md", "drei Werte eintragen", "Die Skills haben vier Stellen, das Datum zählt mit"),
         ("README.md", "einmal in einen normalen Chat kopieren", "Der Index-Prompt läuft im Agenten"),
-        ("plattformen/copilot.md", "8.001", "Die Vorlage hat leer 8.000 Zeichen"),
         ("1-agent/README.md", "8.001", "Die Vorlage hat leer 8.000 Zeichen"),
     ]
 
@@ -222,18 +227,18 @@ class WiderspruchTest(unittest.TestCase):
                     funde.append(f"{ordner}/{datei}")
         self.assertEqual(funde, [])
 
-    def test_vorlage_der_anweisungen_passt_genau_ins_copilot_feld(self):
-        # Die Copilot-Seite nennt 8.000 Zeichen und 893 für den ersten Abschnitt, der gestrichen wird. Nachzählen.
-        block = max(BLOCK.findall(lies(REPOSITORY, "1-agent/vorlage-anweisungen.md")), key=len)
-        self.assertEqual(len(block.rstrip("\n")), 8000)
-        anfang = block.index("## Dateien und konkurrierende Skills")
-        ende = block.index("\n## ", anfang + 5)
-        self.assertEqual(len(block[anfang:ende + 1]), 893)
-
-    def test_copilot_ist_als_nicht_durchgespielt_gekennzeichnet(self):
-        # Solange es keinen echten Durchlauf gibt. Nach einem Durchlauf: Kennzeichnung und diesen Test entfernen.
-        self.assertIn("**Noch nicht durchgespielt:**", lies(REPOSITORY, "plattformen/copilot.md"))
-        self.assertIn("nur mit Langdock", lies(REPOSITORY, "0-START-HIER.md"))
+    def test_copilot_seite_ist_herausgenommen(self):
+        # Entscheidung 25.11.2026: lieber weniger und sauber. Die Copilot-Seite war nie durchgespielt und hatte
+        # bekannte Lücken. Sie kommt später als eigene, geprüfte Seite zurück; dann entfällt dieser Test.
+        # Der letzte Stand liegt in der git-Historie: git show c019d70:plattformen/copilot.md
+        self.assertFalse(os.path.exists(os.path.join(REPOSITORY, "plattformen", "copilot.md")))
+        funde = []
+        for ordner, unter, dateien in os.walk(REPOSITORY):
+            unter[:] = [u for u in unter if u not in (".git", ".github")]
+            for datei in dateien:
+                if datei.endswith(".md") and "copilot.md" in lies(ordner, datei):
+                    funde.append(os.path.relpath(os.path.join(ordner, datei), REPOSITORY))
+        self.assertEqual(funde, [])
 
 
 class VersprechenTest(unittest.TestCase):
@@ -241,7 +246,7 @@ class VersprechenTest(unittest.TestCase):
     Funde zu Klickwegen sind deshalb Verschleiß, kein Mangel am Repository. Das steht überall, wo jemand es lesen muss."""
 
     def test_plattform_seiten_sind_als_hilfe_gekennzeichnet(self):
-        for pfad in ("plattformen/langdock.md", "plattformen/copilot.md"):
+        for pfad in plattform_seiten(REPOSITORY):
             kopf = "\n".join(lies(REPOSITORY, pfad).splitlines()[:8])
             self.assertIn("**Hilfe mit Datum:**", kopf, pfad)
             self.assertIn("gilt die Plattform", kopf, pfad)
@@ -275,7 +280,7 @@ class SchnittTest(unittest.TestCase):
     """Nach dem Audit vom 24.11.2026: Was Nutzer lesen, trägt keine Arbeitsspuren, und jede Zählung gibt es einmal."""
 
     SPUR = re.compile(r"geprüft am \d|\(geprüft|In unserem Test|git-Historie|Commit [0-9a-f]{7}")
-    PLATTFORM_SEITEN = ("plattformen/langdock.md", "plattformen/copilot.md")
+    PLATTFORM_SEITEN = property(lambda self: plattform_seiten(REPOSITORY))
 
     def nutzer_dateien(self):
         for ordner, unter, dateien in os.walk(REPOSITORY):

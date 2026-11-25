@@ -4,18 +4,18 @@ So bringst du das KI-Betriebssystem in eine echte Abteilung oder Firma. Wie du d
 [Schritt 0](0-START-HIER.md) und in den Ordnern der Bausteine. Hier geht es um den Weg drumherum: wer mitmacht, in welcher
 Reihenfolge und wie es danach weiterläuft.
 
-Der Weg hat drei Phasen. Phase 1 klärst du am besten, bevor du baust. Phase 2 ist der Aufbau selbst; wie er geht, steht in Schritt 0. Phase 3 beginnt, wenn der Agent steht.
+Du hast den Agenten gebaut und getestet. Jetzt bringst du ihn ins Team, in drei Phasen: Du gewinnst Führung und Team, ihr baut ihn gemeinsam aus, und dann läuft er im Alltag.
 
 **Danach hast du:** einen Plan für deine Pilot-Abteilung mit deinen nächsten drei Schritten.
 
 **Der wichtigste Satz:** Gut genug zum Starten schlägt den perfekten Plan. Plane die nächsten zwei, drei Schritte konkret und fang an.
 
-Unser Vorschlag für den Zeitrahmen: Vorbereitung in ein bis zwei Wochen, Aufbau in zwei bis vier Wochen, danach läuft Phase 3 dauerhaft.
+Unser Vorschlag für den Zeitrahmen: Vorbereitung in ein bis zwei Wochen, Ausbau in zwei bis vier Wochen, danach läuft Phase 3 dauerhaft.
 
 | Phase | Ziel | Was dazugehört |
 | --- | --- | --- |
 | 1 · Vorbereitung | Die Abteilung passt, Führung und Team sind an Bord | Abteilung qualifizieren · Führung und Team gewinnen |
-| 2 · Aufbau | Der Agent kennt die Abteilung und kann erste Aufgaben | Abteilungsprofil · Schlanke Wissensbasis · Skills-Workshop |
+| 2 · Ausbau mit dem Team | Aus deinem ersten Agenten wird der Agent des Teams | Abteilungsprofil · Schlanke Wissensbasis · Skills-Workshop |
 | 3 · Nutzung und Verbesserung | Das Team nutzt ihn, jedes Feedback macht ihn besser | Nutzen und Feedback · Wissen und Skills ausbauen · Schrittweise automatisieren |
 
 ## Phase 1 · Vorbereitung
@@ -31,7 +31,7 @@ Prüf zuerst vier Grundlagen und gib jeder eine Ampel (🟢 steht, 🟡 teilweis
 - Die **Abläufe** sind klar: Jemand kann die drei häufigsten Aufgaben Schritt für Schritt beschreiben und sagen, woran man ein gutes Ergebnis erkennt.
 - Die wichtigsten **Systeme** sind über Integrationen erreichbar.
 
-Prüf dann, ob die Abteilung bereit ist (Abschnitt „Wann eine Abteilung bereit ist“ unten), und entscheide: starten, erst klären oder eine andere Abteilung nehmen. Zwei Dinge müssen stehen, bevor ihr baut: Die Abteilungsleitung unterstützt den Pilot, und die Plattform ist da. Alles andere zieht ihr im Aufbau nach. Für jeden offenen Punkt schreibst du auf, wer ihn bis wann klärt.
+Prüf dann, ob die Abteilung bereit ist (Abschnitt „Wann eine Abteilung bereit ist“ unten), und entscheide: starten, erst klären oder eine andere Abteilung nehmen. Zwei Dinge müssen stehen, bevor ihr im Team startet: Die Abteilungsleitung unterstützt den Pilot, und die Plattform ist da. Alles andere zieht ihr im Ausbau nach. Für jeden offenen Punkt schreibst du auf, wer ihn bis wann klärt.
 
 Starte am besten mit einer Abteilung, die schon motiviert ist. Ein funktionierender Pilot wird zur Vorlage für alle weiteren.
 
@@ -48,9 +48,9 @@ Gibt es ein KI-Team oder eine IT, kläre dort eine Ansprechperson für Plattform
 
 Für das Gespräch mit der Führungskraft reichen 30 Minuten. Zeig zuerst deinen Agenten mit einem echten Skill an einer echten Aufgabe der Abteilung. Klärt dann, welche zwei bis drei Aufgaben der Agent zuerst übernimmt und woran ihr merkt, dass es hilft. Sag, was du brauchst: Mandat, feste Zeit für KI-Enabler und Process Owner, Pilot-Nutzer und Zugänge. Zum Schluss vereinbart ihr Zeitraum, Rollen und einen Termin für den Skills-Workshop.
 
-## Phase 2 · Aufbau
+## Phase 2 · Ausbau mit dem Team
 
-Ziel: Der Agent kennt die Abteilung und kann erste Aufgaben übernehmen.
+Ziel: Aus deinem ersten Agenten wird der Agent des Teams.
 
 ### Abteilungsprofil
 
@@ -62,7 +62,7 @@ Zehn aktuelle Dokumente bringen mehr als zweihundert alte. In die Wissensbasis k
 
 ### Skills-Workshop mit dem Team
 
-Im Skills-Workshop baut das Team gemeinsam die ersten zwei bis drei Skills. Gleichzeitig ist das der Start des KI-Betriebssystems im Team. Plane einen halben bis ganzen Tag ein, damit die Skills getestet und optimiert sind, wenn ihr auseinandergeht. Zum Beispiel so:
+Im Skills-Workshop baut das Team gemeinsam zwei bis drei Skills. Deinen ersten Skill zeigst du als Beispiel. Gleichzeitig ist das der Start des KI-Betriebssystems im Team. Plane einen halben bis ganzen Tag ein, damit die Skills getestet und optimiert sind, wenn ihr auseinandergeht. Zum Beispiel so:
 
 - **10 Minuten:** Ziel erklären und den Agenten mit einem Skill an einer echten Aufgabe zeigen.
 - **20 Minuten:** die Kandidaten aus dem Prompt „Skills finden“ gemeinsam durchgehen, das Team ergänzt und korrigiert die Vorschläge.

@@ -32,12 +32,12 @@ ein Skill nicht liefert“ in Schritt 2 des Ablaufs.
 
 ## Auf deiner Plattform
 
-| | Langdock | Microsoft Copilot |
-| --- | --- | --- |
-| Wo das Log liegt | als Tabelle in Excel auf SharePoint oder in Google Sheets | als Excel-Tabelle auf SharePoint oder als SharePoint-Liste |
-| Schreibt der Agent selbst? | ja, über die Tabellen-Integration am Agenten, mit Bestätigung | Agent Builder: nein. Der Skill gibt die fertige Zeile aus, und der Besitzer fügt sie ein. Copilot Studio: ja, über den Excel-Connector |
+| | Langdock |
+| --- | --- |
+| Wo das Log liegt | als Tabelle in Excel auf SharePoint oder in Google Sheets |
+| Schreibt der Agent selbst? | ja, über die Tabellen-Integration am Agenten, mit Bestätigung |
 
-Klickwege und Belege: [Langdock](../plattformen/langdock.md), [Copilot](../plattformen/copilot.md).
+Klickwege und Belege: [Langdock](../plattformen/langdock.md).
 
 ## Was du anders machen kannst
 
