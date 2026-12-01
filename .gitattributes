@@ -1,0 +1,6 @@
+# Was beim Herunterladen des Repositorys wegbleibt (GitHub: „Code“ › „Download ZIP“).
+# Im Download liegt nur, was jemand zum Einrichten braucht. Das Prüfprogramm und die Git-Dateien sind nur für die Pflege.
+# Geprüft von .github/pruefung/test_struktur.py.
+/.github export-ignore
+/.gitignore export-ignore
+/.gitattributes export-ignore
