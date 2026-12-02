@@ -158,22 +158,27 @@ der Übersetzungstabelle.
 ### 1.7 · Konnektoren anbinden
 
 - **Ziel:** Der Agent erreicht die Systeme, die seine Skills brauchen, mit den Rechten der Person und nie mit mehr. Am
-  Ende steht eine Liste: je System Zweck, Lese- oder Schreibrecht, was abgeschaltet ist, und ein bestandener Lesetest.
+  Ende steht eine Liste: je System Zweck, Lese- oder Schreibrecht, was abgeschaltet ist, ein bestandener Lesetest
+  und, wo der Agent schreibt, ein bestandener Schreibtest.
 - **Datei:** `4-konnektoren/prompt-konnektoren-planen.md`.
 - **So gehst du vor:**
   1. Du führst den Prompt mit dem Abteilungsprofil und dem Governance-Handbuch aus. In die Liste kommen auch die
      Verbindungen aus 1.4 und 1.6 (Feedback-Log, Wissensordner) und jedes System, das ein geplanter Skill braucht. Was
      keine Aufgabe braucht, bleibt draußen.
   2. Je System legt ihr das Recht fest: lesen, wo es reicht. Schreiben nur, wo ein Skill es braucht, und dann nur das
-     Nötige, zum Beispiel einen Entwurf anlegen statt senden.
+     Nötige, zum Beispiel einen Entwurf anlegen statt senden. Soll er erst nach einem Ja schreiben, steht „nur mit
+     Bestätigung“ dabei. Was nicht in der Liste steht, ist aus.
   3. Der Mensch verbindet jeden Konnektor, am besten mit dem Konto der Person, die mit dem Agenten arbeitet. Rechte
      vergibt er im System selbst, nicht in den Anweisungen. Fehlt ein Zugriff, umgeht ihr ihn nicht.
   4. Was laut Governance-Handbuch 🔴 ist, zum Beispiel Senden, Teilen oder Löschen, schaltet der Admin auf der
      Plattform ab.
   5. Je Konnektor ein Lesetest in einem neuen Chat mit dem Agenten: Er nennt etwas, das nur dort steht, zum Beispiel den
-     Titel der neuesten Datei in einem Ordner. Das Ergebnis trägst du in die Liste ein.
+     Titel der neuesten Datei in einem Ordner. Darf der Agent dort schreiben, folgt ein Schreibtest: Er legt etwas
+     Harmloses an, zum Beispiel eine Probezeile, und der Mensch sieht im System selbst nach, ob es dort steht. Ein
+     Lesetest allein zeigt nicht, ob Schreiben klappt. Die Ergebnisse trägst du in die Liste ein.
   6. Der Mensch legt die Liste beim Projektplan ab. Kommt später ein Konnektor dazu, ergänzt er eine Zeile.
-- **Prüfung:** Jede Zeile der Liste hat einen bestandenen Lesetest, und ein Werkzeug, das abgeschaltet sein soll, steht
+- **Prüfung:** Jede Zeile der Liste hat einen bestandenen Lesetest, jede Zeile mit Schreibrecht auch einen
+  bestandenen Schreibtest, und ein Werkzeug, das abgeschaltet sein soll, steht
   in der Konfiguration des Agenten als abgeschaltet (Screenshot).
 - **Auf der Plattform:** Zeile „Konnektoren“ der Übersetzungstabelle.
 
@@ -239,7 +244,7 @@ sich nicht lohnt, stellt er zurück.
 3. **Erstellen:** Mit `2-skills/prompt-skill-bauen.md` interviewst du ihn und füllst die Skill-Vorlage aus. Am besten
    bauen die Menschen mit, die die Aufgabe heute machen. Was der Skill braucht, muss vor dem Test da sein: Fehlt eine
    Wissensdatei, legt ihr sie zuerst an (Schritt 3, Punkt 3 bis 5). Fehlt ein System, bindet der Mensch den Konnektor an
-   wie in 1.7, mit Lesetest und einer neuen Zeile in der Liste. Er legt den Skill an, hängt ihn an den Agenten und trägt ihn im
+   wie in 1.7, mit Lesetest, wo er schreibt auch Schreibtest, und einer neuen Zeile in der Liste. Er legt den Skill an, hängt ihn an den Agenten und trägt ihn im
    kontext-index ein (Tab Aufgaben: Aufgabe, Skill, Pflichtdateien), sobald es den Index gibt.
 4. **Testen:** je Skill drei Testfragen, jede in einem neuen Chat mit dem Agenten: ein normaler Fall, ein Fall mit
    fehlender Angabe und ein kniffliger Fall. Bei jedem Fehler ergänzt ihr genau eine Regel und testet dieselbe Frage

@@ -7,16 +7,19 @@ heißen sie auch Integrationen, Connectors oder Aktionen.
 ## Das Prinzip
 
 - **Nur anbinden, was eine Aufgabe braucht.** Jeder Konnektor gehört zu einem Skill oder einer festen Aufgabe. Ein
-  System, das keine Aufgabe braucht, bleibt draußen.
+  System, das keine Aufgabe braucht, bleibt draußen. Was nicht in der Liste steht, ist aus.
 - **Erst lesen, dann schreiben.** Am Anfang liest der Agent nur. Schreiben darf er dort, wo ein Skill es braucht, und
-  dann nur das Nötige: einen Entwurf anlegen statt senden.
+  dann nur das Nötige: einen Entwurf anlegen statt senden. Soll er erst nach einem Ja schreiben, steht „nur mit
+  Bestätigung“ dabei.
 - **Mit den Rechten der Person, nie mit mehr.** Der Agent sieht nur, was die Person sehen darf, die mit ihm arbeitet.
 - **Rechte vergibt das Quellsystem.** Wer was sehen darf, regelt ihr in der Ablage, im Postfach oder im CRM, nicht in
   den Anweisungen. Fehlt dem Agenten ein Zugriff, sagt er es. Er umgeht ihn nie.
 - **Was er nie tun darf, ist abgeschaltet.** Werkzeuge zum Senden, Teilen oder Löschen, die die Ampel verbietet,
   schaltest du auf der Plattform ab. Ein Verbot im Text ist keine Sperre (siehe [Governance](../5-governance/README.md)).
 - **Jede Anbindung mit einem Lesetest.** Ein Konnektor gilt erst als angebunden, wenn der Agent dort etwas liest, das
-  nur dort steht, zum Beispiel den Titel der neuesten Datei in einem Ordner.
+  nur dort steht, zum Beispiel den Titel der neuesten Datei in einem Ordner. Darf er dort schreiben, kommt ein
+  Schreibtest dazu: Er legt etwas Harmloses an, und ihr seht im System selbst nach, ob es dort steht. Ein
+  bestandener Lesetest heißt nicht, dass Schreiben klappt.
 
 ```mermaid
 flowchart LR
@@ -29,9 +32,10 @@ flowchart LR
 | Datei | Wofür |
 | --- | --- |
 | [prompt-konnektoren-planen.md](prompt-konnektoren-planen.md) | leitet aus dem Profil und euren Skills ab, welche Systeme der Agent braucht, mit welchem Recht und was abgeschaltet wird. Gibt die Liste mit einem Lesetest je System aus |
-| [vorlage-konnektoren.md](vorlage-konnektoren.md) | die Liste der Konnektoren: System, wofür, Recht des Agenten, was abgeschaltet ist, Lesetest |
+| [vorlage-konnektoren.md](vorlage-konnektoren.md) | die Liste der Konnektoren: System, wofür, Recht des Agenten, was abgeschaltet ist, Lesetest, Schreibtest |
 
-Am Ende steht eine Liste der angebundenen Systeme mit Zweck, Lese- oder Schreibrecht und bestandenem Lesetest. Das
+Am Ende steht eine Liste der angebundenen Systeme mit Zweck, Lese- oder Schreibrecht und bestandenem Lesetest,
+wo der Agent schreibt, auch mit bestandenem Schreibtest. Das
 Feedback-Log und den Wissensordner bindest du schon in der Lernschleife und der Wissensbasis an. Sie stehen trotzdem in
 der Liste, damit sie vollständig ist.
 

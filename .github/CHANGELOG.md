@@ -2,6 +2,18 @@
 
 Je Stand: Datum und was neu ist.
 
+## 02.12.2026 · Konnektoren mit Schreibtest, Bestätigung und Ausschluss
+Der eigene Schritt 1.4 „Integrationen und Aktionen festlegen“ vom selben Tag geht im Baustein Konnektoren auf. Es gilt
+die Fassung mit sieben Bausteinen. Drei Regeln daraus kommen in die Konnektoren:
+
+- Schreibtest: Wo der Agent schreiben darf, gilt ein Konnektor erst mit bestandenem Schreibtest als angebunden. Anlass:
+  Ein Agent las das Feedback-Log fehlerfrei und konnte trotzdem nicht hineinschreiben
+- „nur mit Bestätigung“ als Recht zwischen lesen und frei schreiben
+- „Was nicht in der Liste steht, ist aus.“
+- Geändert: `4-konnektoren/README.md`, Vorlage und Prompt (neue Spalte „Schreibtest“), Ablauf 1.7 und Schritt 2
+- Test: `test_konnektoren_mit_schreibtest_bestaetigung_und_ausschluss`
+- Nicht getestet: ein Lauf des Skills mit dem Schreibtest auf einer Plattform
+
 ## 02.12.2026 · Sieben Bausteine wie in der Akademie
 Entscheidung Felix: Akademie und Repository haben dieselben sieben Bausteine in derselben Reihenfolge, damit zwischen
 Erklärung und Bauplan keine Lücke bleibt. Agent, Skills, Wissensbasis, Konnektoren, Governance, Lernschleife,

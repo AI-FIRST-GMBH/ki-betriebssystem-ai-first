@@ -200,6 +200,23 @@ class AblaufTest(unittest.TestCase):
         tabelle = plan[plan.index("## Übersetzung auf die Plattform"):plan.index("## Schritte")]
         self.assertEqual(sorted(g for g in genannt if f"| {g} |" not in tabelle), [])
 
+    def test_konnektoren_mit_schreibtest_bestaetigung_und_ausschluss(self):
+        # Entscheidung Feras 02.12.2026: Der frühere Schritt 1.4 (Integrationen und Aktionen) geht im Baustein
+        # Konnektoren auf. Drei Regeln daraus bleiben. Ein Copilot-Agent las das Feedback-Log fehlerfrei und konnte
+        # trotzdem nicht hineinschreiben: Ein Lesetest allein zeigt nicht, ob Schreiben klappt.
+        ablauf = lies(REPOSITORY, self.ABLAUF)
+        abschnitt = " ".join(ablauf[ablauf.index("### 1.7 · Konnektoren anbinden"):ablauf.index("### 1.8 · ")].split())
+        for muss in ("Schreibtest", "„nur mit Bestätigung“", "Was nicht in der Liste steht, ist aus."):
+            self.assertIn(muss, abschnitt)
+        for pfad in ("4-konnektoren/vorlage-konnektoren.md", "4-konnektoren/prompt-konnektoren-planen.md",
+                     "4-konnektoren/README.md"):
+            text = " ".join(lies(REPOSITORY, pfad).split())
+            self.assertIn("Was nicht in der Liste steht, ist aus.", text, pfad)
+            self.assertIn("nur mit Bestätigung", text, pfad)
+            self.assertIn("Schreibtest", text, pfad)
+        for pfad in ("4-konnektoren/vorlage-konnektoren.md", "4-konnektoren/prompt-konnektoren-planen.md"):
+            self.assertIn("| Recht des Agenten | Abgeschaltet | Lesetest | Schreibtest |", lies(REPOSITORY, pfad), pfad)
+
 
 class WiderspruchTest(unittest.TestCase):
     """Widersprüche aus der Prüfung vom 24.11.2026 (vier unabhängige Prüfer). Jeder Eintrag stand so im Repository
