@@ -32,7 +32,7 @@ Unser Vorschlag heißt Kontext-Layer. Er hat drei Teile:
 Der Index ist bewusst eine Tabelle: Verbundene Textdateien liest ein Agent meist nur abschnittsweise, Tabellen liest er
 ganz.
 
-Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.6, Schritt 3 und Schritt 4.
+Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.7, Schritt 3 und Schritt 4.
 
 ## Auf deiner Plattform
 

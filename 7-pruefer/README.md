@@ -34,7 +34,7 @@ Entwurfs; vertrauliche oder personenbezogene Daten in Ergebnissen nach außen; d
 dem Governance-Handbuch.
 
 Wann der Agent den Prüfer lädt, steht in den [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md), Abschnitt
-„Ausführung“. Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.8.
+„Ausführung“. Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.9.
 
 ## Auf deiner Plattform
 

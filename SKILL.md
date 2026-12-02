@@ -116,11 +116,12 @@ Stand: [Datum als TT.MM.JJJJ] · Plattform: [Plattform] · Modus: [Modus]
 | 1.1 Agent anlegen | offen | |
 | 1.2 Abteilungsprofil | offen | |
 | 1.3 Governance-Handbuch | offen | |
-| 1.4 Lernschleife einrichten | offen | |
-| 1.5 Skills anlegen | offen | |
-| 1.6 Wissensbasis einrichten | offen | |
-| 1.7 Logbuch einrichten | offen | |
-| 1.8 Prüfer einrichten | offen | |
+| 1.4 Integrationen und Aktionen festlegen | offen | |
+| 1.5 Lernschleife einrichten | offen | |
+| 1.6 Skills anlegen | offen | |
+| 1.7 Wissensbasis einrichten | offen | |
+| 1.8 Logbuch einrichten | offen | |
+| 1.9 Prüfer einrichten | offen | |
 | Schritt 2: Erste Skills | offen | |
 | Schritt 3: Wissen eintragen | offen | |
 | Schritt 4: Testen | offen | |
@@ -149,8 +150,7 @@ Der Plan liegt dort, wo du ihn bei jedem Schritt selbst lesen und ändern kannst
 ### Neu aufbauen
 
 Der Mensch fängt von vorn an. Geh den [Ablauf](ablauf-fuer-die-ki.md) in der Reihenfolge des Projektplans durch:
-Schritt 1 Grundgerüst (1.1 bis 1.8), Schritt 2 erste Skills, Schritt 3 Wissen eintragen, Schritt 4 Testen. Er muss
-nicht alles an einem Stück bauen. Der Ablauf sagt, was der kleinste sinnvolle Stand ist.
+Schritt 1 Grundgerüst (1.1 bis 1.9), Schritt 2 erste Skills, Schritt 3 Wissen eintragen, Schritt 4 Testen.
 
 ### Einen Baustein
 
@@ -162,12 +162,12 @@ es neu zu bauen.
 | Baustein | Voraussetzung | Im Ablauf |
 | --- | --- | --- |
 | Agent | keine | 1.1 und 1.2 |
-| Skills | Der Agent steht. | 1.5 und Schritt 2 |
-| Wissensbasis | Der Agent steht. | 1.6, Schritt 3 und der Technik-Test in Schritt 4 |
-| Governance | Der Agent steht. | 1.3 |
-| Lernschleife | Der Agent steht. | 1.4 |
-| Logbuch | Der Agent steht. | 1.7 |
-| Prüfer | Der Agent steht und hat mindestens einen Skill mit Definition of Done. | 1.8 |
+| Skills | Der Agent steht. | 1.6 und Schritt 2 |
+| Wissensbasis | Der Agent steht. | 1.7, Schritt 3 und der Technik-Test in Schritt 4 |
+| Governance | Der Agent steht. | 1.3 und 1.4 |
+| Lernschleife | Der Agent steht. | 1.5 |
+| Logbuch | Der Agent steht. | 1.8 |
+| Prüfer | Der Agent steht und hat mindestens einen Skill mit Definition of Done. | 1.9 |
 | Automatisierungen | Skills, die von Hand viele Male zuverlässig liefen | kein Abschnitt, siehe unten |
 
 Für die Automatisierungen gibt es keinen Abschnitt im Ablauf. Erklär die drei Stufen aus
@@ -198,7 +198,7 @@ abweicht und was er verbessern kann. Du änderst nichts, du berichtest nur.
 | Agent | die Anweisungen und die Dateien, die direkt am Agenten hängen |
 | Skills | die Liste der Skills und von einem typischen Skill die Anweisungen |
 | Wissensbasis | wo das Wissen liegt, eine Wissensdatei mit ihrem Anfang und, falls es einen gibt, den Wegweiser |
-| Governance | das Regelwerk, falls es eins gibt, und welche Aktionen auf der Plattform abgeschaltet sind |
+| Governance | das Regelwerk, falls es eins gibt, die Integrationen am Agenten und welche Aktionen dort erlaubt, bestätigt oder abgeschaltet sind |
 | Lernschleife | wo Feedback landet und wer es wann übernimmt |
 | Logbuch | ob der Agent nach jedem Lauf eine Zeile in eine Tabelle schreibt, und deren letzte Zeilen |
 | Prüfer | ob und wie Ergebnisse vor dem Liefern geprüft werden |
@@ -281,18 +281,18 @@ nur für sich, setz das ein.
   klärst, und dem, was man anders machen kann, dazu die Vorlagen. Der Dateiname sagt die Rolle: Eine `vorlage-` füllst
   du aus, einen `prompt-` führst du aus, einen `skill-` legt der Mensch als Skill an.
 
-Für einen Baustein brauchst du keinen eigenen Skill. Lies seine README und nimm die Datei, die der Schritt braucht. Ein
-`prompt-` enthält seine Vorlage wörtlich. Die `vorlage-` allein brauchst du, wenn der Mensch von Hand schreibt.
+Für einen Baustein brauchst du keinen eigenen Skill. Lies seine README und nimm die Datei, die der Schritt braucht. Die
+`vorlage-` allein brauchst du, wenn der Mensch von Hand schreibt.
 
 | Baustein | Lies zuerst | Dateien | Im Ablauf |
 | --- | --- | --- | --- |
 | Agent | `1-agent/README.md` | Anweisungen: `1-agent/prompt-anweisungen-ausfuellen.md` füllt `1-agent/vorlage-anweisungen.md` aus. Profil: `1-agent/prompt-profil-interview.md` füllt `1-agent/vorlage-profil.md` im Interview | 1.1, 1.2 |
-| Skills | `2-skills/README.md` | `2-skills/prompt-skills-finden.md` findet Kandidaten, `2-skills/prompt-skill-bauen.md` baut einen Skill nach `2-skills/vorlage-skill.md` | 1.5, Schritt 2 |
-| Wissensbasis | `3-wissensbasis/README.md` | Wissen aufschreiben: `3-wissensbasis/prompt-w1-themen-festlegen.md`, `3-wissensbasis/prompt-w2-bestand-pruefen.md`, `3-wissensbasis/prompt-w3-dokument-aufbereiten.md`, `3-wissensbasis/prompt-w4-zusammenziehen.md`, `3-wissensbasis/prompt-w5-interview.md`, Format `3-wissensbasis/vorlage-kontextdatei.md`. Wegweiser: `3-wissensbasis/vorlage-kontext-index.xlsx`, `3-wissensbasis/vorlage-kontext-log.xlsx`, Kopfzeilen in `3-wissensbasis/vorlage-tabellen.md`, gefüllt mit `3-wissensbasis/prompt-index-einrichten.md`. Aktuell halten: `3-wissensbasis/skill-kontext-einpflegen.md`, `3-wissensbasis/skill-kontext-audit.md`, `3-wissensbasis/vorlage-ergaenzung-notizen.md` | 1.6, Schritt 3, Schritt 4 |
-| Governance | `4-governance/README.md` | `4-governance/prompt-governance-ausfuellen.md` füllt Teil 2 von `4-governance/vorlage-governance-handbuch.md` aus | 1.3 |
-| Lernschleife | `5-lernschleife/README.md` | `5-lernschleife/skill-feedback.md`, Log nach `5-lernschleife/vorlage-feedback-log.csv` | 1.4 |
-| Logbuch | `6-logbuch/README.md` | Kopfzeile in `6-logbuch/vorlage-logbuch.csv` | 1.7 |
-| Prüfer | `7-pruefer/README.md` | `7-pruefer/skill-pruefer.md` | 1.8 |
+| Skills | `2-skills/README.md` | `2-skills/prompt-skills-finden.md` findet Kandidaten, `2-skills/prompt-skill-bauen.md` baut einen Skill nach `2-skills/vorlage-skill.md` | 1.6, Schritt 2 |
+| Wissensbasis | `3-wissensbasis/README.md` | Wissen aufschreiben: `3-wissensbasis/prompt-w1-themen-festlegen.md`, `3-wissensbasis/prompt-w2-bestand-pruefen.md`, `3-wissensbasis/prompt-w3-dokument-aufbereiten.md`, `3-wissensbasis/prompt-w4-zusammenziehen.md`, `3-wissensbasis/prompt-w5-interview.md`, Format `3-wissensbasis/vorlage-kontextdatei.md`. Wegweiser: `3-wissensbasis/vorlage-kontext-index.xlsx`, `3-wissensbasis/vorlage-kontext-log.xlsx`, Kopfzeilen in `3-wissensbasis/vorlage-tabellen.md`, gefüllt mit `3-wissensbasis/prompt-index-einrichten.md`. Aktuell halten: `3-wissensbasis/skill-kontext-einpflegen.md`, `3-wissensbasis/skill-kontext-audit.md`, `3-wissensbasis/vorlage-ergaenzung-notizen.md` | 1.7, Schritt 3, Schritt 4 |
+| Governance | `4-governance/README.md` | `4-governance/prompt-governance-ausfuellen.md` füllt Teil 2 von `4-governance/vorlage-governance-handbuch.md` aus | 1.3, 1.4 |
+| Lernschleife | `5-lernschleife/README.md` | `5-lernschleife/skill-feedback.md`, Log nach `5-lernschleife/vorlage-feedback-log.csv` | 1.5 |
+| Logbuch | `6-logbuch/README.md` | Kopfzeile in `6-logbuch/vorlage-logbuch.csv` | 1.8 |
+| Prüfer | `7-pruefer/README.md` | `7-pruefer/skill-pruefer.md` | 1.9 |
 | Automatisierungen | `8-automatisierungen/README.md` | keine Vorlage, die README beschreibt drei Stufen | nach dem Aufbau |
 - [VORGEHEN.md](VORGEHEN.md): wie das Team dazukommt, wenn der Agent steht.
 - [README.md](README.md): das Konzept für Menschen.

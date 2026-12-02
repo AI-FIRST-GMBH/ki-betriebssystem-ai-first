@@ -33,7 +33,7 @@ Die Werte, die der Agent einträgt:
 - **Status:** erledigt oder fehlgeschlagen.
 
 Die Regel dazu steht in den [Anweisungen des Agenten](../1-agent/vorlage-anweisungen.md), Abschnitt „Logbuch“.
-Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.7.
+Einrichten: [Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.8.
 
 ## Auf deiner Plattform
 

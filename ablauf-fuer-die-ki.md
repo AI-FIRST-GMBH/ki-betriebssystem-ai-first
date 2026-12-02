@@ -18,10 +18,10 @@ anders machen kannst, steht auf den Seiten der Bausteine (Ordner 1 bis 8).
 Ergebnisse prüfen lässt und festhält, was er getan hat.
 
 Der Mensch muss nicht alles an einem Stück bauen. Der kleinste sinnvolle Stand ist ein Agent mit Anweisungen, Profil,
-Governance-Handbuch, Feedback-Log und einem getesteten Skill: also 1.1 bis 1.4 und ein Skill aus Schritt 2. Die
-Wissensbasis (1.6 und Schritt 3) kann er nachziehen. Frag ihn nach 1.5, ob er sie jetzt oder nach den ersten Skills
-einrichten will. Logbuch und Prüfer (1.7 und 1.8) machen das System vollständig. Wer klein startet, zieht sie nach;
-wer die Wissensbasis später einrichtet, macht nach 1.5 mit 1.7 weiter.
+Governance-Handbuch, festgelegten Integrationen, Feedback-Log und einem getesteten Skill: also 1.1 bis 1.5 und ein Skill aus Schritt 2. Die
+Wissensbasis (1.7 und Schritt 3) kann er nachziehen. Frag ihn nach 1.6, ob er sie jetzt oder nach den ersten Skills
+einrichten will. Logbuch und Prüfer (1.8 und 1.9) machen das System vollständig. Wer klein startet, zieht sie nach;
+wer die Wissensbasis später einrichtet, macht nach 1.6 mit 1.8 weiter.
 
 Bevor du mit 1.1 beginnst: Liegt der Projektplan an seinem Ort, und kannst du ihn ändern? Wenn nicht, holst du das
 zuerst nach ([SKILL.md](SKILL.md), „Wo der Plan liegt“). Dann nenn dem Menschen, was der Admin einschalten muss. Das hast du bei der Übersetzung
@@ -34,7 +34,7 @@ herausgefunden.
 - **Datei:** `1-agent/prompt-anweisungen-ausfuellen.md`.
 - **So gehst du vor:** Du brauchst fünf Angaben: Name des Agenten (zum Beispiel „DEPT-OS Marketing“), Abteilung, Firma,
   ein kurzes Kürzel, mit dem alle Skills der Abteilung beginnen, und den Namen des Wissensordners. Den Ordner verbindet
-  der Mensch erst in 1.6, hier steht nur sein Name. Die Stelle für den Link zum Logbuch bleibt stehen, bis ihr es in 1.7 anlegt. Setz die Angaben ein und gib die Anweisungen aus. Prüf die
+  der Mensch erst in 1.7, hier steht nur sein Name. Die Stelle für den Link zum Logbuch bleibt stehen, bis ihr es in 1.8 anlegt. Setz die Angaben ein und gib die Anweisungen aus. Prüf die
   Feldgrenze der Plattform und kürze, wenn nötig. Dann legt der Mensch den Agenten an, fügt die Anweisungen ein und
   speichert.
 - **Prüfung:** Der Agent ist gespeichert und nennt im Chat seinen Namen und seine Abteilung.
@@ -68,7 +68,35 @@ herausgefunden.
 - **Prüfung:** Der Agent nennt auf Nachfrage eine Aufgabe, bei der er auf eine Freigabe wartet.
 - **Auf der Plattform:** Zeile „Governance“ der Übersetzungstabelle.
 
-### 1.4 · Lernschleife einrichten
+### 1.4 · Integrationen und Aktionen festlegen
+
+- **Ziel:** Der Agent hat nur die Integrationen, die er für seine Aufgaben braucht, und je Integration nur die Aktionen,
+  die dazu passen. Für jede Aktion ist entschieden, ob er sie selbst ausführt, nur mit Bestätigung oder gar nicht. Die
+  Entscheidung steht im Governance-Handbuch, und die Plattform ist so eingestellt.
+- **Datei:** die Tabelle „Integrationen und Aktionen“ in Teil 2 von `4-governance/vorlage-governance-handbuch.md`.
+- **So gehst du vor:**
+  1. Liste die Integrationen, die in Frage kommen: aus der Übersetzung, den Eckdaten (Dateien, Tabellen) und dem
+     Abschnitt „Systeme“ im Abteilungsprofil. Frag, ob eine fehlt.
+  2. Geh sie einzeln durch und frag je Integration: Wofür braucht der Agent sie? Gibt es keine Aufgabe dafür, bleibt
+     sie aus.
+  3. Nenn je Integration die Aktionen, die die Plattform dort anbietet, zum Beispiel lesen, suchen, anlegen, ändern,
+     senden, teilen, löschen. Ordne jede einer Stufe zu: **selbst** (🟢), **nur mit Bestätigung** (🟡) oder **aus**
+     (🔴). Nimm die Prüffragen der Ampel. Was Teil 1 des Handbuchs verbietet, ist immer aus. Eine Aktion, die nicht in
+     der Tabelle steht, ist aus.
+  4. Sag, mit wessen Konto jede Integration arbeitet. Ist es ein gemeinsames Konto, kann jede Person über den Agenten
+     alles, was dieses Konto darf.
+  5. Trag die Tabelle in Teil 2 des Handbuchs ein und gib das Handbuch neu aus. Der Mensch ersetzt die Datei beim
+     Agenten, verbindet die Integrationen und stellt die Aktionen auf der Plattform so ein. Lässt sich eine Aktion
+     nicht abschalten oder nicht bestätigen lassen, schreib in die Tabelle „nur im Text“, und entscheidet gemeinsam, ob
+     die Integration trotzdem bleibt.
+  6. Kommt später eine Integration dazu, etwa in 1.7 oder 1.8, trägst du sie hier nach, bevor sie an den Agenten kommt.
+- **Ergebnis:** die ausgefüllte Tabelle im Governance-Handbuch und die passenden Einstellungen auf der Plattform.
+- **Prüfung:** Der Mensch zeigt die Einstellungen der Integrationen als Screenshot, und du vergleichst sie Zeile für
+  Zeile mit der Tabelle. Dann fragt er den Agenten in einem neuen Chat, welche Aktionen er in einer der Integrationen
+  nur mit Bestätigung ausführt. Die Antwort passt zur Tabelle.
+- **Auf der Plattform:** Zeile „Governance“ der Übersetzungstabelle.
+
+### 1.5 · Lernschleife einrichten
 
 - **Ziel:** Feedback verschwindet nicht im Chat. Der Feedback-Skill bessert ein Ergebnis sofort nach und schreibt nach
   Freigabe genau eine Zeile ins Feedback-Log: was schiefging, welche Stelle sich ändern soll, der Text vorher und
@@ -78,8 +106,8 @@ herausgefunden.
 - **So gehst du vor:**
   1. Der Mensch legt das Feedback-Log als Tabelle dort an, wo seine Tabellen liegen. Die Skill-Datei nennt drei Wege.
   2. Er verbindet die Tabelle mit dem Agenten, mit Schreibrecht nur auf die Tabellen, die der Agent pflegen soll: jetzt
-     das Feedback-Log, ab 1.6 auch kontext-index und kontext-log. Welche Aktionen dafür nötig sind, hast du bei der
-     Übersetzung geklärt. Arbeitet jede Person mit ihrem eigenen Konto, braucht jede, die Feedback gibt,
+     das Feedback-Log, ab 1.7 auch kontext-index und kontext-log. Welche Aktionen er dafür nutzen darf, steht in der
+     Tabelle aus 1.4. Arbeitet jede Person mit ihrem eigenen Konto, braucht jede, die Feedback gibt,
      Bearbeitungsrecht am Feedback-Log.
   3. Du trägst Kürzel, Link zum Log, Besitzer und Datum in den Skill ein. Er legt den Skill an und hängt ihn an den
      Agenten.
@@ -90,7 +118,7 @@ herausgefunden.
   (Schritt 2, Punkt 4).
 - **Auf der Plattform:** Zeile „Lernschleife“ der Übersetzungstabelle.
 
-### 1.5 · Skills anlegen
+### 1.6 · Skills anlegen
 
 Hier baust du noch keinen Skill, das kommt in Schritt 2. Erklär dem Menschen kurz, dass jede wiederkehrende Aufgabe der
 Abteilung ein Skill wird und alle Skills dieselbe Gliederung haben, damit der Agent sie zuverlässig ausführt:
@@ -104,11 +132,11 @@ Abteilung ein Skill wird und alle Skills dieselbe Gliederung haben, damit der Ag
 - **Definition of Done:** woran man sieht, dass das Ergebnis fertig und richtig ist.
 - **No-Gos:** was nie passieren darf.
 
-Die Vorlage dazu ist `2-skills/vorlage-skill.md`. Wie der Mensch einen Skill anlegt und anhängt, kennt er aus 1.4. Ob ein
+Die Vorlage dazu ist `2-skills/vorlage-skill.md`. Wie der Mensch einen Skill anlegt und anhängt, kennt er aus 1.5. Ob ein
 neuer Skill von selbst am Agenten hängt, hast du bei der Übersetzung geklärt. **Auf der Plattform:** Zeile „Skills“
 der Übersetzungstabelle.
 
-### 1.6 · Wissensbasis einrichten (Kontext-Layer)
+### 1.7 · Wissensbasis einrichten (Kontext-Layer)
 
 - **Ziel:** ein Wissensordner, in dem der Agent sein Wissen findet und aktuell hält. Hier entsteht nur das Gerüst. Die
   Inhalte kommen in Schritt 3.
@@ -153,7 +181,7 @@ der Übersetzungstabelle.
 - **Prüfung:** der Technik-Test.
 - **Auf der Plattform:** Zeile „Wissensbasis“ der Übersetzungstabelle.
 
-### 1.7 · Logbuch einrichten
+### 1.8 · Logbuch einrichten
 
 - **Ziel:** Jemand sieht in einer Minute, was der Agent getan hat. Nach jedem Skill-Lauf steht eine Zeile im Logbuch:
   Ergebnis in einem Satz, Typ, Skill, Status, Link. Keine Namen, keine Inhalte. Was ein Mensch noch tun muss, steht beim
@@ -164,11 +192,11 @@ der Übersetzungstabelle.
   2. Er verbindet es mit dem Agenten, mit Schreibrecht wie beim Feedback-Log.
   3. Er trägt den Link in den Anweisungen des Agenten ein, an der Stelle „[✏️ URL eures Logbuchs]“, und speichert.
   4. Er legt fest, wer das Logbuch liest.
-- **Prüfung:** Lass den Agenten einen Skill ausführen, zum Beispiel ein Probe-Feedback wie in 1.4. Danach steht eine
+- **Prüfung:** Lass den Agenten einen Skill ausführen, zum Beispiel ein Probe-Feedback wie in 1.5. Danach steht eine
   neue Zeile im Logbuch, oder der Agent gibt sie aus und schreibt „Logbuch-Eintrag fehlt“.
 - **Auf der Plattform:** Zeile „Logbuch“ der Übersetzungstabelle.
 
-### 1.8 · Prüfer einrichten
+### 1.9 · Prüfer einrichten
 
 - **Ziel:** Kein Ergebnis gilt als fertig, bevor eine zweite Instanz es gegen die Definition of Done des Skills geprüft
   hat, mit Beleg je Kriterium. Der Prüfer ändert selbst nichts. Nachbessern muss der Skill, höchstens zwei Runden.

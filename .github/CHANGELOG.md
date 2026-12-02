@@ -2,6 +2,19 @@
 
 Je Stand: Datum und was neu ist.
 
+## 02.12.2026 · Eigener Schritt: Integrationen und Aktionen festlegen
+Wunsch aus dem Aufbau der Akademie: Welche Konnektoren freigeschaltet werden und welche Aktionen der Agent je Konnektor
+nutzen darf, führt der Skill als eigenen Schritt durch.
+
+- `ablauf-fuer-die-ki.md`, neuer Abschnitt 1.4: Integrationen einzeln durchgehen, je Aktion die Stufe festlegen (selbst,
+  nur mit Bestätigung, aus), Konto nennen, auf der Plattform einstellen, mit Screenshot prüfen. Was nicht in der Tabelle
+  steht, ist aus
+- Die bisherigen Abschnitte 1.4 bis 1.8 heißen jetzt 1.5 bis 1.9, überall nachgezogen
+- Governance-Handbuch (Vorlage und Prompt), Teil 2: neue Tabelle „Integrationen und Aktionen“
+- `4-governance/README.md`: Prinzip „Nur, was er braucht“, eine Frage mehr unter „Auf deiner Plattform“
+- `SKILL.md`: Zeile 1.4 im Projektplan, Governance in den Modus-Tabellen mit 1.3 und 1.4, im Setup-Check die
+  Integrationen. Platz geschaffen: zwei Sätze gestrichen, die doppelt standen
+
 ## 30.11.2026 · Eigene Kopie eines Skills je Agent
 Feras im Test mit Microsoft Copilot: Ein Skill aus dem Arbeitsbereich ließ sich im Agent Builder nicht anhängen, nur
 hochladen. Laut Microsoft-Doku („Skills in declarative agents“, Stand 18.11.2026) ist „Reuse across agents“ nicht

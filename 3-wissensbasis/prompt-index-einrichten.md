@@ -1,7 +1,7 @@
 # Prompt: Index einrichten
 
 Füllt mit dir den kontext-index. Führst du in einem neuen Chat **im Agenten** aus, sobald die ersten Skills und
-Wissensdateien stehen ([Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.6 und Schritt 3).
+Wissensdateien stehen ([Ablauf](../ablauf-fuer-die-ki.md), Abschnitt 1.7 und Schritt 3).
 
 ```txt
 Richte mit mir den Kontext-Index unserer Wissensbasis ein. Im Index können schon Zeilen stehen, zum Beispiel im Tab Orte und im Tab Aufgaben: Lies ihn zuerst ganz und übernimm, was dort steht. Du änderst in diesem Chat nichts selbst. Du erstellst nur, was ich einfüge.

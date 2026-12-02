@@ -58,6 +58,14 @@ Prüffragen: Ist es nach Ausführung nicht mehr korrigierbar? Ist es rechtlich o
 - [✏️ Beispiel: Zusagen an Kunden machen]
 - [✏️ weiteres Verbot]
 
+### Integrationen und Aktionen
+| Integration | Wofür | Aktion | Stufe |
+|---|---|---|---|
+| [✏️ Beispiel: Dateiablage] | [✏️ Wissensordner lesen] | [✏️ lesen, suchen] | selbst |
+| [✏️ Beispiel: Tabellen] | [✏️ Feedback-Log pflegen] | [✏️ Zeile anlegen] | nur mit Bestätigung |
+| [✏️ Beispiel: Mail] | [✏️ Antworten vorbereiten] | [✏️ senden] | aus |
+Stufen: selbst 🟢, nur mit Bestätigung 🟡, aus 🔴. Was nicht in dieser Tabelle steht, ist aus. Steht bei einer Aktion „nur im Text“, sperrt die Plattform sie nicht, und die Regel gilt trotzdem.
+
 ### Eskalation
 Unklar oder Regel fehlt → nachfragen. Kritischer Fehler → sag es dem Nutzer offen.
 ```

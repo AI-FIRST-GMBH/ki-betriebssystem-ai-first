@@ -10,7 +10,7 @@ Meine Abteilung: [✏️ Abteilung], Firma: [✏️ Firma]
 
 So machen wir es:
 1. Kopf, Überschriften und Reihenfolge bleiben. Im Kopf: besitzer ist, wer dieses Handbuch pflegt (Name und Rolle). Frag einmal danach. stand ist heute. Teil 1 (firmenweit) übernimmst du wörtlich, nur die Firma ersetzt du.
-2. Teil 2 füllst du mit meinen Angaben: was du darfst, was du nie darfst und Eskalation. Alles mit „Beispiel“ ist nur ein Beispiel und wird durch meine Angabe ersetzt. Für jeden Abschnitt, zu dem dir Angaben fehlen, stellst du mir eine Frage. Immer nur eine Frage, dann wartest du auf meine Antwort.
+2. Teil 2 füllst du mit meinen Angaben: was du darfst, was du nie darfst und Eskalation. Die Tabelle „Integrationen und Aktionen“ lässt du stehen, wie sie ist. Sie füllen wir danach gemeinsam (Ablauf, Abschnitt 1.4). Alles mit „Beispiel“ ist nur ein Beispiel und wird durch meine Angabe ersetzt. Für jeden Abschnitt, zu dem dir Angaben fehlen, stellst du mir eine Frage. Immer nur eine Frage, dann wartest du auf meine Antwort.
 3. Im Zweifel die strengere Ampel. Erfinde nichts. Was offen bleibt, schreibst du als [OFFEN].
 4. Gib das fertige Governance-Handbuch in einem Kasten aus. Darunter ein Satz: als Datei speichern und beim Agenten hinterlegen, Name "Governance-Handbuch".
 
@@ -69,6 +69,14 @@ Prüffragen: Ist es nach Ausführung nicht mehr korrigierbar? Ist es rechtlich o
 ### Das darfst du nie
 - [✏️ Beispiel: Zusagen an Kunden machen]
 - [✏️ weiteres Verbot]
+
+### Integrationen und Aktionen
+| Integration | Wofür | Aktion | Stufe |
+|---|---|---|---|
+| [✏️ Beispiel: Dateiablage] | [✏️ Wissensordner lesen] | [✏️ lesen, suchen] | selbst |
+| [✏️ Beispiel: Tabellen] | [✏️ Feedback-Log pflegen] | [✏️ Zeile anlegen] | nur mit Bestätigung |
+| [✏️ Beispiel: Mail] | [✏️ Antworten vorbereiten] | [✏️ senden] | aus |
+Stufen: selbst 🟢, nur mit Bestätigung 🟡, aus 🔴. Was nicht in dieser Tabelle steht, ist aus. Steht bei einer Aktion „nur im Text“, sperrt die Plattform sie nicht, und die Regel gilt trotzdem.
 
 ### Eskalation
 Unklar oder Regel fehlt → nachfragen. Kritischer Fehler → sag es dem Nutzer offen.

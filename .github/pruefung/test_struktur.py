@@ -190,6 +190,20 @@ class AblaufTest(unittest.TestCase):
         self.assertEqual(sorted(g for g in genannt if f"| {g} |" not in tabelle), [])
 
 
+    def test_integrationen_und_aktionen_haben_einen_eigenen_schritt(self):
+        # Sprachnachricht an Feras, 02.12.2026 (Akademie): Der Skill führt durch, welche Konnektoren freigeschaltet
+        # werden und welche Aktionen der Agent je Konnektor nutzen darf. Die Entscheidung steht im Governance-Handbuch.
+        ablauf = lies(REPOSITORY, "ablauf-fuer-die-ki.md")
+        self.assertIn("### 1.4 · Integrationen und Aktionen festlegen", ablauf)
+        abschnitt = " ".join(ablauf[ablauf.index("### 1.4 · "):ablauf.index("### 1.5 · ")].split())
+        for muss in ("**selbst** (🟢)", "**nur mit Bestätigung** (🟡)", "**aus** (🔴)",
+                     "Eine Aktion, die nicht in der Tabelle steht, ist aus.", "mit wessen Konto", "**Prüfung:**"):
+            self.assertIn(muss, abschnitt)
+        for pfad in ("4-governance/vorlage-governance-handbuch.md", "4-governance/prompt-governance-ausfuellen.md"):
+            text = lies(REPOSITORY, pfad)
+            self.assertIn("### Integrationen und Aktionen\n| Integration | Wofür | Aktion | Stufe |", text, pfad)
+            self.assertIn("Was nicht in dieser Tabelle steht, ist aus.", text, pfad)
+
 class WiderspruchTest(unittest.TestCase):
     """Widersprüche aus der Prüfung vom 24.11.2026 (vier unabhängige Prüfer). Jeder Eintrag stand so im Repository
     und widersprach einer anderen Stelle. Die Liste ist der benannte Bestand: Neue Funde kommen hier dazu."""
