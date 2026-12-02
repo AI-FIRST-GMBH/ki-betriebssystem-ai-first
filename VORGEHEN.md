@@ -29,7 +29,7 @@ Prüf zuerst vier Grundlagen und gib jeder eine Ampel (🟢 steht, 🟡 teilweis
 - Es gibt eine **KI-Plattform mit Agent-Funktion**, die das ganze Team nutzen kann.
 - Das **Wissen**, das die Abteilung jede Woche braucht, liegt aktuell und schriftlich an einem Ort.
 - Die **Abläufe** sind klar: Jemand kann die drei häufigsten Aufgaben Schritt für Schritt beschreiben und sagen, woran man ein gutes Ergebnis erkennt.
-- Die wichtigsten **Systeme** sind über Integrationen erreichbar.
+- Die wichtigsten **Systeme** sind über Konnektoren erreichbar.
 
 Prüf dann, ob die Abteilung bereit ist (Abschnitt „Wann eine Abteilung bereit ist“ unten), und entscheide: starten, erst klären oder eine andere Abteilung nehmen. Zwei Dinge müssen stehen, bevor ihr im Team startet: Die Abteilungsleitung unterstützt den Pilot, und die Plattform ist da. Alles andere zieht ihr im Ausbau nach. Für jeden offenen Punkt schreibst du auf, wer ihn bis wann klärt.
 
@@ -79,7 +79,7 @@ Ziel: Das Team nutzt den Agenten im Alltag, und jedes Feedback macht ihn besser.
 
 ### Nutzen und Feedback geben
 
-Das Team nutzt den Agenten für echte Aufgaben. Was nicht passt, sagt es dem Agenten, und der Feedback-Skill trägt es ins Feedback-Log ein ([Feedback-Skill](5-lernschleife/README.md)). Für alles, was nicht in den Chat passt, gibt es einen zweiten Kanal, zum Beispiel fünf Minuten im Team-Meeting. Wichtig ist ein fester Termin, an dem der KI-Enabler das Log durchgeht und die Besitzer die Einträge übernehmen. Unser Vorschlag: in den ersten Wochen wöchentlich 30 Minuten, danach monatlich.
+Das Team nutzt den Agenten für echte Aufgaben. Was nicht passt, sagt es dem Agenten, und der Feedback-Skill trägt es ins Feedback-Log ein ([Feedback-Skill](6-lernschleife/README.md)). Für alles, was nicht in den Chat passt, gibt es einen zweiten Kanal, zum Beispiel fünf Minuten im Team-Meeting. Wichtig ist ein fester Termin, an dem der KI-Enabler das Log durchgeht und die Besitzer die Einträge übernehmen. Unser Vorschlag: in den ersten Wochen wöchentlich 30 Minuten, danach monatlich.
 
 ### Wissen und Skills ausbauen
 
@@ -87,7 +87,7 @@ Neue Skills findest du mit dem Prompt „Skills finden“, etwa einmal im Quarta
 
 ### Schrittweise automatisieren
 
-Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Die drei Stufen dahin stehen bei den [Automatisierungen](8-automatisierungen/README.md).
+Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Die drei Stufen dahin stehen bei den [Automatisierungen](7-automatisierungen/README.md).
 
 ## Wann eine Abteilung bereit ist
 
@@ -117,4 +117,4 @@ Nicht alles muss am Anfang stehen.
 
 ## Auf weitere Abteilungen übertragen
 
-Dein Pilot ist die Vorlage für die nächste Abteilung. Vieles übernimmst du direkt: die Anweisungen des Agenten (nur Name, Abteilung, Kürzel und Wissensordner ändern), Teil 1 des Governance-Handbuchs, die Skill-Vorlage mit ihren Prompts, Feedback-Skill und Feedback-Log, Prüfer-Skill und Logbuch, die Kontext-Skills und den Aufbau des kontext-index, das Rollenmodell und dieses Repository. Neu baut jede Abteilung ihr Abteilungsprofil, Teil 2 des Governance-Handbuchs, ihre Wissensbasis und ihre Skills und besetzt die Rollen. Am besten begleitet der KI-Enabler aus dem Pilot die nächste Abteilung durch den Aufbau.
+Dein Pilot ist die Vorlage für die nächste Abteilung. Vieles übernimmst du direkt: die Anweisungen des Agenten (nur Name, Abteilung, Kürzel und Wissensordner ändern), Teil 1 des Governance-Handbuchs, die Skill-Vorlage mit ihren Prompts, Feedback-Skill und Feedback-Log, Prüfer-Skill und Logbuch, die Konnektoren-Liste als Ausgangspunkt, die Kontext-Skills und den Aufbau des kontext-index, das Rollenmodell und dieses Repository. Neu baut jede Abteilung ihr Abteilungsprofil, Teil 2 des Governance-Handbuchs, ihre Wissensbasis und ihre Skills und besetzt die Rollen. Am besten begleitet der KI-Enabler aus dem Pilot die nächste Abteilung durch den Aufbau.

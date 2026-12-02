@@ -1,4 +1,4 @@
-# 5 · Lernschleife: Wie wird er besser?
+# 6 · Lernschleife: Wie wird er besser?
 
 Mit jedem Feedback wird der Agent besser. Die Lernschleife sorgt dafür, dass eine Korrektur nicht im Chat verschwindet,
 sondern dauerhaft im System landet.

@@ -13,34 +13,35 @@ flowchart LR
     M(["Mensch<br/>gibt das Ziel vor"]) --> A["Agent<br/>nimmt die Aufgabe an"]
     A --> S["Skills<br/>so läuft die Aufgabe ab"]
     S --> W["Wissensbasis<br/>das muss er wissen"]
+    S --> K["Konnektoren<br/>hier arbeitet er"]
     S --> G["Governance<br/>das darf er"]
-    S --> T["Tools<br/>hier arbeitet er"]
-    W --> P["Prüfer<br/>prüft das Ergebnis"]
+    W --> P["Prüfer, Teil der Skills<br/>prüft das Ergebnis"]
+    K --> P
     G --> P
-    T --> P
     P --> E(["Ergebnis"])
-    E -.-> LB["Logbuch<br/>hält fest, was lief"]
+    E -.-> LB["Logbuch, Teil der Governance<br/>hält fest, was lief"]
     E -. "Feedback" .-> L["Lernschleife<br/>ein Mensch gibt frei"]
     L -. "verbessert Skills und Wissen" .-> S
     Z["Automatisierungen<br/>später: startet von selbst"] -.-> A
 ```
 
-## Acht Bausteine, acht Fragen
+## Sieben Bausteine, sieben Fragen
 
-Jeder Baustein beantwortet eine Frage. Wenn du die acht Fragen für euer Team beantwortet hast, steht das System.
+Jeder Baustein beantwortet eine Frage. Wenn du die sieben Fragen für euer Team beantwortet hast, steht das System.
 
 | | Baustein | Die Frage | Was am Ende steht |
 | --- | --- | --- | --- |
 | 1 | [Agent](1-agent/README.md) | Wer macht die Arbeit? | ein gemeinsamer Agent mit festen Anweisungen und einem Profil eures Teams |
-| 2 | [Skills](2-skills/README.md) | Wie läuft eine Aufgabe ab? | zwei bis drei getestete Anleitungen für Aufgaben, die immer wiederkommen |
+| 2 | [Skills](2-skills/README.md) | Wie läuft eine Aufgabe ab? | zwei bis drei getestete Anleitungen für Aufgaben, die immer wiederkommen, und ein Prüfer, der jedes Ergebnis gegen die Definition of Done prüft, mit Beleg je Kriterium |
 | 3 | [Wissensbasis](3-wissensbasis/README.md) | Was muss er dafür wissen? | wenige aktuelle Dateien mit Besitzer und ein Wegweiser dorthin |
-| 4 | [Governance](4-governance/README.md) | Was darf er? | ein Handbuch mit Ampel, und auf der Plattform ist abgeschaltet, was er nie tun darf |
-| 5 | [Lernschleife](5-lernschleife/README.md) | Wie wird er besser? | ein Feedback-Log und ein fester Termin, an dem ein Mensch die Korrekturen übernimmt |
-| 6 | [Logbuch](6-logbuch/README.md) | Was hat er getan? | eine Zeile je Skill-Lauf: Ergebnis, Skill, Status und Link |
-| 7 | [Prüfer](7-pruefer/README.md) | Stimmt das Ergebnis? | ein Prüfer, der jedes Ergebnis gegen die Definition of Done prüft, mit Beleg je Kriterium |
-| 8 | [Automatisierungen](8-automatisierungen/README.md) | Was läuft von selbst? | am Anfang nichts. Erst, was von Hand viele Male zuverlässig lief |
+| 4 | [Konnektoren](4-konnektoren/README.md) | Wo arbeitet er? | eine Liste der angebundenen Systeme mit Zweck, Lese- oder Schreibrecht und bestandenem Lesetest |
+| 5 | [Governance](5-governance/README.md) | Was darf er? | ein Handbuch mit Ampel, auf der Plattform ist abgeschaltet, was er nie tun darf, und ein Logbuch mit einer Zeile je Skill-Lauf |
+| 6 | [Lernschleife](6-lernschleife/README.md) | Wie wird er besser? | ein Feedback-Log und ein fester Termin, an dem ein Mensch die Korrekturen übernimmt |
+| 7 | [Automatisierungen](7-automatisierungen/README.md) | Was läuft von selbst? | am Anfang nichts. Erst, was von Hand viele Male zuverlässig lief |
 
-Die Tools im Bild sind kein Baustein, sondern eure eigenen Systeme (Ablage, Tabellen, Mail, CRM). Wie du sie anbindest, klärt die KI deiner Plattform mit dir.
+Konnektoren heißen auf manchen Plattformen Integrationen oder Connectors. Gemeint sind immer die Verbindungen zu euren
+eigenen Systemen, zum Beispiel Ablage, Tabellen, Mail und CRM. Der Agent arbeitet dort mit den Rechten der Person, die
+ihn nutzt.
 
 ## Konzept fest, Umsetzung frei
 
@@ -52,7 +53,7 @@ Jede Baustein-Seite trennt zwei Dinge:
   darfst sie kürzen, umbenennen oder anders lösen, solange das Prinzip hält. Jede Seite sagt, was du anders machen
   kannst und was die KI auf deiner Plattform klärt.
 
-Was fest ist und was nicht: Fest sind die acht Bausteine, ihre Prinzipien und das, was jede Baustein-Seite unter
+Was fest ist und was nicht: Fest sind die sieben Bausteine, ihre Prinzipien und das, was jede Baustein-Seite unter
 „Bleiben muss“ nennt. Die Vorlagen sind ein Vorschlag. Dieses
 Repository enthält bewusst keine Klickwege: Plattformen ändern sich schneller, als wir sie beschreiben könnten. Die KI
 deiner Plattform übersetzt den Blueprint und prüft jeden Schritt mit dir.

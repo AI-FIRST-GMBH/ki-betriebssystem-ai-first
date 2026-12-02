@@ -31,7 +31,9 @@ Personen, die neue Stände veröffentlichen.
 Ist ein Treffer nachweislich harmlos, kann die Zeile den Kommentar `scan: erlaubt` tragen. Sparsam nutzen.
 
 ## Aufbau des Repositorys
-`test_struktur.py` hält die Ordnung fest: Es gibt acht Baustein-Ordner, jeder steht in der README-Übersicht und
+`test_struktur.py` hält die Ordnung fest: Es gibt sieben Baustein-Ordner in der Reihenfolge der Akademie (Agent,
+Skills, Wissensbasis, Konnektoren, Governance, Lernschleife, Automatisierungen; Entscheidung 02.12.2026), jeder steht
+in der README-Übersicht und
 (außer den Automatisierungen) in Schritt 0. Jeder Baustein-Ordner hat eine README mit denselben vier Abschnitten, jede
 weitere Datei beginnt mit `vorlage-`, `prompt-` oder `skill-` und ist in der README verlinkt, und ein Prompt enthält seine
 Vorlage wortgleich. Änderst du eine Vorlage, ändere denselben Text im zugehörigen Prompt.

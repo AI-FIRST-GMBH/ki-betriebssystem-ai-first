@@ -2,6 +2,32 @@
 
 Je Stand: Datum und was neu ist.
 
+## 02.12.2026 · Sieben Bausteine wie in der Akademie
+Entscheidung Felix: Akademie und Repository haben dieselben sieben Bausteine in derselben Reihenfolge, damit zwischen
+Erklärung und Bauplan keine Lücke bleibt. Agent, Skills, Wissensbasis, Konnektoren, Governance, Lernschleife,
+Automatisierungen.
+
+- Konnektoren sind neu ein Baustein: `4-konnektoren/` mit README (Frage „Wo arbeitet er?“), Vorlage
+  `vorlage-konnektoren.md` (Liste mit Zweck, Recht, Abgeschaltetem und Lesetest) und Prompt
+  `prompt-konnektoren-planen.md`. Der Satz „Die Tools im Bild sind kein Baustein“ ist gestrichen
+- Prüfer gehört zu den Skills: `7-pruefer/skill-pruefer.md` liegt jetzt in `2-skills/`, die README des Prüfers ist als
+  Abschnitt „Der Prüfer: Stimmt das Ergebnis?“ in die Skills-README eingearbeitet
+- Logbuch gehört zur Governance: `6-logbuch/vorlage-logbuch.csv` liegt jetzt in `5-governance/`, die README des
+  Logbuchs ist als Abschnitt „Das Logbuch: Was hat er getan?“ in die Governance-README eingearbeitet
+- Ordner neu nummeriert: `4-governance` → `5-governance`, `5-lernschleife` → `6-lernschleife`, `8-automatisierungen` →
+  `7-automatisierungen`. Alles mit `git mv`, die Historie bleibt
+- Ablauf: neuer Abschnitt 1.7 „Konnektoren anbinden“ nach der Wissensbasis. Logbuch heißt jetzt 1.8, Prüfer 1.9. Die
+  Governance bleibt bei 1.3, also vor Lernschleife, Skills und Konnektoren
+- `SKILL.md`: Übersetzungstabelle mit sieben Zeilen, Projektplan mit 1.7 bis 1.9, beide Modus-Tabellen, „Was immer
+  bleibt“ mit sieben Sätzen (Skills und Governance tragen die Sätze von Prüfer und Logbuch mit)
+- Platz geschaffen, damit `SKILL.md` unter 20.000 Zeichen bleibt (jetzt 19.991): Satz zu Plattformen ohne Skills unter
+  „Was die Plattform können muss“ (steht in der Skills-README als Rückfallebene), doppelter Satz zu `prompt-` unter „Wo
+  was liegt“
+- README, Schritt 0, Vorgehen: Schaubild, Überschrift „Sieben Bausteine, sieben Fragen“, Tabelle und Verweise
+- Tests: genau diese sieben Ordner in dieser Reihenfolge, Prüfer- und Logbuch-Abschnitt vorhanden, neues Paar
+  Prompt/Vorlage bei den Konnektoren, drei alte Wortlaute im `WiderspruchTest`
+- Nicht getestet: ein Lauf des Skills mit dem neuen Abschnitt 1.7 auf einer Plattform
+
 ## 30.11.2026 · Eigene Kopie eines Skills je Agent
 Feras im Test mit Microsoft Copilot: Ein Skill aus dem Arbeitsbereich ließ sich im Agent Builder nicht anhängen, nur
 hochladen. Laut Microsoft-Doku („Skills in declarative agents“, Stand 18.11.2026) ist „Reuse across agents“ nicht

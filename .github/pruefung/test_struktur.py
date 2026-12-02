@@ -1,7 +1,7 @@
 """Tor für den Aufbau des Repositorys (Entscheidung 24.11.2026).
 
 Vier Regeln, damit die Ordnung nicht wieder zerfällt:
-1. Jeder Baustein-Ordner (1- bis 8-) hat eine README.md mit denselben vier Abschnitten.
+1. Jeder Baustein-Ordner (1- bis 7-) hat eine README.md mit denselben vier Abschnitten.
 2. Jede andere Datei im Baustein beginnt mit vorlage-, prompt- oder skill-. Der Name sagt, was man mit ihr macht.
 3. Jede Datei im Baustein ist in seiner README verlinkt. Nichts liegt unerklärt herum.
 4. Ein Prompt, der eine Vorlage ausfüllt, enthält diese Vorlage wortgleich. So laufen die zwei Fassungen nie auseinander.
@@ -18,7 +18,8 @@ PAARE = {
     "1-agent/prompt-anweisungen-ausfuellen.md": "1-agent/vorlage-anweisungen.md",
     "1-agent/prompt-profil-interview.md": "1-agent/vorlage-profil.md",
     "2-skills/prompt-skill-bauen.md": "2-skills/vorlage-skill.md",
-    "4-governance/prompt-governance-ausfuellen.md": "4-governance/vorlage-governance-handbuch.md",
+    "4-konnektoren/prompt-konnektoren-planen.md": "4-konnektoren/vorlage-konnektoren.md",
+    "5-governance/prompt-governance-ausfuellen.md": "5-governance/vorlage-governance-handbuch.md",
 }
 BLOCK = re.compile(r"```(?:txt)?\n(.*?)```", re.S)
 
@@ -69,8 +70,18 @@ def befunde_paare(wurzel, paare=PAARE):
 
 class StrukturTest(unittest.TestCase):
     def test_bausteine_haben_denselben_aufbau(self):
-        self.assertEqual(len(bausteine(REPOSITORY)), 8)
         self.assertEqual(befunde_aufbau(REPOSITORY), [])
+
+    def test_sieben_bausteine_wie_in_der_akademie(self):
+        # Entscheidung 02.12.2026 (Felix): Akademie und Repository haben dieselben sieben Bausteine in derselben
+        # Reihenfolge. Der Prüfer gehört zu den Skills, das Logbuch zur Governance, Konnektoren sind ein Baustein.
+        self.assertEqual(bausteine(REPOSITORY), ["1-agent", "2-skills", "3-wissensbasis", "4-konnektoren",
+                                                 "5-governance", "6-lernschleife", "7-automatisierungen"])
+        skills = lies(REPOSITORY, "2-skills/README.md")
+        governance = lies(REPOSITORY, "5-governance/README.md")
+        self.assertIn("### Der Prüfer: Stimmt das Ergebnis?", skills)
+        self.assertIn("### Das Logbuch: Was hat er getan?", governance)
+        self.assertTrue(lies(REPOSITORY, "4-konnektoren/README.md").startswith("# 4 · Konnektoren: Wo arbeitet er?"))
 
     def test_readme_nennt_jeden_baustein(self):
         # Kommt ein Baustein dazu, steht er auch in der Übersicht der README und in Schritt 0.
@@ -205,6 +216,9 @@ class WiderspruchTest(unittest.TestCase):
         ("README.md", "drei Werte eintragen", "Die Skills haben vier Stellen, das Datum zählt mit"),
         ("README.md", "einmal in einen normalen Chat kopieren", "Der Index-Prompt läuft im Agenten"),
         ("1-agent/README.md", "8.001", "Die Vorlage hat leer 8.000 Zeichen"),
+        ("README.md", "Die Tools im Bild sind kein Baustein", "Seit 02.12.2026 sind die Konnektoren ein Baustein"),
+        ("README.md", "Acht Bausteine", "Seit 02.12.2026 sind es sieben Bausteine"),
+        ("SKILL.md", "acht Bausteinen", "Seit 02.12.2026 sind es sieben Bausteine"),
     ]
 
     def test_behobene_widersprueche_kommen_nicht_zurueck(self):

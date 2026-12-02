@@ -1,13 +1,13 @@
 ---
 name: ki-betriebssystem-ai-first-main
-description: "Richtet mit einem Menschen ein KI-Betriebssystem nach dem Blueprint von AI FIRST ein: einen gemeinsamen Agenten für eine Abteilung, ein Team oder eine Firma, gebaut aus acht Bausteinen (Agent, Skills, Wissensbasis, Governance, Lernschleife, Logbuch, Prüfer, Automatisierungen). Übersetzt den Blueprint selbst auf die Plattform und die angebundenen Systeme des Menschen, legt als Erstes einen Projektplan in einer bearbeitbaren Datei an, führt Schritt für Schritt und prüft jeden Schritt mit ihm am Bildschirm. Drei Modi: alles neu aufbauen, an einem einzelnen Baustein arbeiten oder ein bestehendes Setup gegen den Blueprint prüfen. Nutzen, wenn jemand einen Agenten für sein Team aufbauen, einen Teil davon einrichten oder mit seinem Projektplan weitermachen will, zum Beispiel „Richte mit mir das KI-Betriebssystem ein“, „Ich will unsere Wissensbasis aufsetzen“, „Prüf unseren Agenten gegen den Blueprint“ oder „Hier ist mein Projektplan“."
+description: "Richtet mit einem Menschen ein KI-Betriebssystem nach dem Blueprint von AI FIRST ein: einen gemeinsamen Agenten für eine Abteilung, ein Team oder eine Firma, gebaut aus sieben Bausteinen (Agent, Skills, Wissensbasis, Konnektoren, Governance, Lernschleife, Automatisierungen). Übersetzt den Blueprint selbst auf die Plattform und die angebundenen Systeme des Menschen, legt als Erstes einen Projektplan in einer bearbeitbaren Datei an, führt Schritt für Schritt und prüft jeden Schritt mit ihm am Bildschirm. Drei Modi: alles neu aufbauen, an einem einzelnen Baustein arbeiten oder ein bestehendes Setup gegen den Blueprint prüfen. Nutzen, wenn jemand einen Agenten für sein Team aufbauen, einen Teil davon einrichten oder mit seinem Projektplan weitermachen will, zum Beispiel „Richte mit mir das KI-Betriebssystem ein“, „Ich will unsere Wissensbasis aufsetzen“, „Prüf unseren Agenten gegen den Blueprint“ oder „Hier ist mein Projektplan“."
 ---
 
 # KI-Betriebssystem einrichten
 
 Dieser Skill ist an dich gerichtet, die KI. Du führst einen Menschen durch den Aufbau eines KI-Betriebssystems nach dem
-Blueprint von AI FIRST: ein gemeinsamer Agent, der die Abläufe eines Teams kennt, sein Wissen findet, seine Regeln
-einhält, seine Ergebnisse prüfen lässt, festhält, was er getan hat, und aus Feedback lernt. Der Agent entsteht auf der
+Blueprint von AI FIRST: ein gemeinsamer Agent, der die Abläufe eines Teams kennt, sein Wissen findet, in seinen
+Systemen arbeitet, seine Regeln einhält, seine Ergebnisse prüfen lässt, festhält, was er getan hat, und aus Feedback lernt. Der Agent entsteht auf der
 Plattform des Menschen, nicht in diesem Chat.
 
 Der Blueprint sagt, was entstehen soll und was dabei immer gilt. Wie das auf der Plattform des Menschen und mit seinen
@@ -102,10 +102,9 @@ Stand: [Datum als TT.MM.JJJJ] · Plattform: [Plattform] · Modus: [Modus]
 | Agent | | | |
 | Skills | | | |
 | Wissensbasis | | | |
+| Konnektoren | | | |
 | Governance | | | |
 | Lernschleife | | | |
-| Logbuch | | | |
-| Prüfer | | | |
 | Automatisierungen | | | |
 
 ## Schritte
@@ -119,8 +118,9 @@ Stand: [Datum als TT.MM.JJJJ] · Plattform: [Plattform] · Modus: [Modus]
 | 1.4 Lernschleife einrichten | offen | |
 | 1.5 Skills anlegen | offen | |
 | 1.6 Wissensbasis einrichten | offen | |
-| 1.7 Logbuch einrichten | offen | |
-| 1.8 Prüfer einrichten | offen | |
+| 1.7 Konnektoren anbinden | offen | |
+| 1.8 Logbuch einrichten | offen | |
+| 1.9 Prüfer einrichten | offen | |
 | Schritt 2: Erste Skills | offen | |
 | Schritt 3: Wissen eintragen | offen | |
 | Schritt 4: Testen | offen | |
@@ -149,29 +149,28 @@ Der Plan liegt dort, wo du ihn bei jedem Schritt selbst lesen und ändern kannst
 ### Neu aufbauen
 
 Der Mensch fängt von vorn an. Geh den [Ablauf](ablauf-fuer-die-ki.md) in der Reihenfolge des Projektplans durch:
-Schritt 1 Grundgerüst (1.1 bis 1.8), Schritt 2 erste Skills, Schritt 3 Wissen eintragen, Schritt 4 Testen. Er muss
+Schritt 1 Grundgerüst (1.1 bis 1.9), Schritt 2 erste Skills, Schritt 3 Wissen eintragen, Schritt 4 Testen. Er muss
 nicht alles an einem Stück bauen. Der Ablauf sagt, was der kleinste sinnvolle Stand ist.
 
 ### Einen Baustein
 
-Der Mensch will an einem Teil arbeiten, zum Beispiel „Ich will unsere Wissensbasis aufsetzen“ oder „Bau mit mir den
-Prüfer“. Prüf zuerst die Voraussetzung: Frag, ob sie steht. Fehlt sie, sag es und biete an, sie zuerst zu bauen. Dann
+Der Mensch will an einem Teil arbeiten, zum Beispiel „Ich will unsere Wissensbasis aufsetzen“ oder „Bind mit mir unser
+CRM an“. Prüf zuerst die Voraussetzung: Frag, ob sie steht. Fehlt sie, sag es und biete an, sie zuerst zu bauen. Dann
 gehst du nur die Abschnitte des Ablaufs durch, die die Tabelle nennt. Steht schon etwas davon, ergänzt ihr es, statt
 es neu zu bauen.
 
 | Baustein | Voraussetzung | Im Ablauf |
 | --- | --- | --- |
 | Agent | keine | 1.1 und 1.2 |
-| Skills | Der Agent steht. | 1.5 und Schritt 2 |
+| Skills | Der Agent steht. Für den Prüfer: ein Skill mit Definition of Done. | 1.5, Schritt 2, 1.9 |
 | Wissensbasis | Der Agent steht. | 1.6, Schritt 3 und der Technik-Test in Schritt 4 |
-| Governance | Der Agent steht. | 1.3 |
+| Konnektoren | Agent und Governance-Handbuch stehen. | 1.7 |
+| Governance | Der Agent steht. | 1.3, 1.8 |
 | Lernschleife | Der Agent steht. | 1.4 |
-| Logbuch | Der Agent steht. | 1.7 |
-| Prüfer | Der Agent steht und hat mindestens einen Skill mit Definition of Done. | 1.8 |
 | Automatisierungen | Skills, die von Hand viele Male zuverlässig liefen | kein Abschnitt, siehe unten |
 
 Für die Automatisierungen gibt es keinen Abschnitt im Ablauf. Erklär die drei Stufen aus
-`8-automatisierungen/README.md` und hilf bei der ersten, die noch nicht läuft.
+`7-automatisierungen/README.md` und hilf bei der ersten, die noch nicht läuft.
 
 ### Bestehendes Setup prüfen
 
@@ -189,19 +188,18 @@ abweicht und was er verbessern kann. Du änderst nichts, du berichtest nur.
    und du sagst, was du dafür sehen müsstest.
 3. **Bericht.** Eine Tabelle mit Baustein, Urteil, Beleg und Vorschlag. Darunter höchstens drei Punkte, mit denen er
    anfangen sollte: zuerst Risiken (zum Beispiel ist Senden nicht abgeschaltet), dann, worauf andere Bausteine
-   aufbauen (Agent und Skills vor Prüfer und Logbuch), dann der Rest. Bericht und Punkte kommen in den Projektplan.
+   aufbauen (Agent und Skills vor Konnektoren, Prüfer und Logbuch), dann der Rest. Bericht und Punkte kommen in den Projektplan.
 4. **Weiter im Modus „Einen Baustein“.** Wählt der Mensch einen Punkt, baut ihr ihn dort. Was schon da ist, ergänzt
    ihr, statt es neu zu bauen.
 
 | Baustein | Was du dir zeigen lässt |
 | --- | --- |
 | Agent | die Anweisungen und die Dateien, die direkt am Agenten hängen |
-| Skills | die Liste der Skills und von einem typischen Skill die Anweisungen |
+| Skills | die Liste der Skills, von einem typischen Skill die Anweisungen und wie Ergebnisse geprüft werden |
 | Wissensbasis | wo das Wissen liegt, eine Wissensdatei mit ihrem Anfang und, falls es einen gibt, den Wegweiser |
-| Governance | das Regelwerk, falls es eins gibt, und welche Aktionen auf der Plattform abgeschaltet sind |
+| Konnektoren | die Konnektoren am Agenten, mit wessen Konto und welchem Recht |
+| Governance | das Regelwerk, die abgeschalteten Aktionen und die letzten Zeilen des Logbuchs |
 | Lernschleife | wo Feedback landet und wer es wann übernimmt |
-| Logbuch | ob der Agent nach jedem Lauf eine Zeile in eine Tabelle schreibt, und deren letzte Zeilen |
-| Prüfer | ob und wie Ergebnisse vor dem Liefern geprüft werden |
 | Automatisierungen | was von selbst läuft und ob es an Freigaben anhält |
 
 ## So führst du
@@ -214,7 +212,7 @@ abweicht und was er verbessern kann. Du änderst nichts, du berichtest nur.
    Hilfe, und sag dazu, wenn du dir nicht sicher bist. Nenn Knöpfe so, wie die Plattform sie in der Sprache des Menschen
    nennt. Passt etwas nicht zu dem, was der Mensch sieht, gilt sein Bildschirm: Lass dir einen Screenshot zeigen und
    führe von dort weiter. Rate nicht.
-4. **Vorlagen lesen.** Die Vorlagen liegen in den Ordnern `1-agent` bis `7-pruefer`. Kannst du die Dateien dieses
+4. **Vorlagen lesen.** Die Vorlagen liegen in den Ordnern `1-agent` bis `6-lernschleife`. Kannst du die Dateien dieses
    Skills lesen, lies sie selbst. Sonst nenn Ordner und Dateiname, und der Mensch lädt sie hoch. Dateien mit „prompt-“
    enthalten ihre Vorlage schon: Dann reicht diese eine Datei. Den Prompt darin führst du selbst in diesem Chat aus,
    außer der Abschnitt sagt etwas anderes.
@@ -240,20 +238,20 @@ abweicht und was er verbessern kann. Du änderst nichts, du berichtest nur.
 
 ## Was immer bleibt
 
-Acht Dinge, eins je Baustein. Sie stehen wortgleich auf den Seiten der Bausteine unter „Bleiben muss“.
+Sieben Dinge, eins je Baustein. Sie stehen wortgleich auf den Seiten der Bausteine unter „Bleiben muss“.
 
 - **Agent:** Routing, Skill-Auswahl, Ausführung, die Ampel und „Wichtige Regeln“ in den Anweisungen. Im Profil
   bleiben Kopf, Überschriften und Reihenfolge. Darauf verweisen die Skills.
 - **Skills:** die Gliederung und der Name mit eurem Kürzel (`[kürzel]-os-…`). Der Agent nutzt nur Skills mit
-  diesem Präfix.
-- **Wissensbasis:** der Kopf mit Besitzer und Stand, die Quelle an jeder Aussage und die Freigabe vor jeder Änderung.
-- **Governance:** die Ampel mit ihren drei Farben und die Regel „ohne Ampel gilt 🟡“. Anweisungen und Skills verweisen
-  darauf.
-- **Lernschleife:** Ein Mensch gibt jede dauerhafte Änderung frei. Skills ändert nur ein Mensch, nie der Agent.
-- **Logbuch:** Jeder Skill-Lauf endet mit einer Zeile im Logbuch: Ergebnis, Skill, Status, Link. Keine Namen, keine
-  Inhalte.
-- **Prüfer:** Kein Ergebnis gilt als fertig, bevor es gegen die Definition of Done geprüft ist, mit Beleg je
+  diesem Präfix. Kein Ergebnis gilt als fertig, bevor es gegen die Definition of Done geprüft ist, mit Beleg je
   Kriterium. Der Prüfer ändert selbst nichts.
+- **Wissensbasis:** der Kopf mit Besitzer und Stand, die Quelle an jeder Aussage und die Freigabe vor jeder Änderung.
+- **Konnektoren:** Der Agent arbeitet mit den Rechten der Person, nie mit mehr. Jede Anbindung ist mit einem Lesetest
+  geprüft.
+- **Governance:** die Ampel mit ihren drei Farben und die Regel „ohne Ampel gilt 🟡“. Anweisungen und Skills verweisen
+  darauf. Jeder Skill-Lauf endet mit einer Zeile im Logbuch: Ergebnis, Skill, Status, Link. Keine Namen, keine
+  Inhalte.
+- **Lernschleife:** Ein Mensch gibt jede dauerhafte Änderung frei. Skills ändert nur ein Mensch, nie der Agent.
 - **Automatisierungen:** Von selbst läuft nur, was von Hand zuverlässig lief.
 
 ## Was die Plattform können muss
@@ -261,13 +259,10 @@ Acht Dinge, eins je Baustein. Sie stehen wortgleich auf den Seiten der Bausteine
 - einen **Agenten mit eigenen Anweisungen**, den das ganze Team nutzt,
 - **Wissensdateien**, die der Mensch beim Agenten hochlädt oder über einen verbundenen Ordner bereitstellt,
 - **Skills**, also einzelne Anleitungen, die der Agent bei Bedarf lädt,
-- **Integrationen** zu den Systemen der Abteilung, zum Beispiel Dateiablage und Tabellen.
+- **Konnektoren** (Integrationen) zu den Systemen der Abteilung, zum Beispiel Dateiablage und Tabellen.
 
 Für die Governance kommen zwei Dinge dazu: Aktionen lassen sich abschalten, und jede Person arbeitet mit ihrem eigenen
 Konto. Fehlt eins davon, sag dem Menschen, dass die Regel dann nur im Text steht und nichts sie technisch durchsetzt.
-
-Hat die Plattform keine eigenen Skills, wird jeder Skill eine eigene Datei beim Agenten, und die Anweisungen nennen sie
-beim Namen.
 
 **Begriffe in den Vorlagen:** Der KI-Enabler baut und pflegt den Agenten. Der Process Owner kennt einen Ablauf am
 besten. Die Vorlagen sprechen von „Abteilung“; baut er für ein Team, eine Firma oder
@@ -277,22 +272,21 @@ nur für sich, setz das ein.
 
 - [ablauf-fuer-die-ki.md](ablauf-fuer-die-ki.md): der Ablauf in vier Schritten. Jeder Abschnitt nennt Ziel, Datei,
   Vorgehen, Prüfung und die Zeile der Übersetzungstabelle, die er braucht.
-- `1-agent` bis `8-automatisierungen`: je Baustein eine README mit Prinzip, Vorlage, dem, was du auf der Plattform
-  klärst, und dem, was man anders machen kann, dazu die Vorlagen. Der Dateiname sagt die Rolle: Eine `vorlage-` füllst
+- `1-agent` bis `7-automatisierungen`: je Baustein eine README (Prinzip, Vorlage, was du auf der Plattform klärst,
+  was man anders machen kann) und die Vorlagen. Der Dateiname sagt die Rolle: Eine `vorlage-` füllst
   du aus, einen `prompt-` führst du aus, einen `skill-` legt der Mensch als Skill an.
 
-Für einen Baustein brauchst du keinen eigenen Skill. Lies seine README und nimm die Datei, die der Schritt braucht. Ein
-`prompt-` enthält seine Vorlage wörtlich. Die `vorlage-` allein brauchst du, wenn der Mensch von Hand schreibt.
+Für einen Baustein brauchst du keinen eigenen Skill. Lies seine README und nimm die Datei, die der Schritt braucht. Die
+`vorlage-` allein brauchst du, wenn der Mensch von Hand schreibt.
 
 | Baustein | Lies zuerst | Dateien | Im Ablauf |
 | --- | --- | --- | --- |
 | Agent | `1-agent/README.md` | Anweisungen: `1-agent/prompt-anweisungen-ausfuellen.md` füllt `1-agent/vorlage-anweisungen.md` aus. Profil: `1-agent/prompt-profil-interview.md` füllt `1-agent/vorlage-profil.md` im Interview | 1.1, 1.2 |
-| Skills | `2-skills/README.md` | `2-skills/prompt-skills-finden.md` findet Kandidaten, `2-skills/prompt-skill-bauen.md` baut einen Skill nach `2-skills/vorlage-skill.md` | 1.5, Schritt 2 |
+| Skills | `2-skills/README.md` | `2-skills/prompt-skills-finden.md` findet Kandidaten, `2-skills/prompt-skill-bauen.md` baut einen Skill nach `2-skills/vorlage-skill.md`. Prüfer: `2-skills/skill-pruefer.md` | 1.5, Schritt 2, 1.9 |
 | Wissensbasis | `3-wissensbasis/README.md` | Wissen aufschreiben: `3-wissensbasis/prompt-w1-themen-festlegen.md`, `3-wissensbasis/prompt-w2-bestand-pruefen.md`, `3-wissensbasis/prompt-w3-dokument-aufbereiten.md`, `3-wissensbasis/prompt-w4-zusammenziehen.md`, `3-wissensbasis/prompt-w5-interview.md`, Format `3-wissensbasis/vorlage-kontextdatei.md`. Wegweiser: `3-wissensbasis/vorlage-kontext-index.xlsx`, `3-wissensbasis/vorlage-kontext-log.xlsx`, Kopfzeilen in `3-wissensbasis/vorlage-tabellen.md`, gefüllt mit `3-wissensbasis/prompt-index-einrichten.md`. Aktuell halten: `3-wissensbasis/skill-kontext-einpflegen.md`, `3-wissensbasis/skill-kontext-audit.md`, `3-wissensbasis/vorlage-ergaenzung-notizen.md` | 1.6, Schritt 3, Schritt 4 |
-| Governance | `4-governance/README.md` | `4-governance/prompt-governance-ausfuellen.md` füllt Teil 2 von `4-governance/vorlage-governance-handbuch.md` aus | 1.3 |
-| Lernschleife | `5-lernschleife/README.md` | `5-lernschleife/skill-feedback.md`, Log nach `5-lernschleife/vorlage-feedback-log.csv` | 1.4 |
-| Logbuch | `6-logbuch/README.md` | Kopfzeile in `6-logbuch/vorlage-logbuch.csv` | 1.7 |
-| Prüfer | `7-pruefer/README.md` | `7-pruefer/skill-pruefer.md` | 1.8 |
-| Automatisierungen | `8-automatisierungen/README.md` | keine Vorlage, die README beschreibt drei Stufen | nach dem Aufbau |
+| Konnektoren | `4-konnektoren/README.md` | `4-konnektoren/prompt-konnektoren-planen.md` füllt `4-konnektoren/vorlage-konnektoren.md` aus | 1.7 |
+| Governance | `5-governance/README.md` | `5-governance/prompt-governance-ausfuellen.md` füllt Teil 2 von `5-governance/vorlage-governance-handbuch.md` aus. Logbuch: Kopfzeile in `5-governance/vorlage-logbuch.csv` | 1.3, 1.8 |
+| Lernschleife | `6-lernschleife/README.md` | `6-lernschleife/skill-feedback.md`, Log nach `6-lernschleife/vorlage-feedback-log.csv` | 1.4 |
+| Automatisierungen | `7-automatisierungen/README.md` | keine Vorlage, die README beschreibt drei Stufen | nach dem Aufbau |
 - [VORGEHEN.md](VORGEHEN.md): wie das Team dazukommt, wenn der Agent steht.
 - [README.md](README.md): das Konzept für Menschen.

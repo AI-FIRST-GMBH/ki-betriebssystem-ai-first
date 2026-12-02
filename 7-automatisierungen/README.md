@@ -1,4 +1,4 @@
-# 8 · Automatisierungen: Was läuft von selbst?
+# 7 · Automatisierungen: Was läuft von selbst?
 
 Eine Automatisierung startet zu einer festen Zeit oder bei einem Ereignis. Ein Skill dagegen wird immer von einem
 Menschen angestoßen. Für den Start brauchst du keine Automatisierung.

@@ -4,7 +4,7 @@ Diese Seite ist der Einstieg. Sie sagt dir, was du in welcher Reihenfolge tust. 
 brauchst du erst, wenn diese Seite oder die KI dich dorthin schickt.
 
 **Was am Ende steht:** ein Agent auf eurer KI-Plattform, den das ganze Team nutzt. Er kennt eure Abläufe, findet euer
-Wissen, hält eure Regeln ein, lässt seine Ergebnisse prüfen und lernt aus Feedback. Eine KI führt dich durch den Aufbau.
+Wissen, arbeitet in euren Systemen, hält eure Regeln ein, lässt seine Ergebnisse prüfen und lernt aus Feedback. Eine KI führt dich durch den Aufbau.
 
 **Was du brauchst:**
 
@@ -80,7 +80,7 @@ dir, ob es geklappt hat.
 
 | Schritt | Was du mit der KI baust | Mehr dazu |
 | --- | --- | --- |
-| 1 · Grundgerüst | den Agenten mit Anweisungen und Profil, das Governance-Handbuch, die Lernschleife, den Wissensordner, das Logbuch und den Prüfer | [Agent](1-agent/README.md), [Governance](4-governance/README.md), [Lernschleife](5-lernschleife/README.md), [Wissensbasis](3-wissensbasis/README.md), [Logbuch](6-logbuch/README.md), [Prüfer](7-pruefer/README.md) |
+| 1 · Grundgerüst | den Agenten mit Anweisungen und Profil, das Governance-Handbuch, die Lernschleife, den Wissensordner, die Konnektoren zu euren Systemen, das Logbuch und den Prüfer | [Agent](1-agent/README.md), [Governance mit Logbuch](5-governance/README.md), [Lernschleife](6-lernschleife/README.md), [Wissensbasis](3-wissensbasis/README.md), [Konnektoren](4-konnektoren/README.md), [Skills mit Prüfer](2-skills/README.md) |
 | 2 · Erste Skills | zwei bis drei Skills: Kandidaten finden, bauen, testen | [Skills](2-skills/README.md) |
 | 3 · Wissen eintragen | die Dateien, die eure Skills brauchen | [Wissensbasis](3-wissensbasis/README.md) |
 | 4 · Testen | den Technik-Test und die Testfälle | [Ablauf](ablauf-fuer-die-ki.md), Schritt 4 |
@@ -98,5 +98,5 @@ Lernschleife in Gang bleibt. Das steht in [VORGEHEN.md](VORGEHEN.md).
 
 ## Erst verstehen, dann bauen?
 
-Das Konzept mit Schaubild und den acht Bausteinen steht in der [README](README.md). Jede Baustein-Seite sagt, was das
+Das Konzept mit Schaubild und den sieben Bausteinen steht in der [README](README.md). Jede Baustein-Seite sagt, was das
 Prinzip ist, was unsere Vorlage vorschlägt und was du anders machen kannst.
