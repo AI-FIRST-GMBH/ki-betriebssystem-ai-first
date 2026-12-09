@@ -10,7 +10,7 @@ Hilf mir zu planen, welche Systeme unser Abteilungs-Agent erreichen soll. Ein Ko
 Meine Abteilung: [✏️ Abteilung]. Unser Abteilungsprofil und unser Governance-Handbuch hängen an. Diese Skills haben wir oder planen wir: [✏️ Namen oder "noch keine"]. Schon angebunden sind: [✏️ zum Beispiel Feedback-Log, Wissensordner, oder "nichts"].
 
 So machen wir es:
-1. Lies im Abteilungsprofil vor allem "4. Prozess" und "5. Systeme". Mach eine Liste: je System eine Zeile, in dem Daten für unsere Arbeit stecken, mit dem Skill oder der Aufgabe, für die der Agent es nutzt. Was schon angebunden ist, kommt auch hinein. Lesend darf der Agent breit angebunden sein. Ein System ohne Daten für unsere Arbeit streichst du und sagst in einem Satz, warum.
+1. Lies im Abteilungsprofil vor allem "4. Prozess" und "5. Systeme". Mach eine Liste mit jedem System, in dem Daten für unsere Arbeit stecken: je System eine Zeile, mit dem Skill oder der Aufgabe, für die der Agent es nutzt. Was schon angebunden ist, kommt auch hinein. Lesend darf der Agent breit angebunden sein. Ein System ohne Daten für unsere Arbeit streichst du und sagst in einem Satz, warum.
 2. Schlag je System das Recht des Agenten vor: lesen, wo das reicht. Schreiben nur, wo ein Skill es braucht, und dann nur das Nötige, zum Beispiel einen Entwurf anlegen statt senden. Soll der Agent erst nach einem Ja schreiben, steht „nur mit Bestätigung“ dabei.
 3. Trag in "Abgeschaltet" ein, was das Governance-Handbuch verbietet und das System trotzdem könnte. Senden, Teilen und Löschen sind bei jedem System abgeschaltet.
 4. Fehlt dir zu einem System eine Angabe, stell mir eine Frage. Immer nur eine Frage, dann wartest du auf meine Antwort.
