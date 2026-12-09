@@ -68,7 +68,8 @@ Wie das auf deiner Plattform geht, klärt die KI mit dir und trägt es in die Ü
   arbeitet.
 
 **Rückfallebene:** Lässt sich nichts abschalten, steht die Regel nur in den Anweisungen. Sag das dem Team, und gib
-dem Agenten nur die Konnektoren, die er wirklich braucht ([Konnektoren](../4-konnektoren/README.md)). Kann der Agent
+dem Agenten keinen Konnektor, der senden, teilen oder löschen kann; lesend darf er weiter breit angebunden sein
+([Konnektoren](../4-konnektoren/README.md)). Kann der Agent
 nicht ins Logbuch schreiben, gibt er die Zeile am Ende des Laufs aus, und die Person fügt sie ein.
 
 ## Was du anders machen kannst
