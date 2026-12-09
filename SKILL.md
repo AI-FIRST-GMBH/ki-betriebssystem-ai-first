@@ -170,8 +170,8 @@ es neu zu bauen.
 | Lernschleife | Agent und Governance-Handbuch stehen. | 1.4 |
 | Automatisierungen | Skills, die von Hand viele Male zuverlässig liefen | kein Abschnitt, siehe unten |
 
-Für die Automatisierungen gibt es keinen Abschnitt im Ablauf. Erklär die drei Stufen aus
-`7-automatisierungen/README.md` und hilf bei der ersten, die noch nicht läuft.
+Für die Automatisierungen gibt es keinen Abschnitt im Ablauf. Erklär die drei Wege aus
+`7-automatisierungen/README.md` und hilf bei dem Weg, der zur Aufgabe des Menschen passt.
 
 ### Bestehendes Setup prüfen
 
@@ -288,6 +288,6 @@ Für einen Baustein brauchst du keinen eigenen Skill. Lies seine README und nimm
 | Konnektoren | `4-konnektoren/README.md` | `4-konnektoren/prompt-konnektoren-planen.md` füllt `4-konnektoren/vorlage-konnektoren.md` aus | 1.7 |
 | Governance | `5-governance/README.md` | `5-governance/prompt-governance-ausfuellen.md` füllt Teil 2 von `5-governance/vorlage-governance-handbuch.md` aus. Logbuch: Kopfzeile in `5-governance/vorlage-logbuch.csv` | 1.3, 1.8 |
 | Lernschleife | `6-lernschleife/README.md` | `6-lernschleife/skill-feedback.md`, Log nach `6-lernschleife/vorlage-feedback-log.csv` | 1.4 |
-| Automatisierungen | `7-automatisierungen/README.md` | keine Vorlage, die README beschreibt drei Stufen | nach dem Aufbau |
+| Automatisierungen | `7-automatisierungen/README.md` | keine Vorlage, die README beschreibt drei Wege | nach dem Aufbau |
 - [VORGEHEN.md](VORGEHEN.md): wie das Team dazukommt, wenn der Agent steht.
 - [README.md](README.md): das Konzept für Menschen.

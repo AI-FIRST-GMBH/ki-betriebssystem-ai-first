@@ -6,11 +6,10 @@ heißen sie auch Integrationen, Connectors oder Aktionen.
 
 ## Das Prinzip
 
-- **Nur anbinden, was eine Aufgabe braucht.** Jeder Konnektor gehört zu einem Skill oder einer festen Aufgabe. Ein
-  System, das keine Aufgabe braucht, bleibt draußen. Was nicht in der Liste steht, ist aus.
-- **Erst lesen, dann schreiben.** Am Anfang liest der Agent nur. Schreiben darf er dort, wo ein Skill es braucht, und
-  dann nur das Nötige: einen Entwurf anlegen statt senden. Soll er erst nach einem Ja schreiben, steht „nur mit
-  Bestätigung“ dabei.
+- **Möglichst viel lesen, gezielt schreiben.** Lesend bindet ihr die Systeme an, in denen Daten für eure Arbeit
+  stecken: Je mehr der Agent dort findet, desto besser werden seine Ergebnisse. Schreiben darf er nur dort, wo ein
+  Skill es braucht, und dann nur das Nötige: einen Entwurf anlegen statt senden. Soll er erst nach einem Ja schreiben,
+  steht „nur mit Bestätigung“ dabei. Was nicht in der Liste steht, ist aus.
 - **Mit den Rechten der Person, nie mit mehr.** Der Agent sieht nur, was die Person sehen darf, die mit ihm arbeitet.
 - **Rechte vergibt das Quellsystem.** Wer was sehen darf, regelt ihr in der Ablage, im Postfach oder im CRM, nicht in
   den Anweisungen. Fehlt dem Agenten ein Zugriff, sagt er es. Er umgeht ihn nie.
@@ -23,7 +22,7 @@ heißen sie auch Integrationen, Connectors oder Aktionen.
 
 ```mermaid
 flowchart LR
-    A["Aufgabe<br/>braucht ein System"] --> R["Recht festlegen<br/>lesen, schreiben nur wo nötig"] --> V["Verbinden<br/>mit dem Konto der Person"] --> T["Lesetest<br/>etwas, das nur dort steht"] --> L(["in der Liste"])
+    A["System<br/>mit Daten für eure Arbeit"] --> R["Recht festlegen<br/>lesen, schreiben nur wo nötig"] --> V["Verbinden<br/>mit dem Konto der Person"] --> T["Lesetest<br/>etwas, das nur dort steht"] --> L(["in der Liste"])
     R -. "Senden, Teilen, Löschen" .-> X["auf der Plattform abschalten"]
 ```
 
@@ -31,7 +30,7 @@ flowchart LR
 
 | Datei | Wofür |
 | --- | --- |
-| [prompt-konnektoren-planen.md](prompt-konnektoren-planen.md) | leitet aus dem Profil und euren Skills ab, welche Systeme der Agent braucht, mit welchem Recht und was abgeschaltet wird. Gibt die Liste mit einem Lesetest je System aus |
+| [prompt-konnektoren-planen.md](prompt-konnektoren-planen.md) | leitet aus dem Profil und euren Skills ab, welche Systeme der Agent lesen und wo er schreiben soll, mit welchem Recht und was abgeschaltet wird. Gibt die Liste mit einem Lesetest je System aus |
 | [vorlage-konnektoren.md](vorlage-konnektoren.md) | die Liste der Konnektoren: System, wofür, Recht des Agenten, was abgeschaltet ist, Lesetest, Schreibtest |
 
 Am Ende steht eine Liste der angebundenen Systeme mit Zweck, Lese- oder Schreibrecht und bestandenem Lesetest,

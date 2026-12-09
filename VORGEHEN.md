@@ -87,7 +87,7 @@ Neue Skills findest du mit dem Prompt „Skills finden“, etwa einmal im Quarta
 
 ### Schrittweise automatisieren
 
-Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Die drei Stufen dahin stehen bei den [Automatisierungen](7-automatisierungen/README.md).
+Automatisiert wird erst, was von Hand viele Male zuverlässig gelaufen ist. Die drei Wege dafür stehen bei den [Automatisierungen](7-automatisierungen/README.md).
 
 ## Wann eine Abteilung bereit ist
 

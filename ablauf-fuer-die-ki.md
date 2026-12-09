@@ -165,15 +165,15 @@ der Übersetzungstabelle.
 - **Datei:** `4-konnektoren/prompt-konnektoren-planen.md`.
 - **So gehst du vor:**
   1. Du führst den Prompt mit dem Abteilungsprofil und dem Governance-Handbuch aus. In die Liste kommen auch die
-     Verbindungen aus 1.4 und 1.6 (Feedback-Log, Wissensordner) und jedes System, das ein geplanter Skill braucht. Was
-     keine Aufgabe braucht, bleibt draußen.
+     Verbindungen aus 1.4 und 1.6 (Feedback-Log, Wissensordner) und jedes System, in dem Daten für die Arbeit der
+     Abteilung stecken. Lesend darf der Agent breit angebunden sein.
   2. Je System legt ihr das Recht fest: lesen, wo es reicht. Schreiben nur, wo ein Skill es braucht, und dann nur das
      Nötige, zum Beispiel einen Entwurf anlegen statt senden. Soll er erst nach einem Ja schreiben, steht „nur mit
      Bestätigung“ dabei. Was nicht in der Liste steht, ist aus.
   3. Der Mensch verbindet jeden Konnektor, am besten mit dem Konto der Person, die mit dem Agenten arbeitet. Rechte
      vergibt er im System selbst, nicht in den Anweisungen. Fehlt ein Zugriff, umgeht ihr ihn nicht.
-  4. Was das Governance-Handbuch verbietet, zum Beispiel Senden, Teilen oder Löschen, schaltet der Admin auf der
-     Plattform ab.
+  4. Was das Governance-Handbuch verbietet, schaltet der Admin auf der Plattform ab. Senden, Teilen und Löschen sind
+     bei jedem Konnektor abgeschaltet.
   5. Je Konnektor ein Lesetest in einem neuen Chat mit dem Agenten: Er nennt etwas, das nur dort steht, zum Beispiel den
      Titel der neuesten Datei in einem Ordner. Darf der Agent dort schreiben, folgt ein Schreibtest: Er legt etwas
      Harmloses an, zum Beispiel eine Probezeile, und der Mensch sieht im System selbst nach, ob es dort steht. Ein
