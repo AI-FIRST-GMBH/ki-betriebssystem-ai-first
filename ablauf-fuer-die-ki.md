@@ -96,6 +96,8 @@ herausgefunden.
   löscht der Mensch wieder. Den Status „Aktiv“ bekommt der Feedback-Skill wie jeder Skill nach drei Testfragen
   (Schritt 2, Punkt 4).
 - **Auf der Plattform:** Zeile „Lernschleife“ der Übersetzungstabelle.
+- **Später:** Den zweiten Teil der Lernschleife, die Kontext-Ernte, richtest du am Ende von 1.7 ein. Dann stehen
+  Wissensbasis und Liste der Konnektoren.
 
 ### 1.5 · Skills anlegen
 
@@ -179,6 +181,15 @@ der Übersetzungstabelle.
      Harmloses an, zum Beispiel eine Probezeile, und der Mensch sieht im System selbst nach, ob es dort steht. Ein
      Lesetest allein zeigt nicht, ob Schreiben klappt. Die Ergebnisse trägst du in die Liste ein.
   6. Der Mensch legt die Liste beim Projektplan ab. Kommt später ein Konnektor dazu, ergänzt er eine Zeile.
+  7. Kontext-Ernte, der zweite Teil der Lernschleife: Der Agent sammelt regelmäßig neues Wissen aus festen Quellen ein
+     und schlägt vor, es einzupflegen. Datei: `6-lernschleife/skill-kontext-ernte.md`. Der Mensch legt Quellen und
+     Markierung fest (Vorschlag: „Fürs Wiki“), verbindet die Quellen lesend mit dem Agenten und ergänzt sie in der Liste.
+     Du trägst Kürzel, Quellen, Markierung, Besitzer und Datum in den Skill ein. Er legt ihn an und hängt ihn an den
+     Agenten. Die Ernte läuft zuerst von Hand im Termin der Lernschleife. Test: Der Mensch schreibt in eine Quelle eine
+     markierte und eine unmarkierte Probe-Notiz und bittet den Agenten in einem neuen Chat: „Mach die Kontext-Ernte seit
+     gestern.“ Der Agent legt für die markierte einen Vorschlag mit Datei, Vorher und Nachher vor, lässt die unmarkierte
+     liegen und schreibt nichts in die Wissensbasis. Die Probe-Notizen löscht der Mensch. Den Status „Aktiv“ bekommt der
+     Skill wie jeder Skill nach drei Testfragen (Schritt 2, Punkt 4).
 - **Prüfung:** Jede Zeile der Liste hat einen bestandenen Lesetest, jede Zeile mit Schreibrecht auch einen
   bestandenen Schreibtest, und ein Werkzeug, das abgeschaltet sein soll, steht
   in der Konfiguration des Agenten als abgeschaltet (Screenshot).

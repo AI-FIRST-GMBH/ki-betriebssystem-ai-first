@@ -272,9 +272,9 @@ nur für sich, setz das ein.
 ## Wo was liegt
 
 - [ablauf-fuer-die-ki.md](ablauf-fuer-die-ki.md): der Ablauf in vier Schritten. Jeder Abschnitt nennt Ziel, Datei,
-  Vorgehen, Prüfung und die Zeile der Übersetzungstabelle, die er braucht.
+  Vorgehen, Prüfung und seine Zeile der Übersetzungstabelle.
 - `1-agent` bis `7-automatisierungen`: je Baustein eine README (Prinzip, Vorlage, was du auf der Plattform klärst,
-  was man anders machen kann) und die Vorlagen. Der Dateiname sagt die Rolle: Eine `vorlage-` füllst
+  Alternativen) und die Vorlagen. Der Dateiname sagt die Rolle: Eine `vorlage-` füllst
   du aus, einen `prompt-` führst du aus, einen `skill-` legt der Mensch als Skill an.
 
 Für einen Baustein brauchst du keinen eigenen Skill. Lies seine README und nimm die Datei, die der Schritt braucht. Die
@@ -287,7 +287,7 @@ Für einen Baustein brauchst du keinen eigenen Skill. Lies seine README und nimm
 | Wissensbasis | `3-wissensbasis/README.md` | Wissen aufschreiben: `3-wissensbasis/prompt-w1-themen-festlegen.md`, `3-wissensbasis/prompt-w2-bestand-pruefen.md`, `3-wissensbasis/prompt-w3-dokument-aufbereiten.md`, `3-wissensbasis/prompt-w4-zusammenziehen.md`, `3-wissensbasis/prompt-w5-interview.md`, Format `3-wissensbasis/vorlage-kontextdatei.md`. Wegweiser: `3-wissensbasis/vorlage-kontext-index.xlsx`, `3-wissensbasis/vorlage-kontext-log.xlsx`, Kopfzeilen in `3-wissensbasis/vorlage-tabellen.md`, gefüllt mit `3-wissensbasis/prompt-index-einrichten.md`. Aktuell halten: `3-wissensbasis/skill-kontext-einpflegen.md`, `3-wissensbasis/skill-kontext-audit.md`, `3-wissensbasis/vorlage-ergaenzung-notizen.md` | 1.6, Schritt 3, Schritt 4 |
 | Konnektoren | `4-konnektoren/README.md` | `4-konnektoren/prompt-konnektoren-planen.md` füllt `4-konnektoren/vorlage-konnektoren.md` aus | 1.7 |
 | Governance | `5-governance/README.md` | `5-governance/prompt-governance-ausfuellen.md` füllt Teil 2 von `5-governance/vorlage-governance-handbuch.md` aus. Logbuch: Kopfzeile in `5-governance/vorlage-logbuch.csv` | 1.3, 1.8 |
-| Lernschleife | `6-lernschleife/README.md` | `6-lernschleife/skill-feedback.md`, Log nach `6-lernschleife/vorlage-feedback-log.csv` | 1.4 |
+| Lernschleife | `6-lernschleife/README.md` | `6-lernschleife/skill-feedback.md`, Log `6-lernschleife/vorlage-feedback-log.csv`, Ernte `6-lernschleife/skill-kontext-ernte.md` | 1.4 |
 | Automatisierungen | `7-automatisierungen/README.md` | keine Vorlage, die README beschreibt drei Stufen | nach dem Aufbau |
 - [VORGEHEN.md](VORGEHEN.md): wie das Team dazukommt, wenn der Agent steht.
 - [README.md](README.md): das Konzept für Menschen.

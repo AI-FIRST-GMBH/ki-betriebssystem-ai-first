@@ -40,7 +40,7 @@ Für Dateinamen und Orte gilt der Index, für Inhalte die Datei. Weicht der Kopf
 
 ## Kontext-Log
 
-Kopfzeile in die erste Zelle einer leeren Tabelle einfügen. Art ist „einpflegen“, „neu“ oder „archiviert“.
+Kopfzeile in die erste Zelle einer leeren Tabelle einfügen. Art ist „einpflegen“, „neu“, „archiviert“ oder „ernte“ (die Kontext-Ernte aus der Lernschleife).
 
 ```txt
 Datum	Art	Thema	Datei	Quelle	Freigabe durch
