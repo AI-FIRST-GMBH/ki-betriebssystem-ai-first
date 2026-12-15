@@ -83,7 +83,7 @@ Das Team nutzt den Agenten für echte Aufgaben. Was nicht passt, sagt es dem Age
 
 ### Wissen und Skills ausbauen
 
-Neue Skills findest du mit dem Prompt „Skills finden“, etwa einmal im Quartal oder immer dann, wenn jemand sagt: „Das mache ich jede Woche.“ Jede Wissensdatei hat einen Besitzer und wird regelmäßig geprüft: Der Skill kontext-audit zeigt, was überfällig ist oder sich widerspricht, und der Skill kontext-einpflegen trägt neues Wissen nach Freigabe ein. Unser Vorschlag: Das Audit läuft einmal im Monat im Log-Termin mit. Liefert ein Skill nicht, gehst du die sechs Hebel aus Schritt 2 im [Ablauf](ablauf-fuer-die-ki.md) durch.
+Neue Skills findest du mit dem Prompt „Skills finden“, etwa einmal im Quartal oder immer dann, wenn jemand sagt: „Das mache ich jede Woche.“ Jede Wissensdatei hat einen Besitzer und wird regelmäßig geprüft: Der Skill kontext-audit zeigt, was überfällig ist oder sich widerspricht, und der Skill kontext-einpflegen trägt neues Wissen nach Freigabe ein. Unser Vorschlag: Das Audit läuft einmal im Monat im Log-Termin mit. Was im Alltag neu entsteht, markiert das Team mit „Fürs Wiki“, etwa in Meeting-Notizen oder im Team-Kanal. Der Skill kontext-ernte sammelt es regelmäßig ein und legt den Besitzern Vorschläge vor ([Lernschleife](6-lernschleife/README.md)). Liefert ein Skill nicht, gehst du die sechs Hebel aus Schritt 2 im [Ablauf](ablauf-fuer-die-ki.md) durch.
 
 ### Schrittweise automatisieren
 
